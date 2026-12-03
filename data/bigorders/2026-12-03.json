@@ -3,23 +3,21 @@
  "threshold": 80000,
  "scanned": 311,
  "total": 311,
- "updated": "04:49",
+ "updated": "05:10",
  "scanned_syms": [
   "VIX",
   "VRE",
   "VAB",
-  "FRT",
   "NAF",
-  "STB",
-  "OCB",
+  "FRT",
+  "VPI",
   "BFC",
   "SAB",
-  "VPI",
-  "NKG",
-  "BAF",
+  "OCB",
   "VHM",
   "VIC",
   "FPT",
+  "STB",
   "MBB",
   "TCB",
   "HPG",
@@ -51,6 +49,7 @@
   "GEE",
   "PVD",
   "POW",
+  "NKG",
   "HAG",
   "DCM",
   "VCK",
@@ -74,6 +73,7 @@
   "MCH",
   "BVH",
   "PLX",
+  "BAF",
   "CTD",
   "HCM",
   "PC1",
@@ -471,33 +471,6 @@
      "p": 10600.0,
      "v": 111300,
      "side": "sell"
-    }
-   ]
-  },
-  "NKG": {
-   "sym": "NKG",
-   "total_vol": 2072000.0,
-   "buy_n": 2,
-   "sell_n": 0,
-   "buy_vol": 187900,
-   "sell_vol": 0,
-   "buy_val": 2.16,
-   "sell_val": 0.0,
-   "net_vol": 187900,
-   "net_val": 2.16,
-   "share": 9.1,
-   "trades": [
-    {
-     "t": "09:39:20",
-     "p": 11450.0,
-     "v": 101100,
-     "side": "buy"
-    },
-    {
-     "t": "09:40:16",
-     "p": 11550.0,
-     "v": 86800,
-     "side": "buy"
     }
    ]
   },
@@ -1947,6 +1920,33 @@
      "p": 12900.0,
      "v": 100000,
      "side": "sell"
+    }
+   ]
+  },
+  "NKG": {
+   "sym": "NKG",
+   "total_vol": 2072000.0,
+   "buy_n": 2,
+   "sell_n": 0,
+   "buy_vol": 187900,
+   "sell_vol": 0,
+   "buy_val": 2.16,
+   "sell_val": 0.0,
+   "net_vol": 187900,
+   "net_val": 2.16,
+   "share": 9.1,
+   "trades": [
+    {
+     "t": "09:39:20",
+     "p": 11450.0,
+     "v": 101100,
+     "side": "buy"
+    },
+    {
+     "t": "09:40:16",
+     "p": 11550.0,
+     "v": 86800,
+     "side": "buy"
     }
    ]
   },
