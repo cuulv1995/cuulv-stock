@@ -3,23 +3,20 @@
  "threshold": 80000,
  "scanned": 311,
  "total": 311,
- "updated": "05:10",
+ "updated": "05:52",
  "scanned_syms": [
   "VIX",
   "VRE",
   "VAB",
-  "NAF",
   "FRT",
+  "NAF",
   "VPI",
-  "OCB",
+  "SAB",
   "BFC",
-  "SBT",
-  "TCH",
-  "BAF",
+  "STB",
   "FPT",
   "VHM",
   "VIC",
-  "STB",
   "HDB",
   "HPG",
   "TCB",
@@ -51,6 +48,7 @@
   "PNJ",
   "VSC",
   "POW",
+  "TCH",
   "GEE",
   "TPB",
   "NKG",
@@ -78,14 +76,16 @@
   "VCG",
   "DPM",
   "CMG",
+  "SBT",
   "MCH",
   "HSG",
-  "SAB",
+  "BAF",
   "CTR",
   "DBC",
   "KBC",
   "NAB",
   "PC1",
+  "OCB",
   "VGC",
   "VHC",
   "VPX",
@@ -266,8 +266,8 @@
   "TDC",
   "PTC",
   "SAV",
-  "SFI",
   "SGN",
+  "SFI",
   "SHA",
   "SKG",
   "SRC",
@@ -425,39 +425,6 @@
      "t": "11:26:55",
      "p": 11600.0,
      "v": 700000,
-     "side": "sell"
-    }
-   ]
-  },
-  "TCH": {
-   "sym": "TCH",
-   "total_vol": 2613400.0,
-   "buy_n": 0,
-   "sell_n": 3,
-   "buy_vol": 0,
-   "sell_vol": 600000,
-   "buy_val": 0.0,
-   "sell_val": 7.24,
-   "net_vol": -600000,
-   "net_val": -7.24,
-   "share": 23.0,
-   "trades": [
-    {
-     "t": "10:54:03",
-     "p": 12100.0,
-     "v": 200000,
-     "side": "sell"
-    },
-    {
-     "t": "11:27:13",
-     "p": 12050.0,
-     "v": 300000,
-     "side": "sell"
-    },
-    {
-     "t": "11:27:57",
-     "p": 12000.0,
-     "v": 100000,
      "side": "sell"
     }
    ]
@@ -1889,6 +1856,39 @@
      "t": "11:28:32",
      "p": 12700.0,
      "v": 88300,
+     "side": "sell"
+    }
+   ]
+  },
+  "TCH": {
+   "sym": "TCH",
+   "total_vol": 2613400.0,
+   "buy_n": 0,
+   "sell_n": 3,
+   "buy_vol": 0,
+   "sell_vol": 600000,
+   "buy_val": 0.0,
+   "sell_val": 7.24,
+   "net_vol": -600000,
+   "net_val": -7.24,
+   "share": 23.0,
+   "trades": [
+    {
+     "t": "10:54:03",
+     "p": 12100.0,
+     "v": 200000,
+     "side": "sell"
+    },
+    {
+     "t": "11:27:13",
+     "p": 12050.0,
+     "v": 300000,
+     "side": "sell"
+    },
+    {
+     "t": "11:27:57",
+     "p": 12000.0,
+     "v": 100000,
      "side": "sell"
     }
    ]
