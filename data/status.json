@@ -1,7 +1,7 @@
 {
  "date": "2026-12-10",
- "complete": false,
- "latest_session": "2026-12-09",
+ "complete": true,
+ "latest_session": "2026-12-10",
  "intraday": false,
- "generated_at": "2026-12-10T07:45+07:00"
+ "generated_at": "2026-12-10T17:06+07:00"
 }
