@@ -3,24 +3,24 @@
  "threshold": 80000,
  "scanned": 311,
  "total": 311,
- "updated": "04:47",
+ "updated": "05:10",
  "scanned_syms": [
   "VIX",
   "VRE",
   "NAF",
-  "VPI",
-  "ANV",
-  "VPL",
-  "SBT",
+  "HAH",
   "BFC",
-  "MSB",
+  "VPI",
+  "VJC",
   "PET",
   "CMG",
-  "ORS",
+  "SBT",
+  "VIC",
+  "ANV",
+  "CTD",
   "PNJ",
   "EIB",
   "FPT",
-  "VIC",
   "SSI",
   "MWG",
   "VHM",
@@ -31,7 +31,6 @@
   "HDB",
   "GEX",
   "MSN",
-  "VJC",
   "VNM",
   "CII",
   "BSR",
@@ -44,9 +43,11 @@
   "MBB",
   "DPM",
   "VIB",
+  "VPL",
   "POW",
   "NVL",
   "CTS",
+  "MSB",
   "TCX",
   "STB",
   "PDR",
@@ -97,14 +98,12 @@
   "AST",
   "CSV",
   "LPB",
-  "HAH",
   "NLG",
   "MCH",
   "GVR",
   "DGW",
   "GAS",
   "FTS",
-  "CTD",
   "PLX",
   "SSB",
   "PC1",
@@ -203,6 +202,7 @@
   "HTV",
   "HU1",
   "HUB",
+  "ORS",
   "KHG",
   "KSB",
   "LCG",
@@ -303,7 +303,6 @@
   "TLD",
   "VFG",
   "TMT",
-  "SVT",
   "TN1",
   "TPC",
   "TSC",
@@ -311,11 +310,12 @@
   "VCA",
   "VNL",
   "VNS",
-  "YBM",
+  "VSI",
   "VPH",
   "VPS",
-  "VSI",
-  "VTB"
+  "VTB",
+  "YBM",
+  "SVT"
  ],
  "by_sym": {
   "VIX": {
@@ -570,33 +570,6 @@
      "p": 12150.0,
      "v": 200000,
      "side": "buy"
-    }
-   ]
-  },
-  "MSB": {
-   "sym": "MSB",
-   "total_vol": 2074700.0,
-   "buy_n": 0,
-   "sell_n": 2,
-   "buy_vol": 0,
-   "sell_vol": 627000,
-   "buy_val": 0.0,
-   "sell_val": 9.82,
-   "net_vol": -627000,
-   "net_val": -9.82,
-   "share": 30.2,
-   "trades": [
-    {
-     "t": "09:50:08",
-     "p": 15700.0,
-     "v": 150000,
-     "side": "sell"
-    },
-    {
-     "t": "10:32:22",
-     "p": 15650.0,
-     "v": 477000,
-     "side": "sell"
     }
    ]
   },
@@ -1811,6 +1784,33 @@
      "t": "10:22:08",
      "p": 9890.0,
      "v": 138000,
+     "side": "sell"
+    }
+   ]
+  },
+  "MSB": {
+   "sym": "MSB",
+   "total_vol": 2074700.0,
+   "buy_n": 0,
+   "sell_n": 2,
+   "buy_vol": 0,
+   "sell_vol": 627000,
+   "buy_val": 0.0,
+   "sell_val": 9.82,
+   "net_vol": -627000,
+   "net_val": -9.82,
+   "share": 30.2,
+   "trades": [
+    {
+     "t": "09:50:08",
+     "p": 15700.0,
+     "v": 150000,
+     "side": "sell"
+    },
+    {
+     "t": "10:32:22",
+     "p": 15650.0,
+     "v": 477000,
      "side": "sell"
     }
    ]
