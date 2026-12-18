@@ -27,7 +27,6 @@ import requests
 log = logging.getLogger("kbs")
 
 IIS = "https://kbbuddywts.kbsec.com.vn/iis-server/investment"
-SAS = "https://kbbuddywts.kbsec.com.vn/sas/kbsv-stock-data-store"
 INDEXES = {"VNINDEX", "HNXINDEX", "UPCOMINDEX", "VN30", "HNX30", "VN100"}
 GROUP_CODE = {"VN30": "30", "VN100": "100", "VNMidCap": "MID", "VNSmallCap": "SML", "HOSE": "HOSE", "HNX": "HNX",
               "UPCOM": "UPCOM", "VNALL": "ALL", "VNXALL": "XALL"}
@@ -49,7 +48,7 @@ _session.headers.update(HEADERS)
 def _req(method: str, url: str, timeout: int = 30, **kw):
     r = _session.request(method, url, timeout=timeout, **kw)
     if r.status_code not in (200, 201):
-        path = url.split("/investment")[-1].split("/kbsv-stock-data-store")[-1].split("?")[0]
+        path = url.split("/investment")[-1].split("?")[0]
         raise RuntimeError(f"KBS HTTP {r.status_code} {path}: {r.text[:200]}")
     try:
         return r.json()
@@ -184,7 +183,7 @@ class Finance:
         self.symbol = symbol.upper()
 
     def raw(self, report_type: str, termtype: int = 2, page: int = 1, page_size: int = 1) -> dict:
-        j = _req("GET", f"{SAS}/stock/finance-info/{self.symbol}",
+        j = _req("GET", f"{IIS}/stock/finance-info/{self.symbol}",
                  params={"page": page, "pageSize": page_size, "type": report_type, "unit": 1,
                          "termtype": termtype, "languageid": 1})
         if isinstance(j, dict) and isinstance(j.get("data"), dict) and "Head" not in j:
@@ -264,27 +263,6 @@ def _probe():
         "finance KQKD FPT": lambda: Finance("FPT").table("KQKD", 2),
         "finance CSTC FPT": lambda: Finance("FPT").table("CSTC", 1),
     }
-    # Thăm dò đường dẫn API báo cáo tài chính (in mã trạng thái và đầu phản hồi)
-    host = "https://kbbuddywts.kbsec.com.vn"
-    q = {"page": 1, "pageSize": 1, "type": "KQKD", "unit": 1, "termtype": 2, "languageid": 1}
-    for path in ["/sas/kbsv-stock-data-store/stock/finance-info/FPT", "/sas/stock/finance-info/FPT",
-                 "/iis-server/investment/stock/finance-info/FPT", "/iis-server/investment/stocks/FPT/finance-info",
-                 "/iis-server/investment/stock/FPT/finance-info", "/iis-server/investment/finance-info/FPT",
-                 "/iis-server/investment/stock/finance/FPT", "/iis-server/investment/finance/FPT",
-                 "/iis-server/investment/stockfinance/FPT", "/iis-server/investment/stock/FPT/finance",
-                 "/kbsv-stock-data-store/stock/finance-info/FPT", "/sas/kbsv-stock-data-store/stock/finance-info/FPT/",
-                 "/iis-server/investment/stock/FPT", "/iis-server/investment/stocks/FPT/data_day"]:
-        try:
-            r = _session.get(host + path, params=q, timeout=20)
-            print(f"URL {r.status_code} {path}: {r.text[:160]!r}")
-        except Exception as e:
-            print(f"URL LỖI {path}: {e}")
-    for url in ["https://kbbuddywts.kbsec.com.vn/sas/", "https://kbbuddywts.kbsec.com.vn/iis-server/"]:
-        try:
-            r = _session.get(url, timeout=20)
-            print(f"URL {r.status_code} {url}: {r.text[:160]!r}")
-        except Exception as e:
-            print(f"URL LỖI {url}: {e}")
     ok = True
     for name, fn in checks.items():
         try:
