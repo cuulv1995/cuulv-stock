@@ -264,6 +264,27 @@ def _probe():
         "finance KQKD FPT": lambda: Finance("FPT").table("KQKD", 2),
         "finance CSTC FPT": lambda: Finance("FPT").table("CSTC", 1),
     }
+    # Thăm dò đường dẫn API báo cáo tài chính (in mã trạng thái và đầu phản hồi)
+    host = "https://kbbuddywts.kbsec.com.vn"
+    q = {"page": 1, "pageSize": 1, "type": "KQKD", "unit": 1, "termtype": 2, "languageid": 1}
+    for path in ["/sas/kbsv-stock-data-store/stock/finance-info/FPT", "/sas/stock/finance-info/FPT",
+                 "/iis-server/investment/stock/finance-info/FPT", "/iis-server/investment/stocks/FPT/finance-info",
+                 "/iis-server/investment/stock/FPT/finance-info", "/iis-server/investment/finance-info/FPT",
+                 "/iis-server/investment/stock/finance/FPT", "/iis-server/investment/finance/FPT",
+                 "/iis-server/investment/stockfinance/FPT", "/iis-server/investment/stock/FPT/finance",
+                 "/kbsv-stock-data-store/stock/finance-info/FPT", "/sas/kbsv-stock-data-store/stock/finance-info/FPT/",
+                 "/iis-server/investment/stock/FPT", "/iis-server/investment/stocks/FPT/data_day"]:
+        try:
+            r = _session.get(host + path, params=q, timeout=20)
+            print(f"URL {r.status_code} {path}: {r.text[:160]!r}")
+        except Exception as e:
+            print(f"URL LỖI {path}: {e}")
+    for url in ["https://kbbuddywts.kbsec.com.vn/sas/", "https://kbbuddywts.kbsec.com.vn/iis-server/"]:
+        try:
+            r = _session.get(url, timeout=20)
+            print(f"URL {r.status_code} {url}: {r.text[:160]!r}")
+        except Exception as e:
+            print(f"URL LỖI {url}: {e}")
     ok = True
     for name, fn in checks.items():
         try:
