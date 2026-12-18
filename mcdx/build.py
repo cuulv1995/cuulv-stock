@@ -8,6 +8,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 TEMPLATE = ROOT / "template" / "dashboard.html"
 SITE = ROOT / "site"
+CORE = {"VN30", "MID", "SMALL"}
 
 
 def _clean(o):
@@ -25,6 +26,17 @@ def _clean(o):
 def build_site(report: dict) -> Path:
     report = dict(report)
     analyses = report.pop("analysis", {}) or {}
+    # Trang chính chỉ nhúng chuỗi giá của mã trong 3 rổ HOSE, mã đủ thanh khoản và mã đang giữ.
+    # Mã ít giao dịch (phần lớn HNX/UPCoM) để chuỗi giá trong file phân tích, tải khi bấm xem → trang nhẹ trên điện thoại.
+    rows = report.get("rows") or {}
+    keep = {e["sym"] for e in report.get("exits") or []}
+    stocks, checks = dict(report.get("stocks") or {}), dict(report.get("checks") or {})
+    for sym in list(stocks):
+        r = rows.get(sym) or {}
+        if r.get("basket") in CORE or r.get("liquid") or sym in keep or sym not in analyses:
+            continue
+        analyses[sym] = {**analyses[sym], "_series": stocks.pop(sym), "_checks": checks.pop(sym, [])}
+    report["stocks"], report["checks"] = stocks, checks
     adir = SITE / "analysis"
     adir.mkdir(parents=True, exist_ok=True)
     for f in adir.glob("*.json"):

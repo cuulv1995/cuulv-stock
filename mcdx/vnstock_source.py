@@ -89,6 +89,22 @@ class VnstockClient:
             res = res[col]
         return sorted({str(s).strip().upper() for s in list(res) if str(s).strip()})
 
+    def exchange_symbols(self, exchange: str) -> list[str]:
+        """Toàn bộ mã niêm yết của một sàn (HOSE, HNX, UPCOM)."""
+        syms = []
+        try:
+            syms = self.index_components(exchange)
+        except Exception as e:
+            log.warning("Không lấy được rổ %s: %s", exchange, e)
+        if len(syms) >= 50:
+            return syms
+        # dự phòng: danh sách tìm kiếm mã có cột sàn
+        df = self._call(lambda: self._Listing().symbols_by_exchange())
+        if df is None or "exchange" not in getattr(df, "columns", []):
+            return syms
+        ex = df["exchange"].astype(str).str.upper().str.replace("HSX", "HOSE")
+        return sorted({str(s).upper() for s in df.loc[ex == exchange.upper(), "symbol"]})
+
     def daily_ohlc(self, symbol: str, frm: dt.date, to: dt.date) -> list[dict]:
         sym = symbol.upper()
         df = self._call(lambda: self._Quote(sym).history(start=frm.isoformat(), end=to.isoformat(), interval="1D"))
@@ -146,7 +162,8 @@ class VnstockClient:
                 out[str(r["symbol"]).upper()] = {
                     "open": g("open_price", "open"), "high": g("high_price", "high"), "low": g("low_price", "low"),
                     "close": g("close_price", "match_price", "close"), "volume": g("volume_accumulated", "total_volume", "volume"),
-                    "value": g("total_value"), "fb": g("foreign_buy_volume"), "fs": g("foreign_sell_volume")}
+                    "value": g("total_value"), "fb": g("foreign_buy_volume"), "fs": g("foreign_sell_volume"),
+                    "ref": g("reference_price", "ref_price")}
         return out
 
     @staticmethod
@@ -218,13 +235,22 @@ class VnstockClient:
         slow = []
         for s in stocks:
             b = board.get(s)
+            if board and not b and last_dates.get(s) is None:
+                continue  # không có trên bảng giá, chưa từng có lịch sử: mã ngừng giao dịch
             gap = prev is not None and (last_dates.get(s) is None or last_dates[s] < prev)
-            if b and b["close"] and not gap:
-                c = b["close"] * pf
-                rows.append({"date": today, "symbol": s,
-                             "open": (b["open"] or b["close"]) * pf, "high": (b["high"] or b["close"]) * pf,
-                             "low": (b["low"] or b["close"]) * pf, "close": c, "volume": (b["volume"] or 0) * vf,
-                             "value": b["value"], "fnet": ((b["fb"] or 0) - (b["fs"] or 0)) * vf * c
+            if not b and not gap and last_dates.get(s):
+                continue  # đã có phiên gần nhất, không có bảng giá để cập nhật thêm
+            if b and not gap and (b["close"] or b["ref"]):
+                if b["close"]:
+                    c = b["close"] * pf
+                    o, h, lo, v = ((b["open"] or b["close"]) * pf, (b["high"] or b["close"]) * pf,
+                                   (b["low"] or b["close"]) * pf, (b["volume"] or 0) * vf)
+                else:  # cả phiên không khớp lệnh (hay gặp ở UPCoM): giữ giá tham chiếu, khối lượng 0
+                    c = o = h = lo = b["ref"] * pf
+                    v = 0.0
+                rows.append({"date": today, "symbol": s, "open": o, "high": h, "low": lo, "close": c, "volume": v,
+                             "value": b["value"] if b["close"] else 0.0,
+                             "fnet": ((b["fb"] or 0) - (b["fs"] or 0)) * vf * c
                              if (b["fb"] is not None or b["fs"] is not None) else None})
             else:
                 slow.append(s)
@@ -238,6 +264,11 @@ class VnstockClient:
                     for r in got:
                         if r["date"] == today:
                             r["fnet"] = ((b["fb"] or 0) - (b["fs"] or 0)) * vf * r["close"]
+                # lịch sử bỏ qua phiên không khớp lệnh: thêm phiên hôm nay theo giá tham chiếu để lần sau không bị coi là thiếu phiên
+                if b and today and not b["close"] and b["ref"] and not any(r["date"] == today for r in got):
+                    c = b["ref"] * pf
+                    got.append({"date": today, "symbol": s, "open": c, "high": c, "low": c, "close": c, "volume": 0.0,
+                                "value": 0.0, "fnet": None})
                 rows.extend(got)
             except Exception as e:
                 log.warning("Bỏ qua %s: %s", s, e)

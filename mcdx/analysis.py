@@ -14,6 +14,8 @@ SUSTAIN_MAX_GAIN = 25.0      # % tăng tối đa trong chuỗi
 HOT_EXT_MA20 = 10.0          # % trên MA20 coi là tăng nóng
 TOP_N = 10
 INDEX = "VNINDEX"
+CORE_BASKETS = {"VN30", "MID", "SMALL"}
+HOSE_BASKETS = CORE_BASKETS | {"HOSE"}
 
 
 def rsi_wilder(close: pd.DataFrame, p: int) -> pd.DataFrame:
@@ -81,8 +83,10 @@ def compute(prices: pd.DataFrame, universe: dict[str, list[str]], sectors: dict[
     # ---- chỉ số thị trường
     has_idx = INDEX in F["close"].columns and F["close"][INDEX].notna().sum() > 60
     idx = F["close"][INDEX] if has_idx else (C / C.iloc[0]).mean(axis=1) * 1000
-    breadth = (banker > 0).sum(axis=1) / banker.notna().sum(axis=1).replace(0, np.nan) * 100
-    above20 = (C > ma20).sum(axis=1) / C.notna().sum(axis=1).replace(0, np.nan) * 100
+    # Độ rộng thị trường chỉ tính trên HOSE (đi cùng VN-Index), không để mã HNX/UPCoM ít giao dịch làm lệch đèn thị trường
+    hose = [s for s in symbols if basket_of[s] in HOSE_BASKETS] or symbols
+    breadth = (banker[hose] > 0).sum(axis=1) / banker[hose].notna().sum(axis=1).replace(0, np.nan) * 100
+    above20 = (C[hose] > ma20[hose]).sum(axis=1) / C[hose].notna().sum(axis=1).replace(0, np.nan) * 100
     breadth_b = {b: (banker[[s for s in symbols if basket_of[s] == b]] > 0).mean(axis=1) * 100 for b in universe}
 
     t = len(dates) - 1
@@ -105,8 +109,11 @@ def compute(prices: pd.DataFrame, universe: dict[str, list[str]], sectors: dict[
 
     # ---- ngành
     sec_of = {s: sectors.get(s, "Khác") for s in symbols}
-    sec_df = banker.T.groupby(pd.Series(sec_of)).mean().T  # ngày × ngành
-    sec_cnt = (banker > 0).T.groupby(pd.Series(sec_of)).sum().T
+    # Dòng tiền ngành: mã trong 3 rổ HOSE và mã sàn khác đủ thanh khoản
+    sec_syms = [s for s in symbols if basket_of[s] in CORE_BASKETS or bool(liquid[s].iloc[-1])]
+    sec_s = pd.Series({s: sec_of[s] for s in sec_syms})
+    sec_df = banker[sec_syms].T.groupby(sec_s).mean().T  # ngày × ngành
+    sec_cnt = (banker[sec_syms] > 0).T.groupby(sec_s).sum().T
     sec_now = sec_df.iloc[t]
 
     def last(s, col=None):
@@ -198,7 +205,7 @@ def compute(prices: pd.DataFrame, universe: dict[str, list[str]], sectors: dict[
     exits = []
     for s in holdings:
         if s not in R.index:
-            exits.append({"sym": s, "status": "unknown", "reason": "Không có trong dữ liệu (ngoài VN30/VNMidcap hoặc chưa tải)"})
+            exits.append({"sym": s, "status": "unknown", "reason": "Không có trong dữ liệu (mã sai, ngừng giao dịch hoặc chưa tải xong lịch sử)"})
             continue
         r = R.loc[s]
         reasons = []

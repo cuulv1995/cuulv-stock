@@ -10,7 +10,9 @@ import argparse
 import datetime as dt
 import logging
 import os
+import re
 import sys
+import time
 from zoneinfo import ZoneInfo
 
 import pandas as pd
@@ -21,6 +23,8 @@ from .build import build_site
 
 VN = ZoneInfo("Asia/Ho_Chi_Minh")
 HISTORY_DAYS = 400
+RETRY_DAYS = 20  # mã đã tải lịch sử mà vẫn thiếu phiên: chờ bấy nhiêu ngày mới tải lại
+HIST_TRIED = store.DATA / "history_tried.json"
 log = logging.getLogger("mcdx")
 
 
@@ -31,8 +35,11 @@ def set_output(key, value):
             f.write(f"{key}={value}\n")
 
 
-BASKETS = ("VN30", "MID", "SMALL")
+CORE = ("VN30", "MID", "SMALL")          # 3 rổ chỉ số của HOSE
+EXTRA = ("HOSE", "HNX", "UPCOM")         # HOSE ngoài 3 rổ, sàn HNX, sàn UPCoM
+BASKETS = CORE + EXTRA
 BASKET_CODES = {"MID": ("VNMIDCAP", "VNMID", "VNMidcap"), "SMALL": ("VNSMALLCAP", "VNSML", "VNSmallCap")}
+STOCK_RE = re.compile(r"^[A-Z][A-Z0-9]{2}$")  # cổ phiếu: 3 ký tự (bỏ ETF, chứng quyền, trái phiếu)
 
 
 def _first(client, codes) -> list[str]:
@@ -46,12 +53,34 @@ def _first(client, codes) -> list[str]:
     return []
 
 
+def _exchanges(client, core: set[str], cur: dict) -> dict:
+    """Mã cổ phiếu từng sàn. Sàn nào lỗi thì giữ danh sách cũ."""
+    out = {}
+    for ex in EXTRA:
+        syms = []
+        if hasattr(client, "exchange_symbols"):
+            try:
+                syms = [s for s in client.exchange_symbols(ex) if STOCK_RE.match(s)]
+            except Exception as e:
+                log.warning("Không lấy được danh sách mã sàn %s: %s", ex, e)
+        if len(syms) < 50:  # sàn nào cũng có vài trăm mã: ít hơn là dữ liệu lỗi
+            syms = cur.get(ex, [])
+        out[ex] = sorted({s for s in syms if s not in core})
+    # một mã chỉ thuộc một sàn
+    out["HNX"] = [s for s in out["HNX"] if s not in set(out["HOSE"])]
+    out["UPCOM"] = [s for s in out["UPCOM"] if s not in set(out["HOSE"]) | set(out["HNX"])]
+    return out
+
+
 def refresh_universe(client, today: dt.date) -> dict:
     cur = store.read_json(store.UNIVERSE, {})
     fresh = cur.get("updated") and (today - dt.date.fromisoformat(cur["updated"])).days < 7
-    if fresh and all(k in cur for k in BASKETS):
+    ext_ok = all(cur.get(k) for k in EXTRA) or cur.get("ext_tried") == today.isoformat()
+    if fresh and all(k in cur for k in CORE) and ext_ok:
         if hasattr(client, "names") and not (store.DATA / "names.json").exists():
             store.write_json(store.DATA / "names.json", client.names())  # rỗng nếu lỗi: thử lại khi làm mới rổ hằng tuần
+        for k in BASKETS:
+            cur.setdefault(k, [])
         return cur
     uni = {}
     try:
@@ -67,13 +96,17 @@ def refresh_universe(client, today: dt.date) -> dict:
         log.warning("Không lấy được rổ chỉ số: %s", e)
     if not uni:
         if cur.get("VN30"):
-            cur.setdefault("SMALL", [])
-            return cur
-        d = store.read_json(store.CONFIG / "universe_default.json", {})
-        uni = {"VN30": d["VN30"], "MID": d["MID"], "SMALL": [], "updated": today.isoformat(),
-               "source": "Danh sách dự phòng (ước lượng)"}
+            uni = {k: cur.get(k, []) for k in CORE}
+            uni.update(updated=cur.get("updated", today.isoformat()), source=cur.get("source", ""))
+        else:
+            d = store.read_json(store.CONFIG / "universe_default.json", {})
+            uni = {"VN30": d["VN30"], "MID": d["MID"], "SMALL": [], "updated": today.isoformat(),
+                   "source": "Danh sách dự phòng (ước lượng)"}
+    uni.update(_exchanges(client, {s for k in CORE for s in uni[k]}, cur))
+    uni["ext_tried"] = today.isoformat()
     store.write_json(store.UNIVERSE, uni)
-    log.info("Rổ: VN30 %d, VNMidCap %d, VNSmallCap %d mã (%s)", len(uni["VN30"]), len(uni["MID"]), len(uni["SMALL"]), uni["source"])
+    log.info("Rổ: VN30 %d, VNMidCap %d, VNSmallCap %d, HOSE khác %d, HNX %d, UPCoM %d mã (%s)",
+             *(len(uni[k]) for k in BASKETS), uni["source"])
     if hasattr(client, "names"):
         nm = client.names()
         if nm:
@@ -91,24 +124,45 @@ def update_prices(client, uni: dict, today: dt.date, cutoff: dt.date, persist_re
     df = store.load_prices()
     symbols = [s for b in BASKETS for s in uni.get(b, [])] + [INDEX]
 
-    # 1) Lịch sử cho mã mới / thiếu (DailyOhlc, chỉ chạy lần đầu hoặc khi rổ đổi)
+    # 1) Lịch sử cho mã mới / thiếu (chạy lần đầu hoặc khi rổ đổi).
+    #    Mã ít giao dịch hoặc mới niêm yết có thể không đủ 200 phiên: chỉ thử lại sau RETRY_DAYS ngày.
+    #    Giới hạn thời gian HIST_MINUTES: mã chưa tải kịp sẽ được tải ở lần chạy sau (ưu tiên theo thứ tự rổ).
     have = df.groupby("symbol")["date"].agg(["min", "count"]) if len(df) else pd.DataFrame(columns=["min", "count"])
     start = today - dt.timedelta(days=HISTORY_DAYS)
-    missing = [s for s in symbols if s not in have.index or have.loc[s, "count"] < 200]
+    tried = store.read_json(HIST_TRIED, {})
+    def recently_tried(s):
+        t = tried.get(s)
+        return bool(t) and (today - dt.date.fromisoformat(t)).days < RETRY_DAYS
+    missing = [s for s in symbols if (s not in have.index or have.loc[s, "count"] < 200) and not recently_tried(s)]
+    budget = float(os.environ.get("HIST_MINUTES", "35") or 0) * 60
+    t0, done = time.monotonic(), []
+    if missing:
+        log.info("Cần tải lịch sử %d mã (tối đa %.0f phút lần này)", len(missing), budget / 60)
     for i, s in enumerate(missing, 1):
+        if time.monotonic() - t0 > budget:
+            log.info("Hết thời gian tải lịch sử: còn %d mã, sẽ tải ở lần chạy sau.", len(missing) - i + 1)
+            break
         try:
             rows = client.daily_ohlc_range(s, start, today)
             df = store.upsert_prices(df, [r for r in rows if r["date"] <= cutoff], today)
-            log.info("[%d/%d] Lịch sử %s: %d phiên", i, len(missing), s, len(rows))
+            tried[s] = today.isoformat()
+            done.append(s)
+            if i <= 20 or i % 50 == 0:
+                log.info("[%d/%d] Lịch sử %s: %d phiên", i, len(missing), s, len(rows))
         except Exception as e:
             log.warning("Bỏ qua lịch sử %s: %s", s, e)
-        if i % 20 == 0:
+        if i % 50 == 0:
             store.save_prices(df)
+            store.write_json(HIST_TRIED, tried)
+    store.write_json(HIST_TRIED, {k: v for k, v in tried.items() if k in set(symbols)})
+    pending = set(missing) - set(done)
+    missing = done
 
     store.save_prices(df)  # lịch sử luôn được lưu
 
     # 2) Cập nhật 10 ngày gần nhất (kèm khối ngoại). Mã vừa tải lịch sử ở bước 1 không cần tải lại.
-    recent = symbols if getattr(client, "bulk_is_cheap", False) else [s for s in symbols if s not in missing]
+    #    Mã chưa tải kịp lịch sử (pending) để lần sau, tránh tải lẻ từng mã ở bước này.
+    recent = [s for s in symbols if s not in pending and (getattr(client, "bulk_is_cheap", False) or s not in missing)]
     last_dates = df.groupby("symbol")["date"].max().to_dict() if len(df) else {}
     rows = client.daily_bulk(recent, today - dt.timedelta(days=10), today, today=cutoff if cutoff == today else None,
                              last_dates=last_dates)

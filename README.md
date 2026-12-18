@@ -2,8 +2,9 @@
 
 Tool tự chạy mỗi ngày giao dịch lúc **17:05** (giờ Việt Nam) trên GitHub:
 
-1. Lấy dữ liệu từ **SSI FastConnect Data**: rổ VN30 và VNMidcap, giá, khối lượng, khối ngoại.
-2. Quét các mã thuộc 3 rổ VN30, VNMidCap và VNSmallCap (khoảng 300 mã HOSE). Tính MCDX và các chỉ số: đèn thị trường, Top 5 tín hiệu, Top 10 VN30 và Top 10 VNMidcap dòng tiền mới vào, Top 10 duy trì, cảnh báo thoát, dòng tiền theo ngành, hiệu quả tín hiệu.
+1. Lấy dữ liệu từ **SSI FastConnect Data** hoặc **KBS**: danh sách mã, giá, khối lượng, khối ngoại.
+2. Quét toàn bộ cổ phiếu của 3 sàn HOSE, HNX và UPCoM. Nhóm theo VN30, VNMidCap, VNSmallCap, HOSE ngoài 3 rổ, HNX và UPCoM. Tính MCDX và các chỉ số: đèn thị trường (theo HOSE), Top 5 tín hiệu, Top 10 dòng tiền mới vào của từng nhóm, Top 10 duy trì, cảnh báo thoát, dòng tiền theo ngành, hiệu quả tín hiệu. Mã chỉ vào danh sách tín hiệu khi GTGD TB20 ≥ 5 tỷ.
+   Lần đầu sau khi mở rộng, lịch sử giá của hơn 1.000 mã mới được tải dần, tối đa 35 phút mỗi lần chạy (biến `HIST_MINUTES`). Mã chưa tải xong sẽ xuất hiện ở các lần chạy sau.
 3. Đăng dashboard lên **GitHub Pages**. Anh chỉ cần mở link, xem được cả trên điện thoại.
 
 Nếu lúc 17:05 SSI chưa có dữ liệu phiên hôm nay, tool tự thử lại lúc 17:35 và 18:05. Thứ 7 và chủ nhật tool không chạy.

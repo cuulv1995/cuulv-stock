@@ -171,10 +171,25 @@ class SSIClient:
             })
         return out
 
+    def exchange_symbols(self, market: str) -> list[str]:
+        """Toàn bộ mã niêm yết của một sàn (HOSE, HNX, UPCOM)."""
+        rows = self._paged("Securities", {"market": market}, page_size=1000, max_pages=5)
+        return sorted({(r.get("Symbol") or r.get("symbol") or "").strip().upper() for r in rows} - {""})
+
     def daily_bulk(self, symbols: list[str], frm: dt.date, to: dt.date, today: dt.date | None = None, **_) -> list[dict]:
-        """Cả sàn HOSE trong 1 lần gọi (kèm khối ngoại) + VN-Index."""
+        """Cả sàn trong 1 lần gọi mỗi sàn (kèm khối ngoại) + VN-Index. Chỉ gọi HNX/UPCoM khi còn mã chưa có."""
         keep = set(symbols)
-        rows = [r for r in self.daily_stock_price(frm, to, market="HOSE") if r["symbol"] in keep]
+        rows = []
+        for market in ("HOSE", "HNX", "UPCOM"):
+            left = keep - {r["symbol"] for r in rows} - {"VNINDEX"}
+            if not left:
+                break
+            try:
+                rows += [r for r in self.daily_stock_price(frm, to, market=market) if r["symbol"] in left]
+            except SSIError as e:
+                if market == "HOSE":
+                    raise
+                log.warning("Không cập nhật được sàn %s: %s", market, e)
         if "VNINDEX" in keep:
             try:
                 rows += self.daily_ohlc("VNINDEX", frm, to)

@@ -131,9 +131,14 @@ class Listing:
     def symbols_by_exchange(self, **_) -> pd.DataFrame:
         j = _req("GET", f"{IIS}/stock/search/data")
         rows = _items(j, "data")
-        out = [{"symbol": _sym_of(r), "organ_name": r.get("name") or r.get("organName") or ""}
+        def ex(r):
+            for k in ("exchange", "ex", "EX", "floor", "marketCode", "market", "comGroupCode"):
+                if r.get(k):
+                    return str(r[k]).upper()
+            return ""
+        out = [{"symbol": _sym_of(r), "organ_name": r.get("name") or r.get("organName") or "", "exchange": ex(r)}
                for r in rows if isinstance(r, dict) and str(r.get("type", "stock")).lower() == "stock"]
-        return pd.DataFrame(out, columns=["symbol", "organ_name"])
+        return pd.DataFrame(out, columns=["symbol", "organ_name", "exchange"])
 
     def symbols_by_industries(self, lang: str = "vi", **_) -> pd.DataFrame:
         inds = _items(_req("GET", f"{IIS}/sector/all"), "data")
@@ -178,6 +183,9 @@ def _probe():
         "group VN30": lambda: Listing().symbols_by_group("VN30"),
         "group VNMidCap": lambda: Listing().symbols_by_group("VNMidCap"),
         "group VNSmallCap": lambda: Listing().symbols_by_group("VNSmallCap"),
+        "group HOSE": lambda: Listing().symbols_by_group("HOSE"),
+        "group HNX": lambda: Listing().symbols_by_group("HNX"),
+        "group UPCOM": lambda: Listing().symbols_by_group("UPCOM"),
         "names": lambda: Listing().symbols_by_exchange(),
         "board": lambda: Trading().price_board(["FPT", "VIX", "HPG"], get_all=True),
     }
