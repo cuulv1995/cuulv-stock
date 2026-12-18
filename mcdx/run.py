@@ -183,7 +183,8 @@ def update_prices(client, uni: dict, today: dt.date, cutoff: dt.date, persist_re
 
 
 def pick_source(choice: str):
-    """Chọn nguồn dữ liệu. auto: SSI khi có key và đăng nhập được, nếu không thì vnstock."""
+    """Chọn nguồn dữ liệu. auto: SSI khi có key và đăng nhập được, nếu không thì KBS."""
+    choice = "kbs" if choice == "vnstock" else choice  # tên cũ của nguồn KBS
     cid, secret = os.environ.get("SSI_CONSUMER_ID", ""), os.environ.get("SSI_CONSUMER_SECRET", "")
     if choice in ("auto", "ssi") and cid and secret:
         from .ssi import SSIClient
@@ -194,13 +195,13 @@ def pick_source(choice: str):
         except Exception as e:
             if choice == "ssi":
                 raise
-            log.warning("SSI lỗi (%s), chuyển sang vnstock.", e)
+            log.warning("SSI lỗi (%s), chuyển sang KBS.", e)
     elif choice == "ssi":
         raise RuntimeError("Thiếu SSI_CONSUMER_ID / SSI_CONSUMER_SECRET (đặt trong GitHub Secrets).")
     else:
-        log.info("Chưa có key SSI, dùng vnstock.")
-    from .vnstock_source import VnstockClient
-    c = VnstockClient()
+        log.info("Chưa có key SSI, dùng KBS.")
+    from .kbs_source import KbsClient
+    c = KbsClient()
     c.authenticate()
     return c, "KBS"
 
@@ -210,8 +211,8 @@ def main():
     ap.add_argument("--demo", action="store_true")
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--today", help="YYYY-MM-DD (thử nghiệm)")
-    ap.add_argument("--source", choices=["auto", "ssi", "vnstock"], default=os.environ.get("DATA_SOURCE", "auto") or "auto",
-                    help="auto: dùng SSI nếu có key, lỗi thì chuyển sang vnstock")
+    ap.add_argument("--source", choices=["auto", "ssi", "kbs", "vnstock"], default=os.environ.get("DATA_SOURCE", "auto") or "auto",
+                    help="auto: dùng SSI nếu có key, lỗi thì chuyển sang KBS (vnstock = tên cũ của kbs)")
     args = ap.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
 
@@ -255,9 +256,9 @@ def main():
         minutes = float(os.environ.get("FUND_MINUTES", "15") or 0)
         fund = fundamentals.load_cache()
         if minutes > 0 and not intraday:
-            per_symbol = 15 if os.environ.get("VNSTOCK_API_KEY") else 50  # giây/mã thực tế (gồm chờ giới hạn lượt gọi)
+            per_symbol = 6  # giây/mã thực tế: 5 lần gọi KBS
             budget = max(1, int(minutes * 60 / per_symbol))
-            prio = [s for b in ("VN30", "MID", "SMALL") for s in uni.get(b, [])]
+            prio = [s for b in BASKETS for s in uni.get(b, [])]
             signal = store.read_json(store.DATA / "signal_syms.json", [])
             fund = fundamentals.refresh(prio, signal, budget, today, seconds=minutes * 60)
     # Lệnh khớp lớn trong phiên (≥ 80.000 cổ)

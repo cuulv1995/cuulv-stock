@@ -45,7 +45,7 @@ Tool hiện tự lọc vế thời điểm từ dữ liệu giá của SSI. Vế
 
 ## Hướng mở rộng
 
-Có thể tự động hóa vế cơ bản: lấy báo cáo tài chính từ vnstock (nhóm `Fundamental`) và cập nhật mỗi quý. Sau đó thêm điểm cơ bản thang 0–10 vào Top 5 và vào trang chi tiết từng mã.
+Có thể tự động hóa vế cơ bản: lấy báo cáo tài chính từ API của KBS (`mcdx/fundamentals.py`) và cập nhật mỗi quý. Sau đó thêm điểm cơ bản thang 0–10 vào Top 5 và vào trang chi tiết từng mã.
 
 ---
 Các ngưỡng trên là quy tắc phổ biến, chỉ để tham khảo, không phải khuyến nghị đầu tư.

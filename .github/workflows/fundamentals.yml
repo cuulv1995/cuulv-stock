@@ -28,15 +28,8 @@ jobs:
           python-version: "3.12"
           cache: pip
       - name: Cài thư viện
-        env:
-          VNSTOCK_DISABLE_AGENT_SETUP: "1"
-        run: |
-          pip install -r requirements.txt
-          bash scripts/install_vnstock.sh
+        run: pip install -r requirements.txt
       - name: Tải báo cáo tài chính phần ${{ matrix.shard }}/10
-        env:
-          VNSTOCK_API_KEY: ${{ secrets.VNSTOCK_API_KEY }}
-          VNSTOCK_DISABLE_AGENT_SETUP: "1"
         run: python -m mcdx.fundamentals --refresh --shard ${{ matrix.shard }}/10 --minutes 45 --recheck "${{ inputs.recheck }}"
       - uses: actions/upload-artifact@v4
         if: always()

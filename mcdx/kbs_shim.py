@@ -1,7 +1,6 @@
-"""Gọi thẳng API công khai của KB Securities (KBS), thay cho vnstock 4.x (ngừng hoạt động từ 10/11/2026).
+"""Gọi thẳng API công khai của KB Securities (KBS). Không dùng thư viện vnstock.
 
-Cung cấp các lớp Quote / Listing / Trading với đúng những phương thức và cột dữ liệu mà VnstockClient dùng,
-để phần còn lại của pipeline không phải thay đổi:
+Các lớp và phương thức KbsClient (kbs_source.py) và fundamentals.py dùng:
 
     Quote(sym).history(start, end, interval="1D")   → time, open, high, low, close, volume (cổ phiếu: nghìn đồng)
     Quote(sym).intraday(page_size, page)            → time, price, volume, match_type (buy/sell/other)
@@ -9,6 +8,7 @@ Cung cấp các lớp Quote / Listing / Trading với đúng những phương th
     Listing().symbols_by_exchange()                 → symbol, organ_name
     Listing().symbols_by_industries(lang="vi")      → symbol, industry_code, industry_name
     Trading().price_board(symbols_list, get_all)    → bảng giá phiên hiện tại (open_price, close_price, ...)
+    Finance(sym).table(type, periods)               → báo cáo tài chính theo quý: item, unit, levels, row_number, '2026-Q3', ...
 
     python -m mcdx.kbs_shim            # thử nhanh từng endpoint (in kích thước dữ liệu trả về)
 """
@@ -17,6 +17,7 @@ from __future__ import annotations
 import datetime as dt
 import json
 import logging
+import re
 import sys
 import time
 
@@ -26,6 +27,7 @@ import requests
 log = logging.getLogger("kbs")
 
 IIS = "https://kbbuddywts.kbsec.com.vn/iis-server/investment"
+SAS = "https://kbbuddywts.kbsec.com.vn/sas/kbsv-stock-data-store"
 INDEXES = {"VNINDEX", "HNXINDEX", "UPCOMINDEX", "VN30", "HNX30", "VN100"}
 GROUP_CODE = {"VN30": "30", "VN100": "100", "VNMidCap": "MID", "VNSmallCap": "SML", "HOSE": "HOSE", "HNX": "HNX",
               "UPCOM": "UPCOM", "VNALL": "ALL", "VNXALL": "XALL"}
@@ -47,7 +49,8 @@ _session.headers.update(HEADERS)
 def _req(method: str, url: str, timeout: int = 30, **kw):
     r = _session.request(method, url, timeout=timeout, **kw)
     if r.status_code not in (200, 201):
-        raise RuntimeError(f"KBS HTTP {r.status_code} {url.split('/investment')[-1].split('?')[0]}: {r.text[:200]}")
+        path = url.split("/investment")[-1].split("/kbsv-stock-data-store")[-1].split("?")[0]
+        raise RuntimeError(f"KBS HTTP {r.status_code} {path}: {r.text[:200]}")
     try:
         return r.json()
     except ValueError:
@@ -173,6 +176,76 @@ class Trading:
         return pd.DataFrame(rows).rename(columns=BOARD_MAP)
 
 
+class Finance:
+    """Báo cáo tài chính. type: KQKD (kết quả kinh doanh), CDKT (cân đối kế toán), LCTT (lưu chuyển tiền tệ),
+    CSTC (chỉ số tài chính). termtype: 1 = năm, 2 = quý. Giá trị trả về theo đồng (unit=1)."""
+
+    def __init__(self, symbol: str, **_):
+        self.symbol = symbol.upper()
+
+    def raw(self, report_type: str, termtype: int = 2, page: int = 1, page_size: int = 1) -> dict:
+        j = _req("GET", f"{SAS}/stock/finance-info/{self.symbol}",
+                 params={"page": page, "pageSize": page_size, "type": report_type, "unit": 1,
+                         "termtype": termtype, "languageid": 1})
+        if isinstance(j, dict) and isinstance(j.get("data"), dict) and "Head" not in j:
+            j = j["data"]
+        return j if isinstance(j, dict) else {}
+
+    @staticmethod
+    def _label(h: dict) -> str:
+        year = h.get("YearPeriod") or h.get("yearPeriod") or h.get("Year")
+        term = str(h.get("TermCode") or h.get("termCode") or "").upper()
+        if not year:
+            name = str(h.get("TermName") or h.get("ReportTermName") or "")
+            m = re.search(r"(?:Q|Quý\s*)(\d)\D*(\d{4})", name, re.I)
+            return f"{m.group(2)}-Q{m.group(1)}" if m else name
+        m = re.search(r"(\d)", term)
+        return f"{year}-Q{m.group(1)}" if term.startswith("Q") and m else str(year)
+
+    @classmethod
+    def parse(cls, j: dict) -> pd.DataFrame:
+        """{"Head": [kỳ...], "Content": {nhóm: [dòng...]}} → item, item_en, unit, levels, row_number, <kỳ>..."""
+        head = j.get("Head") or j.get("head") or []
+        labels = [cls._label(h) for h in head]
+        content = j.get("Content") or j.get("content") or {}
+        groups = content.values() if isinstance(content, dict) else [content]
+        out = []
+        for rows in groups:
+            for r in rows or []:
+                if not isinstance(r, dict):
+                    continue
+                rec = {"item": r.get("Name") or r.get("name") or "", "item_en": r.get("NameEn") or "",
+                       "unit": r.get("Unit"), "levels": r.get("Levels"),
+                       "row_number": r.get("ReportNormID") or r.get("ID") or len(out) + 1}
+                for k, v in r.items():
+                    m = re.match(r"^[Vv]alue(\d+)$", str(k))
+                    if m and 0 < int(m.group(1)) <= len(labels):
+                        rec[labels[int(m.group(1)) - 1]] = pd.to_numeric(v, errors="coerce")
+                out.append(rec)
+        df = pd.DataFrame(out)
+        df.attrs["periods"] = labels
+        return df
+
+    def table(self, report_type: str, periods: int = 1, termtype: int = 2, pause: float = 0.0) -> pd.DataFrame:
+        """Mỗi kỳ một lần gọi (lấy nhiều kỳ một lúc thì KBS có thể gán nhầm số giữa các kỳ)."""
+        frames = []
+        for page in range(1, periods + 1):
+            df = self.parse(self.raw(report_type, termtype, page=page, page_size=1))
+            if len(df):
+                frames.append(df)
+            if pause:
+                time.sleep(pause)
+        if not frames:
+            return pd.DataFrame()
+        base = frames[0]
+        for f in frames[1:]:
+            add = [c for c in f.columns if c not in base.columns]
+            if add:
+                key = "item" if base["item"].is_unique and f["item"].is_unique else "row_number"
+                base = base.merge(f[[key] + add], on=key, how="left")
+        return base
+
+
 def _probe():
     logging.basicConfig(level=logging.INFO)
     today = dt.date.today()
@@ -188,6 +261,8 @@ def _probe():
         "group UPCOM": lambda: Listing().symbols_by_group("UPCOM"),
         "names": lambda: Listing().symbols_by_exchange(),
         "board": lambda: Trading().price_board(["FPT", "VIX", "HPG"], get_all=True),
+        "finance KQKD FPT": lambda: Finance("FPT").table("KQKD", 2),
+        "finance CSTC FPT": lambda: Finance("FPT").table("CSTC", 1),
     }
     ok = True
     for name, fn in checks.items():

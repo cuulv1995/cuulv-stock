@@ -1,4 +1,4 @@
-"""Báo cáo tài chính theo quý (nguồn vnstock / KBS), lưu đệm trong data/fundamentals.json.
+"""Báo cáo tài chính theo quý (API KBS trực tiếp), lưu đệm trong data/fundamentals.json.
 
 Mỗi mã cần vài lần gọi nên làm mới theo lô mỗi lần chạy. Mã đến hạn khi: chưa có dữ liệu, dữ liệu cũ hơn
 REFRESH_DAYS, hoặc đang mùa báo cáo (trong SEASON_DAYS ngày sau khi quý kết thúc) mà mã chưa có quý vừa kết thúc
@@ -51,16 +51,16 @@ FIELDS = {
     "ratio": [
         ("eps_ttm", ["trailing_eps"], ["thu nhap tren moi co phan cua 4 quy"]),
         ("bvps", ["book_value_per_share"], ["gia tri so sach cua co phieu"]),
-        ("pe", ["pe_ratio"], []),
-        ("pb", ["pb_ratio"], []),
-        ("ps", ["ps_ratio"], []),
+        ("pe", ["pe_ratio"], ["chi so gia thi truong tren thu nhap"]),
+        ("pb", ["pb_ratio"], ["chi so gia thi truong tren gia tri so sach"]),
+        ("ps", ["ps_ratio"], ["chi so gia thi truong tren doanh thu thuan"]),
         ("div_yield", ["dividend_yield"], ["ty suat co tuc"]),
-        ("beta", ["beta"], []),
+        ("beta", ["beta"], ["beta"]),
         ("roe", ["roe_trailling", "roe_trailing"], ["roe binh quan 4 quy"]),
         ("roa", ["roa_trailling", "roa_trailing"], ["roa binh quan 4 quy"]),
         ("gross_margin", ["gross_margin"], ["ty suat loi nhuan gop bien"]),
         ("net_margin", ["net_margin"], ["ty suat sinh loi tren doanh thu thuan"]),
-        ("ebit_margin", ["ebit_margin"], []),
+        ("ebit_margin", ["ebit_margin"], ["ty le lai ebit"]),
         ("rev_growth", [], ["tang truong doanh thu thuan"]),
         ("np_growth", [], ["tang truong loi nhuan sau thue cua cd"]),
         ("pbt_growth", [], ["tang truong loi nhuan truoc thue"]),
@@ -71,16 +71,16 @@ FIELDS = {
         ("debt_assets", ["debt_to_assets"], ["ty so no vay tren tong tai san"]),
         ("liab_assets", ["liabilities_to_assets"], ["ty so no tren tong tai san"]),
         ("equity_assets", ["equity_to_assets", "equity_total_assets"], ["ty so von chu so huu tren tong tai san", "von chu so huu/tong tai san"]),
-        ("dso", ["days_of_sales_outstanding"], []),
-        ("dio", ["days_of_inventory_on_hand"], []),
+        ("dso", ["days_of_sales_outstanding"], ["thoi gian thu tien khach hang binh quan"]),
+        ("dio", ["days_of_inventory_on_hand"], ["thoi gian ton kho binh quan"]),
         ("nim", ["net_interest_margin"], ["ty le thu nhap lai thuan"]),
-        ("cir", ["cost_income_ratio"], []),
-        ("ldr", ["outstanding_loans_customer_deposits"], []),
+        ("cir", ["cost_income_ratio"], ["ty le chi phi hoat dong/tong thu nhap"]),
+        ("ldr", ["outstanding_loans_customer_deposits"], ["du no cho vay khach hang/tong von huy dong"]),
         ("loan_growth", [], ["tang truong du no cho vay"]),
         ("deposit_growth", [], ["tang truong huy dong von"]),
         ("nii_growth", [], ["tang truong thu nhap lai thuan"]),
         ("npl", [], ["ty le no xau", "no xau/"]),
-        ("llr", ["loan_loss_provision_ratio"], []),
+        ("llr", ["loan_loss_provision_ratio"], ["du phong rui ro tin dung/tong du no"]),
     ],
 }
 
@@ -147,53 +147,20 @@ def extract(df: pd.DataFrame | None, fields) -> dict:
 
 
 class FundSource:
-    """Lấy báo cáo tài chính qua vnstock (KBS)."""
+    """Lấy báo cáo tài chính thẳng từ API KBS (kbs_shim.Finance)."""
 
     def __init__(self, pause: float | None = None):
-        os.environ.setdefault("VNSTOCK_DISABLE_AGENT_SETUP", "1")
-        from vnstock.explorer.kbs.financial import Finance  # noqa: F401
+        from .kbs_shim import Finance
         self.Finance = Finance
-        self.pause = pause if pause is not None else (1.1 if os.environ.get("VNSTOCK_API_KEY") else 3.2)
+        self.pause = pause if pause is not None else float(os.environ.get("KBS_FUND_PAUSE", "0.5"))
 
-    def _call(self, fn):
-        for attempt in range(3):
-            try:
-                out = fn()
-                time.sleep(self.pause)
-                return out
-            except SystemExit as e:
-                err = e
-            except Exception as e:
-                err = e
-            time.sleep(15 * (attempt + 1))
-        log.warning("Báo cáo tài chính lỗi: %s", err)
-        return None
-
-    def _series(self, fin, key: str, period_type: int, limit: int, method: str):
-        """Gọi trực tiếp hàm lấy nhiều kỳ của vnstock với số kỳ mong muốn (mỗi kỳ = 1 lần gọi KBS)."""
-        from vnstock.explorer.kbs import financial as kf
-        aliases = getattr(kf, "_FINANCIAL_REPORT_KEY_ALIASES")
-        df = fin._fetch_series_data(report_type=key, period_type=period_type, report_key=aliases[key], limit=limit)
-        if df is not None and len(df) and getattr(fin, "standardize_columns", False):
-            df = fin._apply_schema_standardization(df, method)
-        time.sleep(self.pause * limit)
-        return df
+    def _series(self, fin, key: str, limit: int):
+        """Nhiều kỳ, mỗi kỳ 1 lần gọi KBS."""
+        return fin.table(key, periods=limit, termtype=2, pause=self.pause)
 
     def _ratio_latest(self, fin):
-        """Bảng chỉ số của kỳ mới nhất, lấy 1 kỳ/lần (lấy 4 kỳ một lúc thì KBS gán nhầm kỳ)."""
-        data = fin._fetch_financial_data(report_type="CSTC", period_type=2, page=1, page_size=1)
-        time.sleep(self.pause)
-        if not data or not data.get("Head"):
-            return None
-        content = data.get("Content", {}) or {}
-        rows = [r for k, v in content.items() if "Nhóm chỉ số" in k for r in (v or [])]
-        if not rows:
-            return None
-        data["Content"]["Financial Ratios Combined"] = rows
-        df = fin._parse_financial_response(data, "Financial Ratios Combined")
-        if df is not None and len(df) and getattr(fin, "standardize_columns", False):
-            df = fin._apply_schema_standardization(df, "financial_ratios")
-        return df
+        """Bảng chỉ số của kỳ mới nhất (lấy 1 kỳ/lần: lấy nhiều kỳ một lúc thì KBS gán nhầm kỳ)."""
+        return fin.table("CSTC", periods=1, termtype=2, pause=self.pause)
 
     def _try(self, label, fn, errors):
         for attempt in range(2):
@@ -206,10 +173,10 @@ class FundSource:
 
     def raw(self, symbol: str, errors: dict | None = None) -> dict:
         errors = {} if errors is None else errors
-        fin = self.Finance(symbol, period="quarter")
+        fin = self.Finance(symbol)
         # Dữ liệu năm và lưu chuyển tiền tệ của KBS bị lẫn số giữa các kỳ khi lấy theo trang → không dùng.
         return {
-            "income": self._try("income_q", lambda: self._series(fin, "KQKD", 2, 4, "income_statement"), errors),
+            "income": self._try("income_q", lambda: self._series(fin, "KQKD", 4), errors),
             "ratio": self._try("ratio", lambda: self._ratio_latest(fin), errors),
         }
 
@@ -362,6 +329,13 @@ def probe(symbols: list[str]):
             out[s][k] = {"columns": [str(c) for c in df.columns], "attrs": {a: str(v) for a, v in df.attrs.items()},
                          "rows": json.loads(df.to_json(orient="records", force_ascii=False))}
         out[s]["parsed"] = src.fetch(s, raw)
+        try:  # 1 phản hồi thô để kiểm tra cấu trúc API
+            j = src.Finance(s).raw("KQKD", 2, page=1, page_size=1)
+            out[s]["raw_kqkd"] = {"keys": list(j)[:20], "head": j.get("Head"),
+                                  "content_keys": list((j.get("Content") or {}))[:20],
+                                  "first_rows": [r for v in (j.get("Content") or {}).values() for r in (v or [])][:3]}
+        except Exception as e:
+            out[s]["raw_kqkd"] = {"error": str(e)[:300]}
     path = store.DATA / "debug" / "fund_probe.json"
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(out, ensure_ascii=False, indent=1, default=str), encoding="utf-8")
@@ -372,7 +346,7 @@ if __name__ == "__main__":
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
     ap = argparse.ArgumentParser()
     ap.add_argument("--probe", help="Danh sách mã, cách nhau bởi dấu phẩy")
-    ap.add_argument("--refresh", action="store_true", help="Làm mới các mã đến hạn trong rổ VN30/MID/SMALL")
+    ap.add_argument("--refresh", action="store_true", help="Làm mới các mã đến hạn (toàn bộ HOSE, HNX, UPCoM; ưu tiên 3 rổ HOSE)")
     ap.add_argument("--shard", default="0/1", help="i/n: làm phần thứ i trong n phần")
     ap.add_argument("--minutes", type=float, default=50)
     ap.add_argument("--merge", help="Thư mục chứa các file phần để gộp")
@@ -386,7 +360,7 @@ if __name__ == "__main__":
     if a.refresh:
         i, n = (int(x) for x in a.shard.split("/"))
         uni = store.read_json(store.UNIVERSE, {})
-        syms = [s for b in ("VN30", "MID", "SMALL") for s in uni.get(b, [])]
+        syms = [s for b in ("VN30", "MID", "SMALL", "HOSE", "HNX", "UPCOM") for s in uni.get(b, [])]
         refresh(syms, store.read_json(store.DATA / "signal_syms.json", []), 10_000, dt.date.today(),
                 seconds=a.minutes * 60, shard=(i, n), part_path=store.DATA / "fund_parts" / f"part_{i:02d}.json")
     if a.merge:

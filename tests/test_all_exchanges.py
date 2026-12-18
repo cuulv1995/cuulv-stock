@@ -1,4 +1,4 @@
-"""Mở rộng ra toàn thị trường: HOSE ngoài 3 rổ, HNX, UPCoM (nguồn vnstock/KBS giả lập).
+"""Mở rộng ra toàn thị trường: HOSE ngoài 3 rổ, HNX, UPCoM (nguồn KBS giả lập).
 
     python tests/test_all_exchanges.py
 """
@@ -15,7 +15,7 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import test_vnstock_source as base  # noqa: E402
+import test_kbs_source as base  # noqa: E402
 
 # 60 mã mỗi sàn (ngưỡng tối thiểu để nhận danh sách sàn là 50)
 HOSE_X = [f"H{i:02d}" for i in range(60)]
@@ -41,13 +41,13 @@ def run_case():
               "HNX": HNX, "UPCOM": UPCOM}
 
     def patched(p, board_day=None):
-        ctx = base.install_fake_vnstock(p, uni, board_day)
+        ctx = base.install_fake_kbs(p, uni, board_day)
         L = sys.modules  # noqa: F841
 
         class Wrap:
             def __enter__(self):
                 ctx.__enter__()
-                lst = sys.modules["vnstock.explorer.kbs.listing"].Listing
+                lst = sys.modules["mcdx.kbs_shim"].Listing
                 orig = lst.symbols_by_group
 
                 def by_group(self, group="VN30", **k):
@@ -55,7 +55,7 @@ def run_case():
                         return pd.Series(groups[group], name="symbol")
                     return orig(self, group, **k)
                 lst.symbols_by_group = by_group
-                tr = sys.modules["vnstock.explorer.kbs.trading"].Trading
+                tr = sys.modules["mcdx.kbs_shim"].Trading
                 orig_b = tr.price_board
 
                 def board(self, symbols_list, get_all=False, **k):
@@ -73,7 +73,7 @@ def run_case():
         return Wrap()
 
     env = {k: v for k, v in os.environ.items() if not k.startswith("SSI_")}
-    env["KBS_DIRECT"] = "0"
+    env["FUND_MINUTES"] = "0"  # báo cáo tài chính: không gọi API thật
     with mock.patch.dict(os.environ, env, clear=True), mock.patch("time.sleep"):
         with patched(prices[prices["date"] <= day1]), mock.patch.object(sys, "argv", ["run", "--today", day1.isoformat()]):
             run.main()

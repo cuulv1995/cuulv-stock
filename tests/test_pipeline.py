@@ -87,7 +87,7 @@ def run_case(require_style):
     uni = json.loads((tmp / "config" / "universe_default.json").read_text())
     prices = demo_prices(uni["VN30"] + uni["MID"] + ["VNINDEX"], today)
     post, get, calls = make_fake(prices, require_style)
-    env = {"SSI_CONSUMER_ID": "id", "SSI_CONSUMER_SECRET": "secret"}
+    env = {"SSI_CONSUMER_ID": "id", "SSI_CONSUMER_SECRET": "secret", "FUND_MINUTES": "0"}  # không gọi API thật
     with mock.patch.dict(os.environ, env), mock.patch("requests.Session.post", side_effect=post), \
             mock.patch("requests.Session.get", side_effect=get), mock.patch("time.sleep"), \
             mock.patch.object(sys, "argv", ["run", "--today", today.isoformat()]):

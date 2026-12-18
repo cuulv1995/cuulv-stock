@@ -1,5 +1,5 @@
 """Lệnh khớp lớn trong phiên (mặc định ≥ 80.000 cổ) từ dữ liệu khớp lệnh: TCBS iFlash Open API khi có token
-(mỗi dòng là một lần khớp riêng), nếu không thì vnstock (KBS, các phần khớp của một lệnh chủ động gộp thành một dòng).
+(mỗi dòng là một lần khớp riêng), nếu không thì KBS (các phần khớp của một lệnh chủ động gộp thành một dòng).
 
 Mỗi giao dịch có chiều chủ động: "buy" = bên mua chủ động khớp vào giá bán (mua chủ động),
 "sell" = bên bán chủ động khớp vào giá mua (bán chủ động). Khớp lệnh định kỳ mở cửa/đóng cửa (ATO/ATC)

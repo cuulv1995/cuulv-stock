@@ -1,6 +1,6 @@
-"""Chạy pipeline với nguồn vnstock giả lập (không cần mạng, không cần key SSI).
+"""Chạy pipeline với nguồn KBS giả lập (không cần mạng, không cần key SSI).
 
-    python tests/test_vnstock_source.py
+    python tests/test_kbs_source.py
 """
 import datetime as dt
 import json
@@ -8,7 +8,6 @@ import os
 import shutil
 import sys
 import tempfile
-import types
 from pathlib import Path
 from unittest import mock
 
@@ -21,7 +20,7 @@ CALLS = {"history": 0, "board": 0}
 SMALL = ["BFC", "DPR", "PAN", "TNG", "NTL"]
 
 
-def install_fake_vnstock(prices: pd.DataFrame, uni: dict, board_day=None):
+def install_fake_kbs(prices: pd.DataFrame, uni: dict, board_day=None):
     by_sym = {s: g for s, g in prices.groupby("symbol")}
 
     class Quote:
@@ -62,14 +61,8 @@ def install_fake_vnstock(prices: pd.DataFrame, uni: dict, board_day=None):
                     for i, s in enumerate(symbols_list) if s in last.index]
             return pd.DataFrame(rows)
 
-    pkg = types.ModuleType("vnstock")
-    sub = {}
-    for name in ["vnstock.explorer", "vnstock.explorer.kbs"]:
-        sub[name] = types.ModuleType(name)
-    q, l, t = (types.ModuleType(f"vnstock.explorer.kbs.{n}") for n in ("quote", "listing", "trading"))
-    q.Quote, l.Listing, t.Trading = Quote, Listing, Trading
-    mods = {"vnstock": pkg, **sub, "vnstock.explorer.kbs.quote": q, "vnstock.explorer.kbs.listing": l, "vnstock.explorer.kbs.trading": t}
-    return mock.patch.dict(sys.modules, mods)
+    # thay các lớp gọi API KBS thật bằng lớp giả lập
+    return mock.patch.multiple("mcdx.kbs_shim", Quote=Quote, Listing=Listing, Trading=Trading)
 
 
 def run_case():
@@ -85,15 +78,15 @@ def run_case():
     uni = json.loads((tmp / "config" / "universe_default.json").read_text())
     prices = demo_prices(uni["VN30"] + uni["MID"] + SMALL + ["VNINDEX"], day2)
     env = {k: v for k, v in os.environ.items() if not k.startswith("SSI_")}
-    env["KBS_DIRECT"] = "0"  # dùng lớp vnstock giả lập thay vì gọi KBS thật
+    env["FUND_MINUTES"] = "0"  # báo cáo tài chính: không gọi API thật
     with mock.patch.dict(os.environ, env, clear=True), mock.patch("time.sleep"):
         # Ngày 1: tải lịch sử
         p1 = prices[prices["date"] <= day1]
-        with install_fake_vnstock(p1, uni), mock.patch.object(sys, "argv", ["run", "--today", day1.isoformat()]):
+        with install_fake_kbs(p1, uni), mock.patch.object(sys, "argv", ["run", "--today", day1.isoformat()]):
             run.main()
         # Ngày 2: chỉ cập nhật qua bảng giá
         CALLS.update(history=0, board=0)
-        with install_fake_vnstock(prices, uni, board_day=day2), mock.patch.object(sys, "argv", ["run", "--today", day2.isoformat()]):
+        with install_fake_kbs(prices, uni, board_day=day2), mock.patch.object(sys, "argv", ["run", "--today", day2.isoformat()]):
             run.main()
     html = (tmp / "site" / "index.html").read_text()
     assert '"source":"KBS"' in html, "nguồn hiển thị sai"
@@ -127,10 +120,10 @@ def run_case():
     return tmp, dict(CALLS)
 
 
-def test_vnstock_source():
+def test_kbs_source():
     run_case()
 
 
 if __name__ == "__main__":
     tmp, calls = run_case()
-    print(f"OK (vnstock giả lập): ngày 2 dùng {calls['history']} lần gọi lịch sử + {calls['board']} lần gọi bảng giá, kết quả tại {tmp}")
+    print(f"OK (KBS giả lập): ngày 2 dùng {calls['history']} lần gọi lịch sử + {calls['board']} lần gọi bảng giá, kết quả tại {tmp}")

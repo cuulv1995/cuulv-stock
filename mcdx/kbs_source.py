@@ -1,12 +1,10 @@
-"""Nguồn dữ liệu tạm thời: thư viện vnstock (nguồn KBS), dùng khi chưa có key SSI.
+"""Nguồn dữ liệu KBS (API công khai của KB Securities, gọi trực tiếp qua kbs_shim), dùng khi chưa có key SSI.
 
 Cùng giao diện với SSIClient để run.py dùng chung:
     authenticate(), index_components(code), daily_ohlc(sym, frm, to), daily_ohlc_range(...), daily_bulk(symbols, frm, to)
 
 Khác biệt so với SSI:
-- Giá cổ phiếu KBS trả về theo nghìn đồng → nhân 1000 để lưu theo đồng như SSI.
 - Khối ngoại chỉ có trong bảng giá của phiên hiện tại → chỉ lưu được từ ngày bắt đầu chạy, không có lịch sử.
-- Giới hạn lượt gọi: khách 20 lượt/phút, đăng ký miễn phí 60 lượt/phút (đặt VNSTOCK_API_KEY trong GitHub Secrets).
 """
 from __future__ import annotations
 
@@ -17,20 +15,18 @@ import time
 
 import pandas as pd
 
-log = logging.getLogger("vnstock")
+log = logging.getLogger("kbs")
 
 GROUP = {"VN30": "VN30", "VNMIDCAP": "VNMidCap", "VNMID": "VNMidCap", "VNMidcap": "VNMidCap", "VN100": "VN100",
          "VNSMALLCAP": "VNSmallCap", "VNSML": "VNSmallCap", "VNSmallCap": "VNSmallCap"}
 INDEXES = {"VNINDEX", "VN30", "VN100", "HNXINDEX", "UPCOMINDEX"}
 
 
-class VnstockClient:
-    universe_label = "vnstock (KBS)"
+class KbsClient:
+    universe_label = "KBS"
 
     def __init__(self, pause: float | None = None, retries: int = 3):
-        os.environ.setdefault("VNSTOCK_DISABLE_AGENT_SETUP", "1")
-        # Khách: 20 lượt/phút → nghỉ ~3,2 s giữa các lần gọi; có API key: 60 lượt/phút → ~1,1 s
-        self.pause = pause if pause is not None else (1.1 if os.environ.get("VNSTOCK_API_KEY") else 3.2)
+        self.pause = pause if pause is not None else float(os.environ.get("KBS_PAUSE", "0.3"))
         self.retries = retries
         self._Quote = self._Listing = self._Trading = None
         self.intraday = False       # chạy giữa phiên (12:00)
@@ -38,31 +34,9 @@ class VnstockClient:
 
     # ------------------------------------------------------------------ setup
     def authenticate(self):
-        direct = os.environ.get("KBS_DIRECT", "1") != "0"
-        try:
-            if direct:
-                raise ImportError("dùng KBS trực tiếp")
-            from vnstock.explorer.kbs.listing import Listing
-            from vnstock.explorer.kbs.quote import Quote
-            from vnstock.explorer.kbs.trading import Trading
-        except ImportError:
-            # vnstock 4.x ngừng hoạt động từ 10/11/2026: gọi thẳng API công khai của KBS
-            from .kbs_shim import Listing, Quote, Trading
-            self.universe_label = "KBS"
-            self.pause = float(os.environ.get("KBS_PAUSE", "0.3"))
-            self._Quote, self._Listing, self._Trading = Quote, Listing, Trading
-            log.info("Dùng API KBS trực tiếp (không qua vnstock), nghỉ %.1f s giữa các lần gọi", self.pause)
-            return
+        from .kbs_shim import Listing, Quote, Trading
         self._Quote, self._Listing, self._Trading = Quote, Listing, Trading
-        key = os.environ.get("VNSTOCK_API_KEY")
-        if key:
-            try:
-                import vnstock
-                if hasattr(vnstock, "register_user"):
-                    vnstock.register_user(api_key=key)
-            except Exception as e:  # không bắt buộc
-                log.info("Không đăng ký được VNSTOCK_API_KEY (%s), chạy ở chế độ khách.", e)
-        log.info("Dùng nguồn vnstock (KBS), nghỉ %.1f s giữa các lần gọi", self.pause)
+        log.info("Dùng API KBS trực tiếp, nghỉ %.1f s giữa các lần gọi", self.pause)
 
     def _call(self, fn, *a, **k):
         last = None
@@ -71,14 +45,12 @@ class VnstockClient:
                 out = fn(*a, **k)
                 time.sleep(self.pause)
                 return out
-            except SystemExit as e:  # vnai có thể dừng khi vượt hạn mức
-                last = e
             except Exception as e:
                 last = e
             wait = 20 * (attempt + 1)
             log.warning("Nguồn KBS lỗi (%s), thử lại sau %ds", last, wait)
             time.sleep(wait)
-        raise RuntimeError(f"vnstock thất bại: {last}")
+        raise RuntimeError(f"KBS thất bại: {last}")
 
     # ------------------------------------------------------------------ endpoints
     def index_components(self, index_code: str) -> list[str]:
@@ -110,7 +82,7 @@ class VnstockClient:
         df = self._call(lambda: self._Quote(sym).history(start=frm.isoformat(), end=to.isoformat(), interval="1D"))
         if df is None or len(df) == 0:
             return []
-        # vnstock trả giá cổ phiếu theo nghìn đồng, API KBS gọi trực tiếp trả theo đồng: nhận biết theo độ lớn
+        # Giá cổ phiếu có thể theo nghìn đồng hoặc theo đồng: nhận biết theo độ lớn
         med = float(pd.to_numeric(df["close"], errors="coerce").median() or 0)
         scale = 1 if (sym in INDEXES or med >= 1000) else 1000
         out = []

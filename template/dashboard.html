@@ -681,7 +681,7 @@ function renderAnalysis(a){
         <div class="kv"><span class="k">${f.bank?"Tăng trưởng TN lãi thuần":"Tăng trưởng doanh thu"}</span><span class="v ${toneOf(f.rev_yoy)}">${pctS(f.rev_yoy)}</span><span class="s">so với cùng kỳ</span></div>
         <div class="kv"><span class="k">${f.fin?"Vốn chủ / tổng tài sản":"Nợ vay / tổng tài sản"}</span><span class="v">${f.fin?(r.equity_assets==null?"–":f1(r.equity_assets)+"%"):(r.debt_assets==null?"–":f1(r.debt_assets)+"%")}</span><span class="s">${r.beta==null?"":"beta "+f2(r.beta)}</span></div>
       </div>${qtab}
-      <p class="ana-note">Nguồn: báo cáo tài chính quý và bảng chỉ số của KBS qua vnstock, cập nhật ${f.updated?fullD(f.updated):"–"}. P/E, P/B tính theo giá hiện tại. Số liệu quý dùng để tham khảo xu hướng.</p></div>`;
+      <p class="ana-note">Nguồn: báo cáo tài chính quý và bảng chỉ số của KBS, cập nhật ${f.updated?fullD(f.updated):"–"}. P/E, P/B tính theo giá hiện tại. Số liệu quý dùng để tham khảo xu hướng.</p></div>`;
   } else fund=`<div><h3>Cơ bản doanh nghiệp</h3><p class="muted small">Báo cáo tài chính của mã này đang được tải dần (mỗi lần cập nhật làm mới một nhóm mã). Phần kỹ thuật và dòng tiền bên dưới vẫn đầy đủ.</p></div>`;
   const ma=(n,val)=>`<div class="kv"><span class="k">${n}</span><span class="v">${val==null?"–":price(val)}</span><span class="s ${val==null?"":a.price>=val?"up":"down"}">${val==null?"":(a.price>=val?"giá trên":"giá dưới")+" "+f1(Math.abs((a.price/val-1)*100))+"%"}</span></div>`;
   const pos=t.hi52>t.lo52?Math.max(0,Math.min(100,(a.price-t.lo52)/(t.hi52-t.lo52)*100)):50;
