@@ -1,67 +1,4340 @@
 {
  "FPT": {
-  "errors": {
-   "income_q": "RuntimeError: KBS HTTP 404 /stock/finance-info/FPT: No context-path matches the request URI.",
-   "ratio": "RuntimeError: KBS HTTP 404 /stock/finance-info/FPT: No context-path matches the request URI."
+  "errors": {},
+  "seconds": 6.0,
+  "income": {
+   "columns": [
+    "item",
+    "item_en",
+    "unit",
+    "levels",
+    "row_number",
+    "2026-Q3",
+    "2026-Q2",
+    "2026-Q1",
+    "2025-Q4"
+   ],
+   "attrs": {},
+   "rows": [
+    {
+     "item": "1. Doanh thu bán hàng và cung cấp dịch vụ ",
+     "item_en": "1. Revenue",
+     "unit": null,
+     "levels": 0,
+     "row_number": 2206,
+     "2026-Q3": 20258866135000.0,
+     "2026-Q2": 12485836704000.0,
+     "2026-Q1": 13810340987000.0,
+     "2025-Q4": 16064980391000.0
+    },
+    {
+     "item": "2. Các khoản giảm trừ doanh thu",
+     "item_en": "2. Deduction from revenue",
+     "unit": null,
+     "levels": 0,
+     "row_number": 2218,
+     "2026-Q3": 33415778000.0,
+     "2026-Q2": 5839498000.0,
+     "2026-Q1": 21837526000.0,
+     "2025-Q4": 6839449000.0
+    },
+    {
+     "item": "3. Doanh thu thuần về bán hàng và cung cấp dịch vụ",
+     "item_en": "3. Net revenue  ",
+     "unit": null,
+     "levels": 0,
+     "row_number": 2216,
+     "2026-Q3": 20225450357000.0,
+     "2026-Q2": 12479997207000.0,
+     "2026-Q1": 13788503461000.0,
+     "2025-Q4": 16058140942000.0
+    },
+    {
+     "item": "4. Giá vốn hàng bán ",
+     "item_en": "4. Cost of goods sold",
+     "unit": null,
+     "levels": 0,
+     "row_number": 2207,
+     "2026-Q3": 13171300027000.0,
+     "2026-Q2": 8235107316000.0,
+     "2026-Q1": 9509874281000.0,
+     "2025-Q4": 9756793038000.0
+    },
+    {
+     "item": "5. Lợi nhuận gộp về bán hàng và cung cấp dịch vụ",
+     "item_en": "5. Gross profit",
+     "unit": null,
+     "levels": 0,
+     "row_number": 2217,
+     "2026-Q3": 7054150330000.0,
+     "2026-Q2": 4244889891000.0,
+     "2026-Q1": 4278629180000.0,
+     "2025-Q4": 6301347904000.0
+    },
+    {
+     "item": "6. Lãi/Lỗ của hoạt động bán, thanh lý bất động sản đầu tư",
+     "item_en": "6. Gain/(Loss) on disposal of investment property",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5755,
+     "2026-Q3": null,
+     "2026-Q2": null,
+     "2026-Q1": null,
+     "2025-Q4": null
+    },
+    {
+     "item": "7. Doanh thu hoạt động tài chính ",
+     "item_en": "7. Financial income",
+     "unit": null,
+     "levels": 0,
+     "row_number": 2221,
+     "2026-Q3": 553701777000.0,
+     "2026-Q2": 415863869000.0,
+     "2026-Q1": 582702089000.0,
+     "2025-Q4": 573331893000.0
+    },
+    {
+     "item": "8. Chi phí tài chính ",
+     "item_en": "8. Financial expenses",
+     "unit": null,
+     "levels": 0,
+     "row_number": 2222,
+     "2026-Q3": 476741111000.0,
+     "2026-Q2": 367211385000.0,
+     "2026-Q1": 300452278000.0,
+     "2025-Q4": 311343769000.0
+    },
+    {
+     "item": "   Trong đó: Chi phí đi vay",
+     "item_en": "   Of which: Interest expense",
+     "unit": null,
+     "levels": 0,
+     "row_number": 2223,
+     "2026-Q3": 207025853000.0,
+     "2026-Q2": 179461208000.0,
+     "2026-Q1": 212582740000.0,
+     "2025-Q4": 152389538000.0
+    },
+    {
+     "item": "8. Phần lãi/lỗ trong công ty liên doanh, liên kết",
+     "item_en": "8. Share of associates and joint ventures' result",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5321,
+     "2026-Q3": 283746137000.0,
+     "2026-Q2": 666841270000.0,
+     "2026-Q1": 756557226000.0,
+     "2025-Q4": 136730337000.0
+    },
+    {
+     "item": "9. Chi phí bán hàng ",
+     "item_en": "9. Selling expenses",
+     "unit": null,
+     "levels": 0,
+     "row_number": 2227,
+     "2026-Q3": 2045175725000.0,
+     "2026-Q2": 1002337155000.0,
+     "2026-Q1": 1149052846000.0,
+     "2025-Q4": 1828785929000.0
+    },
+    {
+     "item": "10. Chi phí quản lý doanh nghiệp ",
+     "item_en": "10. General and administrative expenses",
+     "unit": null,
+     "levels": 0,
+     "row_number": 2224,
+     "2026-Q3": 1892395898000.0,
+     "2026-Q2": 1210282663000.0,
+     "2026-Q1": 1282590328000.0,
+     "2025-Q4": 1877437057000.0
+    },
+    {
+     "item": "11. Lợi nhuận thuần từ hoạt động kinh doanh",
+     "item_en": "11. Operating profit ",
+     "unit": null,
+     "levels": 0,
+     "row_number": 2208,
+     "2026-Q3": 3477285511000.0,
+     "2026-Q2": 2747763827000.0,
+     "2026-Q1": 2885793043000.0,
+     "2025-Q4": 2993843379000.0
+    },
+    {
+     "item": "12. Thu nhập khác ",
+     "item_en": "12. Other income",
+     "unit": null,
+     "levels": 0,
+     "row_number": 2225,
+     "2026-Q3": 40088827000.0,
+     "2026-Q2": 61674012000.0,
+     "2026-Q1": 28202700000.0,
+     "2025-Q4": 39212522000.0
+    },
+    {
+     "item": "13. Chi phí khác ",
+     "item_en": "13. Other expenses",
+     "unit": null,
+     "levels": 0,
+     "row_number": 2226,
+     "2026-Q3": 18969734000.0,
+     "2026-Q2": 5593558000.0,
+     "2026-Q1": 3519930000.0,
+     "2025-Q4": 8362390000.0
+    },
+    {
+     "item": "14. Lợi nhuận khác",
+     "item_en": "14. Other profit ",
+     "unit": null,
+     "levels": 0,
+     "row_number": 2209,
+     "2026-Q3": 21119093000.0,
+     "2026-Q2": 56080455000.0,
+     "2026-Q1": 24682769000.0,
+     "2025-Q4": 30850132000.0
+    },
+    {
+     "item": "Phần lợi nhuận/lỗ từ công ty liên kết liên doanh",
+     "item_en": "Share of associates and joint ventures' result",
+     "unit": null,
+     "levels": 0,
+     "row_number": 2210,
+     "2026-Q3": null,
+     "2026-Q2": null,
+     "2026-Q1": null,
+     "2025-Q4": null
+    },
+    {
+     "item": "15. Tổng lợi nhuận kế toán trước thuế",
+     "item_en": "15. Profit before tax",
+     "unit": null,
+     "levels": 0,
+     "row_number": 2211,
+     "2026-Q3": 3498404604000.0,
+     "2026-Q2": 2803844282000.0,
+     "2026-Q1": 2910475812000.0,
+     "2025-Q4": 3024693511000.0
+    },
+    {
+     "item": "16. Chi phí thuế TNDN hiện hành",
+     "item_en": "16. Current corporate income tax expenses",
+     "unit": null,
+     "levels": 0,
+     "row_number": 2219,
+     "2026-Q3": 487956258000.0,
+     "2026-Q2": 454678597000.0,
+     "2026-Q1": 268615100000.0,
+     "2025-Q4": 377287600000.0
+    },
+    {
+     "item": "17. Chi phí thuế TNDN hoãn lại ",
+     "item_en": "17. Deferred income tax expenses (*)",
+     "unit": null,
+     "levels": 0,
+     "row_number": 2220,
+     "2026-Q3": 22299783000.0,
+     "2026-Q2": -127624149000.0,
+     "2026-Q1": 71454591000.0,
+     "2025-Q4": 51848431000.0
+    },
+    {
+     "item": "18. Lợi nhuận sau thuế thu nhập doanh nghiệp",
+     "item_en": "18. Net profit after tax",
+     "unit": null,
+     "levels": 0,
+     "row_number": 2212,
+     "2026-Q3": 2988148563000.0,
+     "2026-Q2": 2476789833000.0,
+     "2026-Q1": 2570406122000.0,
+     "2025-Q4": 2595557480000.0
+    },
+    {
+     "item": "Lợi ích của cổ đông thiểu số",
+     "item_en": "Minority Interest",
+     "unit": null,
+     "levels": 0,
+     "row_number": 2213,
+     "2026-Q3": 485444191000.0,
+     "2026-Q2": -10581754000.0,
+     "2026-Q1": 2752085000.0,
+     "2025-Q4": 421256094000.0
+    },
+    {
+     "item": "Lợi nhuận sau thuế của cổ đông của Công ty mẹ",
+     "item_en": "Profit after tax for shareholders of parent company",
+     "unit": null,
+     "levels": 0,
+     "row_number": 2214,
+     "2026-Q3": 2502704372000.0,
+     "2026-Q2": 2487371587000.0,
+     "2026-Q1": 2567654036000.0,
+     "2025-Q4": 2174301387000.0
+    },
+    {
+     "item": "19. Lãi cơ bản trên cổ phiếu (VNÐ)",
+     "item_en": "19. Earnings per share (VND)",
+     "unit": null,
+     "levels": 0,
+     "row_number": 2215,
+     "2026-Q3": 1168.0,
+     "2026-Q2": 1460.0,
+     "2026-Q1": 1507.0,
+     "2025-Q4": 1478.0
+    },
+    {
+     "item": "20. Lãi suy giảm trên cổ phiếu (*)",
+     "item_en": "20. Diluted earnings per share",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5316,
+     "2026-Q3": 1000.0,
+     "2026-Q2": 1000.0,
+     "2026-Q1": 2000.0,
+     "2025-Q4": 1000.0
+    }
+   ]
   },
-  "seconds": 61.7,
-  "income": null,
-  "ratio": null,
-  "parsed": null,
+  "ratio": {
+   "columns": [
+    "item",
+    "item_en",
+    "unit",
+    "levels",
+    "row_number",
+    "2026-Q3"
+   ],
+   "attrs": {
+    "periods": "['2026-Q3']"
+   },
+   "rows": [
+    {
+     "item": "Thu nhập trên mỗi cổ phần của 4 quý gần nhất (EPS)",
+     "item_en": "Trailing EPS",
+     "unit": "VNĐ",
+     "levels": 0,
+     "row_number": 53,
+     "2026-Q3": 6016.81
+    },
+    {
+     "item": "Giá trị sổ sách của cổ phiếu (BVPS)",
+     "item_en": "Book value per share (BVPS)",
+     "unit": "VNĐ",
+     "levels": 0,
+     "row_number": 54,
+     "2026-Q3": 25682.0
+    },
+    {
+     "item": "Chỉ số giá thị trường trên thu nhập (P/E)",
+     "item_en": "P/E",
+     "unit": "Lần",
+     "levels": 0,
+     "row_number": 55,
+     "2026-Q3": 15.92
+    },
+    {
+     "item": "Chỉ số giá thị trường trên giá trị sổ sách (P/B)",
+     "item_en": "P/B",
+     "unit": "Lần",
+     "levels": 0,
+     "row_number": 57,
+     "2026-Q3": 3.73
+    },
+    {
+     "item": "Chỉ số giá thị trường trên doanh thu thuần (P/S)",
+     "item_en": "P/S",
+     "unit": "Lần",
+     "levels": 0,
+     "row_number": 58,
+     "2026-Q3": 8.07
+    },
+    {
+     "item": "Tỷ suất cổ tức",
+     "item_en": "Dividend yield",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 60,
+     "2026-Q3": 2.09
+    },
+    {
+     "item": "Beta",
+     "item_en": "Beta",
+     "unit": "Lần",
+     "levels": 0,
+     "row_number": 61,
+     "2026-Q3": 0.64
+    },
+    {
+     "item": "Giá trị doanh nghiệp trên lợi nhuận trước thuế và lãi vay (EV/EBIT)",
+     "item_en": "EV/EBIT",
+     "unit": "Lần",
+     "levels": 0,
+     "row_number": 102,
+     "2026-Q3": 48.85
+    },
+    {
+     "item": "Giá trị doanh nghiệp trên lợi nhuận trước thuế, khấu hao và lãi vay (EV/EBITDA)",
+     "item_en": "EV/EBITDA",
+     "unit": "Lần",
+     "levels": 0,
+     "row_number": 103,
+     "2026-Q3": 29.69
+    },
+    {
+     "item": "Tỷ suất lợi nhuận gộp biên",
+     "item_en": "Gross profit margin",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 41,
+     "2026-Q3": 34.88
+    },
+    {
+     "item": "Tỷ lệ lãi EBIT",
+     "item_en": "EBIT margin",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 42,
+     "2026-Q3": 18.32
+    },
+    {
+     "item": "Tỷ lệ lãi EBITDA",
+     "item_en": "EBITDA/Net revenue",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 43,
+     "2026-Q3": 21.29
+    },
+    {
+     "item": "Tỷ suất sinh lợi trên doanh thu thuần",
+     "item_en": "Net profit margin",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 44,
+     "2026-Q3": 14.77
+    },
+    {
+     "item": "Tỷ suất lợi nhuận trên vốn chủ sở hữu bình quân (ROEA)",
+     "item_en": "ROE",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 45,
+     "2026-Q3": 6.93
+    },
+    {
+     "item": "Tỷ suất sinh lợi trên vốn dài hạn bình quân (ROCE)",
+     "item_en": "Return on capital employed (ROCE)",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 46,
+     "2026-Q3": 7.97
+    },
+    {
+     "item": "Tỷ suất sinh lợi trên tổng tài sản bình quân (ROAA)",
+     "item_en": "ROA",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 47,
+     "2026-Q3": 2.93
+    },
+    {
+     "item": "ROE bình quân 4 quý gần nhất",
+     "item_en": "ROE Trailling",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 122,
+     "2026-Q3": 27.23
+    },
+    {
+     "item": "ROA bình quân 4 quý gần nhất",
+     "item_en": "ROA Trailling",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 123,
+     "2026-Q3": 11.48
+    },
+    {
+     "item": "Tăng trưởng  doanh thu thuần",
+     "item_en": "Net revenue",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 30,
+     "2026-Q3": 14.87
+    },
+    {
+     "item": "Tăng trưởng  lợi nhuận gộp",
+     "item_en": "Gross profit",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 31,
+     "2026-Q3": 8.88
+    },
+    {
+     "item": "Tăng trưởng lợi nhuận trước thuế ",
+     "item_en": "Profit before tax",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 32,
+     "2026-Q3": 18.2
+    },
+    {
+     "item": "Tăng trưởng lợi nhuận sau thuế của CĐ công ty mẹ",
+     "item_en": "Profit after tax for shareholders of the parent company",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 33,
+     "2026-Q3": 19.92
+    },
+    {
+     "item": "Tăng trưởng tổng tài sản",
+     "item_en": "Total assets",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 34,
+     "2026-Q3": 22.32
+    },
+    {
+     "item": "Tăng trưởng nợ dài hạn",
+     "item_en": "Long-term liabilities",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 35,
+     "2026-Q3": 93.93
+    },
+    {
+     "item": "Tăng trưởng nợ phải trả",
+     "item_en": "Liabilities",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 36,
+     "2026-Q3": 22.42
+    },
+    {
+     "item": "Tăng trưởng vốn chủ sở hữu",
+     "item_en": "Owner's equity",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 37,
+     "2026-Q3": 22.22
+    },
+    {
+     "item": "Tăng trưởng vốn điều lệ",
+     "item_en": "Charter capital",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 38,
+     "2026-Q3": 15.8
+    },
+    {
+     "item": "Tỷ số thanh toán bằng tiền mặt",
+     "item_en": "Cash ratio",
+     "unit": "Lần",
+     "levels": 0,
+     "row_number": 1,
+     "2026-Q3": 0.25
+    },
+    {
+     "item": "Tỷ số thanh toán nhanh",
+     "item_en": "Quick ratio",
+     "unit": "Lần",
+     "levels": 0,
+     "row_number": 2,
+     "2026-Q3": 1.35
+    },
+    {
+     "item": "Tỷ số thanh toán nhanh  (Đã loại trừ HTK, Phải thu ngắn hạn - Tham khảo)",
+     "item_en": "Quick ratio (except: Inventories,  Short-term receivables - reference)",
+     "unit": "Lần",
+     "levels": 0,
+     "row_number": 3,
+     "2026-Q3": 0.97
+    },
+    {
+     "item": "Tỷ số thanh toán hiện hành (ngắn hạn)",
+     "item_en": "Short-term ratio",
+     "unit": "Lần",
+     "levels": 0,
+     "row_number": 4,
+     "2026-Q3": 1.4
+    },
+    {
+     "item": "Khả năng thanh toán lãi vay",
+     "item_en": "Interest coverage",
+     "unit": "Lần",
+     "levels": 0,
+     "row_number": 5,
+     "2026-Q3": 17.9
+    },
+    {
+     "item": "Vòng quay phải thu khách hàng",
+     "item_en": "Receivables turnover",
+     "unit": "Vòng",
+     "levels": 0,
+     "row_number": 62,
+     "2026-Q3": 1.67
+    },
+    {
+     "item": "Thời gian thu tiền khách hàng bình quân",
+     "item_en": "Days of sales outstanding",
+     "unit": "Ngày",
+     "levels": 0,
+     "row_number": 63,
+     "2026-Q3": 218.26
+    },
+    {
+     "item": "Vòng quay hàng tồn kho",
+     "item_en": "Inventory turnover",
+     "unit": "Vòng",
+     "levels": 0,
+     "row_number": 64,
+     "2026-Q3": 6.25
+    },
+    {
+     "item": "Thời gian tồn kho bình quân",
+     "item_en": "Days of inventory on hand",
+     "unit": "Ngày",
+     "levels": 0,
+     "row_number": 65,
+     "2026-Q3": 58.44
+    },
+    {
+     "item": "Vòng quay phải trả nhà cung cấp",
+     "item_en": "Payables turnover",
+     "unit": "Vòng",
+     "levels": 0,
+     "row_number": 66,
+     "2026-Q3": 3.86
+    },
+    {
+     "item": "Thời gian trả tiền khách hàng bình quân",
+     "item_en": "Number of days of payables",
+     "unit": "Ngày",
+     "levels": 0,
+     "row_number": 67,
+     "2026-Q3": 94.56
+    },
+    {
+     "item": "Vòng quay tài sản cố định (Hiệu suất sử dụng tài sản cố định)",
+     "item_en": "Fixed asset turnover",
+     "unit": "Vòng",
+     "levels": 0,
+     "row_number": 68,
+     "2026-Q3": 1.18
+    },
+    {
+     "item": "Vòng quay tổng tài sản (Hiệu suất sử dụng toàn bộ tài sản)",
+     "item_en": "Total asset turnover",
+     "unit": "Vòng",
+     "levels": 0,
+     "row_number": 69,
+     "2026-Q3": 0.24
+    },
+    {
+     "item": "Vòng quay vốn chủ sở hữu",
+     "item_en": "Equity turnover",
+     "unit": "Vòng",
+     "levels": 0,
+     "row_number": 70,
+     "2026-Q3": 0.47
+    },
+    {
+     "item": "Tỷ số Nợ ngắn hạn trên Tổng nợ phải trả",
+     "item_en": "Short-term liabilities to total liabilities",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 6,
+     "2026-Q3": 93.72
+    },
+    {
+     "item": "Tỷ số Nợ vay trên Tổng tài sản",
+     "item_en": "Debt to assets",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 7,
+     "2026-Q3": 23.92
+    },
+    {
+     "item": "Tỷ số Nợ trên Tổng tài sản",
+     "item_en": "Liabilities to assets",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 8,
+     "2026-Q3": 50.33
+    },
+    {
+     "item": "Tỷ số Vốn chủ sở hữu trên Tổng tài sản",
+     "item_en": "Equity to assets",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 9,
+     "2026-Q3": 49.66
+    },
+    {
+     "item": "Tỷ số Nợ ngắn hạn trên Vốn chủ sở hữu",
+     "item_en": "Short-term liabilities to equity",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 10,
+     "2026-Q3": 94.98
+    },
+    {
+     "item": "Tỷ số Nợ vay trên Vốn chủ sở hữu",
+     "item_en": "Debt to equity",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 11,
+     "2026-Q3": 48.17
+    },
+    {
+     "item": "Tỷ số Nợ trên Vốn chủ sở hữu",
+     "item_en": "Liabilities to equity",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 12,
+     "2026-Q3": 101.35
+    },
+    {
+     "item": "Tỷ số dòng tiền HĐKD trên doanh thu thuần",
+     "item_en": "Accrual ratio CF",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 48,
+     "2026-Q3": 0.0
+    },
+    {
+     "item": "Khả năng chi trả nợ ngắn hạn từ dòng tiền HĐKD",
+     "item_en": "Cash to income ",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 49,
+     "2026-Q3": 0.0
+    },
+    {
+     "item": "Khả năng chi trả nợ ngắn hạn từ lưu chuyển tiền thuần trong kỳ",
+     "item_en": "Net cash flows/Short -term liabilities ",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 50,
+     "2026-Q3": 0.0
+    },
+    {
+     "item": "Tỷ lệ dồn tích (Phương pháp Cân đối kế toán)",
+     "item_en": "Accrual ratio (Balance sheet method)",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 95,
+     "2026-Q3": 0.0
+    },
+    {
+     "item": "Tỷ lệ dồn tích (Phương pháp Dòng tiền)",
+     "item_en": "Accrual ratio (Cash flow method)",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 96,
+     "2026-Q3": 0.0
+    },
+    {
+     "item": "Dòng tiền từ HĐKD trên Tổng tài sản",
+     "item_en": "Cash return to assets",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 97,
+     "2026-Q3": 0.0
+    },
+    {
+     "item": "Dòng tiền từ HĐKD trên Vốn chủ sở hữu",
+     "item_en": "Cash return on equity ",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 98,
+     "2026-Q3": 0.0
+    },
+    {
+     "item": "Dòng tiền từ HĐKD trên Lợi nhuận thuần từ HĐKD",
+     "item_en": "Cash to income",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 99,
+     "2026-Q3": 0.0
+    },
+    {
+     "item": "Khả năng thanh toán nợ từ dòng tiền HĐKD",
+     "item_en": "Debt coverage",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 100,
+     "2026-Q3": 0.0
+    },
+    {
+     "item": "Dòng tiền từ HĐKD trên mỗi cổ phần (CPS)",
+     "item_en": "Cash flow per share (CPS)",
+     "unit": "VNĐ",
+     "levels": 0,
+     "row_number": 101,
+     "2026-Q3": 0.0
+    },
+    {
+     "item": "Giá vốn hàng bán/Doanh thu thuần",
+     "item_en": "Cost of goods sold/Net revenue",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 25,
+     "2026-Q3": 65.12
+    },
+    {
+     "item": "Chi phí bán hàng/Doanh thu thuần",
+     "item_en": "Selling expenses/Net revenue",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 27,
+     "2026-Q3": 10.11
+    },
+    {
+     "item": "Chi phí quản lý doanh nghiệp/Doanh thu thuần",
+     "item_en": "General and Administrative expenses/Net revenue",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 28,
+     "2026-Q3": 9.36
+    },
+    {
+     "item": "Chi phí lãi vay/Doanh thu thuần",
+     "item_en": "Interest expenses/Net revenue",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 29,
+     "2026-Q3": 1.02
+    },
+    {
+     "item": "Tài sản ngắn hạn/Tổng tài sản",
+     "item_en": "Short-term assets/Total assets",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 13,
+     "2026-Q3": 65.96
+    },
+    {
+     "item": "Tiền/Tài sản ngắn hạn",
+     "item_en": "Cash/Short-term assets",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 14,
+     "2026-Q3": 18.14
+    },
+    {
+     "item": "Đầu tư tài chính ngắn hạn/Tài sản ngắn hạn",
+     "item_en": "Short-term investments/Short-term assets",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 15,
+     "2026-Q3": 50.97
+    },
+    {
+     "item": "Phải thu ngắn hạn/Tài sản ngắn hạn",
+     "item_en": "Short-term receivables/Short-term assets",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 16,
+     "2026-Q3": 24.78
+    },
+    {
+     "item": "Hàng tồn kho/Tài sản ngắn hạn",
+     "item_en": "Inventory/Short-term assets",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 17,
+     "2026-Q3": 3.73
+    },
+    {
+     "item": "Tài sản ngắn hạn khác/Tài sản ngắn hạn",
+     "item_en": "Other Short-term assets/Short-term assets",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 18,
+     "2026-Q3": 2.38
+    },
+    {
+     "item": "Tài sản dài hạn/Tổng tài sản",
+     "item_en": "Long-term assets/Total assets",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 19,
+     "2026-Q3": 34.04
+    },
+    {
+     "item": "Tài sản cố định/Tổng tài sản",
+     "item_en": "Fixed assets/Total assets",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 20,
+     "2026-Q3": 19.67
+    },
+    {
+     "item": "Tài sản cố định hữu hình/Tài sản cố định",
+     "item_en": "Tangible fixed assets/Fixed assets",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 21,
+     "2026-Q3": 88.78
+    },
+    {
+     "item": "Tài sản thuê tài chính/Tài sản cố định",
+     "item_en": "Finance lease/Fixed assets",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 22,
+     "2026-Q3": 0.01
+    },
+    {
+     "item": "Tài sản vô hình/Tài sản cố định",
+     "item_en": "Intangible fixed assets/Fixed assets",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 23,
+     "2026-Q3": 11.21
+    },
+    {
+     "item": "XDCBDD/Tài sản cố định",
+     "item_en": "Construction in progress/Fixed assets",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 24,
+     "2026-Q3": 9.26
+    }
+   ]
+  },
+  "parsed": {
+   "income": {
+    "revenue": {
+     "2025-Q4": 16058140942000.0,
+     "2026-Q1": 13788503461000.0,
+     "2026-Q2": 12479997207000.0,
+     "2026-Q3": 20225450357000.0
+    },
+    "gross_profit": {
+     "2025-Q4": 6301347904000.0,
+     "2026-Q1": 4278629180000.0,
+     "2026-Q2": 4244889891000.0,
+     "2026-Q3": 7054150330000.0
+    },
+    "operating_profit": {
+     "2025-Q4": 2993843379000.0,
+     "2026-Q1": 2885793043000.0,
+     "2026-Q2": 2747763827000.0,
+     "2026-Q3": 3477285511000.0
+    },
+    "pbt": {
+     "2025-Q4": 3024693511000.0,
+     "2026-Q1": 2910475812000.0,
+     "2026-Q2": 2803844282000.0,
+     "2026-Q3": 3498404604000.0
+    },
+    "net_profit": {
+     "2025-Q4": 2174301387000.0,
+     "2026-Q1": 2567654036000.0,
+     "2026-Q2": 2487371587000.0,
+     "2026-Q3": 2502704372000.0
+    },
+    "net_profit_total": {
+     "2025-Q4": 2595557480000.0,
+     "2026-Q1": 2570406122000.0,
+     "2026-Q2": 2476789833000.0,
+     "2026-Q3": 2988148563000.0
+    }
+   },
+   "ratio": {
+    "eps_ttm": {
+     "2026-Q3": 6016.81
+    },
+    "bvps": {
+     "2026-Q3": 25682.0
+    },
+    "pe": {
+     "2026-Q3": 15.92
+    },
+    "pb": {
+     "2026-Q3": 3.73
+    },
+    "ps": {
+     "2026-Q3": 8.07
+    },
+    "div_yield": {
+     "2026-Q3": 2.09
+    },
+    "beta": {
+     "2026-Q3": 0.64
+    },
+    "roe": {
+     "2026-Q3": 27.23
+    },
+    "roa": {
+     "2026-Q3": 11.48
+    },
+    "gross_margin": {
+     "2026-Q3": 34.88
+    },
+    "net_margin": {
+     "2026-Q3": 14.77
+    },
+    "ebit_margin": {
+     "2026-Q3": 18.32
+    },
+    "rev_growth": {
+     "2026-Q3": 14.87
+    },
+    "np_growth": {
+     "2026-Q3": 19.92
+    },
+    "pbt_growth": {
+     "2026-Q3": 18.2
+    },
+    "equity_growth": {
+     "2026-Q3": 22.22
+    },
+    "current_ratio": {
+     "2026-Q3": 1.4
+    },
+    "quick_ratio": {
+     "2026-Q3": 1.35
+    },
+    "interest_cover": {
+     "2026-Q3": 17.9
+    },
+    "debt_assets": {
+     "2026-Q3": 23.92
+    },
+    "liab_assets": {
+     "2026-Q3": 50.33
+    },
+    "equity_assets": {
+     "2026-Q3": 49.66
+    },
+    "dso": {
+     "2026-Q3": 218.26
+    },
+    "dio": {
+     "2026-Q3": 58.44
+    }
+   },
+   "updated": "2026-12-18",
+   "units": {
+    "income": null,
+    "ratio": null
+   }
+  },
   "raw_kqkd": {
-   "error": "KBS HTTP 404 /stock/finance-info/FPT: No context-path matches the request URI."
+   "keys": [
+    "Audit",
+    "Unit",
+    "Head",
+    "Content"
+   ],
+   "head": [
+    {
+     "ID": 1,
+     "CompanyID": 191,
+     "YearPeriod": 2026,
+     "TermCode": "Q3",
+     "TermName": "Quý 3",
+     "TermNameEN": "Quarter 3",
+     "ReportTermID": 4,
+     "DisplayOrdering": 18,
+     "United": "HN",
+     "AuditedStatus": "CKT",
+     "PeriodBegin": "202607",
+     "PeriodEnd": "202609",
+     "ReportDate": "2026-10-22T00:00:00",
+     "CreatedDate": "2026-10-29T08:08:38.107",
+     "AuditStatusID": 4,
+     "LastUpdate": "2026-10-31T23:00:05.663",
+     "DatePubDepartment": "2026-10-28T00:00:00",
+     "TotalRow": 58,
+     "BusinessType": 1
+    }
+   ],
+   "content_keys": [
+    "Kết quả kinh doanh"
+   ],
+   "first_rows": [
+    {
+     "ID": 1,
+     "ReportNormID": 2206,
+     "Name": "1. Doanh thu bán hàng và cung cấp dịch vụ ",
+     "NameEn": "1. Revenue",
+     "CssStyle": "NormalB",
+     "ParentReportNormID": 2216,
+     "ReportComponentName": "Kết quả kinh doanh",
+     "ReportComponentNameEn": "Income Statement",
+     "Unit": null,
+     "UnitEn": null,
+     "OrderType": null,
+     "OrderingComponent": null,
+     "RowNumber": null,
+     "ReportComponentTypeID": null,
+     "ChildTotal": 0,
+     "Levels": 0,
+     "Value1": 20258866135000,
+     "Value2": null,
+     "Value3": null,
+     "Value4": null
+    },
+    {
+     "ID": 2,
+     "ReportNormID": 2218,
+     "Name": "2. Các khoản giảm trừ doanh thu",
+     "NameEn": "2. Deduction from revenue",
+     "CssStyle": "Normal",
+     "ParentReportNormID": 2216,
+     "ReportComponentName": "Kết quả kinh doanh",
+     "ReportComponentNameEn": "Income Statement",
+     "Unit": null,
+     "UnitEn": null,
+     "OrderType": null,
+     "OrderingComponent": null,
+     "RowNumber": null,
+     "ReportComponentTypeID": null,
+     "ChildTotal": 0,
+     "Levels": 0,
+     "Value1": 33415778000,
+     "Value2": null,
+     "Value3": null,
+     "Value4": null
+    },
+    {
+     "ID": 3,
+     "ReportNormID": 2216,
+     "Name": "3. Doanh thu thuần về bán hàng và cung cấp dịch vụ",
+     "NameEn": "3. Net revenue  ",
+     "CssStyle": "NormalB",
+     "ParentReportNormID": 2217,
+     "ReportComponentName": "Kết quả kinh doanh",
+     "ReportComponentNameEn": "Income Statement",
+     "Unit": null,
+     "UnitEn": null,
+     "OrderType": null,
+     "OrderingComponent": null,
+     "RowNumber": null,
+     "ReportComponentTypeID": null,
+     "ChildTotal": 0,
+     "Levels": 0,
+     "Value1": 20225450357000,
+     "Value2": null,
+     "Value3": null,
+     "Value4": null
+    }
+   ]
   }
  },
  "VCB": {
-  "errors": {
-   "income_q": "RuntimeError: KBS HTTP 404 /stock/finance-info/VCB: No context-path matches the request URI.",
-   "ratio": "RuntimeError: KBS HTTP 404 /stock/finance-info/VCB: No context-path matches the request URI."
+  "errors": {},
+  "seconds": 4.7,
+  "income": {
+   "columns": [
+    "item",
+    "item_en",
+    "unit",
+    "levels",
+    "row_number",
+    "2026-Q3",
+    "2026-Q2",
+    "2026-Q1",
+    "2025-Q4"
+   ],
+   "attrs": {},
+   "rows": [
+    {
+     "item": "1. Thu nhập lãi và các khoản thu nhập tương tự",
+     "item_en": "1. Interest income and similar income",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4399,
+     "2026-Q3": 28613751000000.0,
+     "2026-Q2": 32091990000000.0,
+     "2026-Q1": 36472753000000,
+     "2025-Q4": 24574904000000.0
+    },
+    {
+     "item": "2. Chi phí lãi và các chi phí tương tự",
+     "item_en": "2. Interest expense and similar expenses",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4396,
+     "2026-Q3": 12443961000000.0,
+     "2026-Q2": 14440907000000.0,
+     "2026-Q1": 17330992000000,
+     "2025-Q4": 10887751000000.0
+    },
+    {
+     "item": "I. Thu nhập lãi thuần",
+     "item_en": "I. Net interest income ",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4385,
+     "2026-Q3": 16169790000000.0,
+     "2026-Q2": 17651083000000.0,
+     "2026-Q1": 19141761000000,
+     "2025-Q4": 13687153000000.0
+    },
+    {
+     "item": "3. Thu nhập từ hoạt động dịch vụ",
+     "item_en": "3. Fee and commission income",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4397,
+     "2026-Q3": 3288248000000.0,
+     "2026-Q2": 2936086000000.0,
+     "2026-Q1": 2939238000000,
+     "2025-Q4": 2727520000000.0
+    },
+    {
+     "item": "4. Chi phí hoạt động dịch vụ",
+     "item_en": "4. Fee and commission expenses",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4398,
+     "2026-Q3": 2423624000000.0,
+     "2026-Q2": 1992671000000.0,
+     "2026-Q1": 2079556000000,
+     "2025-Q4": 1921556000000.0
+    },
+    {
+     "item": "II. Lãi/lỗ thuần từ hoạt động dịch vụ",
+     "item_en": "II. Net fee and commission income ",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4386,
+     "2026-Q3": 864624000000.0,
+     "2026-Q2": 943415000000.0,
+     "2026-Q1": 859682000000,
+     "2025-Q4": 805964000000.0
+    },
+    {
+     "item": "III. Lãi/lỗ thuần từ hoạt động kinh doanh ngoại hối và vàng",
+     "item_en": "III. Net gain/(loss) from foreign currencies and gold trading",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4387,
+     "2026-Q3": 1226361000000.0,
+     "2026-Q2": 1677737000000.0,
+     "2026-Q1": 2154294000000,
+     "2025-Q4": 2023940000000.0
+    },
+    {
+     "item": "IV. Lãi/lỗ thuần từ mua bán chứng khoán kinh doanh",
+     "item_en": "IV. Net gain/(loss) from trading securities",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4388,
+     "2026-Q3": 30874000000.0,
+     "2026-Q2": -7136000000.0,
+     "2026-Q1": 94881000000,
+     "2025-Q4": 36488000000.0
+    },
+    {
+     "item": "V. Lãi/lỗ thuần từ mua bán chứng khoán đầu tư",
+     "item_en": "V. Net gain/(loss) from investment securities",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4389,
+     "2026-Q3": null,
+     "2026-Q2": null,
+     "2026-Q1": 2522000000,
+     "2025-Q4": null
+    },
+    {
+     "item": "5. Thu nhập từ hoạt động khác",
+     "item_en": "5. Other income",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4394,
+     "2026-Q3": 1677141000000.0,
+     "2026-Q2": 1267597000000.0,
+     "2026-Q1": 4687411000000,
+     "2025-Q4": 1017049000000.0
+    },
+    {
+     "item": "6. Chi phí hoạt động khác",
+     "item_en": "6. Other expenses",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4395,
+     "2026-Q3": 833124000000.0,
+     "2026-Q2": 410488000000.0,
+     "2026-Q1": 628855000000,
+     "2025-Q4": 354171000000.0
+    },
+    {
+     "item": "VI. Lãi/lỗ thuần từ hoạt động khác",
+     "item_en": "VI. Net other income ",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4390,
+     "2026-Q3": 844017000000.0,
+     "2026-Q2": 857109000000.0,
+     "2026-Q1": 4058556000000,
+     "2025-Q4": 662878000000.0
+    },
+    {
+     "item": "VII. Thu nhập từ góp vốn, mua cổ phần",
+     "item_en": "VII. Income from capital contribution and long-term investments",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4393,
+     "2026-Q3": 36829000000.0,
+     "2026-Q2": 57602000000.0,
+     "2026-Q1": 59905000000,
+     "2025-Q4": 48303000000.0
+    },
+    {
+     "item": "VIII. Chi phí hoạt động",
+     "item_en": "VIII. Operating expenses",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4391,
+     "2026-Q3": 7437685000000.0,
+     "2026-Q2": 6884055000000.0,
+     "2026-Q1": 8449251000000,
+     "2025-Q4": 5652437000000.0
+    },
+    {
+     "item": "IX. Lợi nhuận thuần từ hoạt động kinh doanh trước chi phí dự phòng rủi ro tín dụng (I+II+III+IV+V+VI+VII-VIII)",
+     "item_en": "IX. Operating profit before provision for credit losses",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4376,
+     "2026-Q3": 11734810000000.0,
+     "2026-Q2": 14295755000000.0,
+     "2026-Q1": 17922350000000,
+     "2025-Q4": 11612289000000.0
+    },
+    {
+     "item": "X. Chi phí dự phòng rủi ro tín dụng",
+     "item_en": "X. Provision for credit losses",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4392,
+     "2026-Q3": 847507000000.0,
+     "2026-Q2": 2493102000000.0,
+     "2026-Q1": 502625000000,
+     "2025-Q4": 752356000000.0
+    },
+    {
+     "item": "XI. Tổng lợi nhuận trước thuế (IX-X)",
+     "item_en": "XI. Profit before tax ",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4377,
+     "2026-Q3": 10887303000000.0,
+     "2026-Q2": 11802653000000.0,
+     "2026-Q1": 17419725000000,
+     "2025-Q4": 10859933000000.0
+    },
+    {
+     "item": "7. Chi phí thuế TNDN hiện hành",
+     "item_en": "7. Current corporate income tax expenses",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4383,
+     "2026-Q3": 1269144000000.0,
+     "2026-Q2": 2343764000000.0,
+     "2026-Q1": 2871568000000,
+     "2025-Q4": 2158599000000.0
+    },
+    {
+     "item": "8. Chi phí thuế TNDN hoãn lại",
+     "item_en": "8. Deferred income tax expenses (*)",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4384,
+     "2026-Q3": 984376000000.0,
+     "2026-Q2": -3206000000.0,
+     "2026-Q1": -2802000000,
+     "2025-Q4": -392000000.0
+    },
+    {
+     "item": "XII. Chi phí thuế TNDN",
+     "item_en": "XII. Corporate income tax ",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4382,
+     "2026-Q3": 2253520000000.0,
+     "2026-Q2": 2340558000000.0,
+     "2026-Q1": 2868766000000,
+     "2025-Q4": 2158207000000.0
+    },
+    {
+     "item": "XIII. Lợi nhuận sau thuế (XI-XII)",
+     "item_en": "XIII. Net profit after tax",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4378,
+     "2026-Q3": 8633783000000.0,
+     "2026-Q2": 9462095000000.0,
+     "2026-Q1": 14550959000000,
+     "2025-Q4": 8701726000000.0
+    },
+    {
+     "item": "XIV. Lợi ích của cổ đông thiểu số",
+     "item_en": "XIV. Minority interest",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4379,
+     "2026-Q3": 4241000000.0,
+     "2026-Q2": 5529000000.0,
+     "2026-Q1": 8683000000,
+     "2025-Q4": 5497000000.0
+    },
+    {
+     "item": "XV. Lợi nhuận sau thuế của cổ đông của Ngân hàng mẹ (XIII-XIV)",
+     "item_en": "XV. Net profit atttributable to the equity holders of the Bank ",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4380,
+     "2026-Q3": 8629542000000.0,
+     "2026-Q2": 9456566000000.0,
+     "2026-Q1": 14542276000000,
+     "2025-Q4": 8696229000000.0
+    },
+    {
+     "item": "Lãi cơ bản trên cổ phiếu (BCTC) (VNÐ)",
+     "item_en": "Earning per share (VND)",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4381,
+     "2026-Q3": 1033.0,
+     "2026-Q2": 1132.0,
+     "2026-Q1": 1740,
+     "2025-Q4": 1041.0
+    }
+   ]
   },
-  "seconds": 61.1,
-  "income": null,
-  "ratio": null,
-  "parsed": null,
-  "raw_kqkd": {
-   "error": "KBS HTTP 404 /stock/finance-info/VCB: No context-path matches the request URI."
-  }
- },
- "HAH": {
-  "errors": {
-   "income_q": "RuntimeError: KBS HTTP 404 /stock/finance-info/HAH: No context-path matches the request URI.",
-   "ratio": "RuntimeError: KBS HTTP 404 /stock/finance-info/HAH: No context-path matches the request URI."
+  "ratio": {
+   "columns": [
+    "item",
+    "item_en",
+    "unit",
+    "levels",
+    "row_number",
+    "2026-Q3"
+   ],
+   "attrs": {
+    "periods": "['2026-Q3']"
+   },
+   "rows": [
+    {
+     "item": "Thu nhập trên mỗi cổ phần của 4 quý gần nhất (EPS)",
+     "item_en": "Trailing EPS",
+     "unit": "VNĐ",
+     "levels": 0,
+     "row_number": 53,
+     "2026-Q3": 4542.29
+    },
+    {
+     "item": "Giá trị sổ sách của cổ phiếu (BVPS)",
+     "item_en": "Book value per share (BVPS)",
+     "unit": "VNĐ",
+     "levels": 0,
+     "row_number": 54,
+     "2026-Q3": 27231.3
+    },
+    {
+     "item": "Chỉ số giá thị trường trên thu nhập (P/E)",
+     "item_en": "P/E",
+     "unit": "Lần",
+     "levels": 0,
+     "row_number": 55,
+     "2026-Q3": 12.66
+    },
+    {
+     "item": "Chỉ số giá thị trường trên giá trị sổ sách (P/B)",
+     "item_en": "P/B",
+     "unit": "Lần",
+     "levels": 0,
+     "row_number": 57,
+     "2026-Q3": 2.11
+    },
+    {
+     "item": "Tỷ suất cổ tức",
+     "item_en": "Dividend yield",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 60,
+     "2026-Q3": 0.78
+    },
+    {
+     "item": "Beta",
+     "item_en": "Beta",
+     "unit": "Lần",
+     "levels": 0,
+     "row_number": 61,
+     "2026-Q3": 0.67
+    },
+    {
+     "item": "Tỷ suất lợi nhuận trên vốn chủ sở hữu bình quân (ROEA)",
+     "item_en": "ROE",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 45,
+     "2026-Q3": 3.83
+    },
+    {
+     "item": "Tỷ suất sinh lợi trên tổng tài sản bình quân (ROAA)",
+     "item_en": "ROA",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 47,
+     "2026-Q3": 0.36
+    },
+    {
+     "item": "Tỷ suất sinh lợi của Tài sản Có sinh lãi (YOEA)",
+     "item_en": "Yield on earning assets (YOEA)",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 106,
+     "2026-Q3": 1.21
+    },
+    {
+     "item": "Tỷ lệ chi phí hình thành Tài sản Có sinh lãi (COF)",
+     "item_en": "Cost of funding earning assets (COF)",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 107,
+     "2026-Q3": 0.58
+    },
+    {
+     "item": "Tỷ lệ thu nhập lãi thuần (NIM)",
+     "item_en": "Net interest margin (NIM)",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 108,
+     "2026-Q3": 0.68
+    },
+    {
+     "item": "Tỷ lệ chi phí hoạt động/Tổng thu nhập HĐKD trước dự phòng (CIR)",
+     "item_en": "Cost Income Ratio (CIR)",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 109,
+     "2026-Q3": 38.79
+    },
+    {
+     "item": "ROE bình quân 4 quý gần nhất",
+     "item_en": "ROE Trailling",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 122,
+     "2026-Q3": 16.2
+    },
+    {
+     "item": "ROA bình quân 4 quý gần nhất",
+     "item_en": "ROA Trailling",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 123,
+     "2026-Q3": 1.54
+    },
+    {
+     "item": "Tăng trưởng lợi nhuận trước thuế ",
+     "item_en": "Profit before tax",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 32,
+     "2026-Q3": 1.73
+    },
+    {
+     "item": "Tăng trưởng lợi nhuận sau thuế của CĐ ngân hàng mẹ",
+     "item_en": "Profit after tax for shareholders of the parent company",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 33,
+     "2026-Q3": 0.75
+    },
+    {
+     "item": "Tăng trưởng tổng tài sản",
+     "item_en": "Total assets",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 34,
+     "2026-Q3": 17.1
+    },
+    {
+     "item": "Tăng trưởng vốn chủ sở hữu",
+     "item_en": "Owner's equity",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 37,
+     "2026-Q3": 14.36
+    },
+    {
+     "item": "Tăng trưởng vốn điều lệ",
+     "item_en": "Charter capital",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 38,
+     "2026-Q3": 49.5
+    },
+    {
+     "item": "Tăng trưởng dư nợ cho vay",
+     "item_en": "Deposits from customers",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 72,
+     "2026-Q3": 15.48
+    },
+    {
+     "item": "Tăng trưởng huy động vốn khách hàng",
+     "item_en": "Deposits from customers",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 111,
+     "2026-Q3": 10.42
+    },
+    {
+     "item": "Tăng trưởng thu nhập lãi thuần",
+     "item_en": "Net interest income",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 112,
+     "2026-Q3": 16.81
+    },
+    {
+     "item": "Tăng trưởng dự phòng rủi ro tín dụng",
+     "item_en": "Provisions for loan losses",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 113,
+     "2026-Q3": 2521.43
+    },
+    {
+     "item": "Tăng trưởng thu phí dịch vụ thuần",
+     "item_en": "Net fee and commission income",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 114,
+     "2026-Q3": -6.4
+    },
+    {
+     "item": "Tăng trưởng tổng thu nhập HĐKD trước dự phòng",
+     "item_en": "Operating profit before provision for credit losses",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 115,
+     "2026-Q3": 9.98
+    },
+    {
+     "item": "Tăng trưởng tổng chi phí HĐKD",
+     "item_en": "Operating expenses",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 116,
+     "2026-Q3": 5.65
+    },
+    {
+     "item": "Dư nợ cho vay khách hàng/Tổng vốn huy động (LDR)",
+     "item_en": "Outstanding loans/Customer deposits",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 80,
+     "2026-Q3": 76.73
+    },
+    {
+     "item": "Dư nợ cho vay/Tổng tài sản Có",
+     "item_en": "Outstanding loans/Total assets",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 81,
+     "2026-Q3": 68.53
+    },
+    {
+     "item": "Vốn chủ sở hữu/Tổng vốn huy động ",
+     "item_en": "Equity/Deposits from customers",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 119,
+     "2026-Q3": 10.43
+    },
+    {
+     "item": "Vốn chủ sở hữu/Tổng tài sản Có",
+     "item_en": "Equity/Total assets",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 120,
+     "2026-Q3": 9.32
+    },
+    {
+     "item": "Dự phòng rủi ro tín dụng/Tổng dư nợ",
+     "item_en": "Loan loss provision ratio",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 117,
+     "2026-Q3": -1.51
+    },
+    {
+     "item": "Tài sản Có sinh lãi/Tổng tài sản Có",
+     "item_en": "Earning assets/Total assets",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 118,
+     "2026-Q3": 98.22
+    }
+   ]
   },
-  "seconds": 60.8,
-  "income": null,
-  "ratio": null,
-  "parsed": null,
+  "parsed": {
+   "income": {
+    "revenue": {
+     "2025-Q4": 13687153000000.0,
+     "2026-Q1": 19141761000000.0,
+     "2026-Q2": 17651083000000.0,
+     "2026-Q3": 16169790000000.0
+    },
+    "operating_profit": {
+     "2025-Q4": 11612289000000.0,
+     "2026-Q1": 17922350000000.0,
+     "2026-Q2": 14295755000000.0,
+     "2026-Q3": 11734810000000.0
+    },
+    "pbt": {
+     "2025-Q4": 10859933000000.0,
+     "2026-Q1": 17419725000000.0,
+     "2026-Q2": 11802653000000.0,
+     "2026-Q3": 10887303000000.0
+    },
+    "net_profit": {
+     "2025-Q4": 8696229000000.0,
+     "2026-Q1": 14542276000000.0,
+     "2026-Q2": 9456566000000.0,
+     "2026-Q3": 8629542000000.0
+    },
+    "net_profit_total": {
+     "2025-Q4": 8701726000000.0,
+     "2026-Q1": 14550959000000.0,
+     "2026-Q2": 9462095000000.0,
+     "2026-Q3": 8633783000000.0
+    }
+   },
+   "ratio": {
+    "eps_ttm": {
+     "2026-Q3": 4542.29
+    },
+    "bvps": {
+     "2026-Q3": 27231.3
+    },
+    "pe": {
+     "2026-Q3": 12.66
+    },
+    "pb": {
+     "2026-Q3": 2.11
+    },
+    "div_yield": {
+     "2026-Q3": 0.78
+    },
+    "beta": {
+     "2026-Q3": 0.67
+    },
+    "roe": {
+     "2026-Q3": 16.2
+    },
+    "roa": {
+     "2026-Q3": 1.54
+    },
+    "np_growth": {
+     "2026-Q3": 0.75
+    },
+    "pbt_growth": {
+     "2026-Q3": 1.73
+    },
+    "equity_growth": {
+     "2026-Q3": 14.36
+    },
+    "equity_assets": {
+     "2026-Q3": 9.32
+    },
+    "nim": {
+     "2026-Q3": 0.68
+    },
+    "cir": {
+     "2026-Q3": 38.79
+    },
+    "ldr": {
+     "2026-Q3": 76.73
+    },
+    "loan_growth": {
+     "2026-Q3": 15.48
+    },
+    "deposit_growth": {
+     "2026-Q3": 10.42
+    },
+    "nii_growth": {
+     "2026-Q3": 16.81
+    },
+    "llr": {
+     "2026-Q3": -1.51
+    }
+   },
+   "updated": "2026-12-18",
+   "units": {
+    "income": null,
+    "ratio": null
+   }
+  },
   "raw_kqkd": {
-   "error": "KBS HTTP 404 /stock/finance-info/HAH: No context-path matches the request URI."
+   "keys": [
+    "Audit",
+    "Unit",
+    "Head",
+    "Content"
+   ],
+   "head": [
+    {
+     "ID": 1,
+     "CompanyID": 1167,
+     "YearPeriod": 2026,
+     "TermCode": "Q3",
+     "TermName": "Quý 3",
+     "TermNameEN": "Quarter 3",
+     "ReportTermID": 4,
+     "DisplayOrdering": 18,
+     "United": "HN",
+     "AuditedStatus": "CKT",
+     "PeriodBegin": "0",
+     "PeriodEnd": "0",
+     "ReportDate": "2026-10-30T00:00:00",
+     "CreatedDate": "2026-11-02T11:19:28.603",
+     "AuditStatusID": 4,
+     "LastUpdate": "2026-11-05T23:00:20.123",
+     "DatePubDepartment": "2026-11-02T00:00:00",
+     "TotalRow": 58,
+     "BusinessType": 3
+    }
+   ],
+   "content_keys": [
+    "Kết quả kinh doanh"
+   ],
+   "first_rows": [
+    {
+     "ID": 1,
+     "ReportNormID": 4399,
+     "Name": "1. Thu nhập lãi và các khoản thu nhập tương tự",
+     "NameEn": "1. Interest income and similar income",
+     "CssStyle": "Normal",
+     "ParentReportNormID": 4385,
+     "ReportComponentName": "Kết quả kinh doanh",
+     "ReportComponentNameEn": "Income Statement",
+     "Unit": null,
+     "UnitEn": null,
+     "OrderType": null,
+     "OrderingComponent": null,
+     "RowNumber": null,
+     "ReportComponentTypeID": null,
+     "ChildTotal": 0,
+     "Levels": 0,
+     "Value1": 28613751000000,
+     "Value2": null,
+     "Value3": null,
+     "Value4": null
+    },
+    {
+     "ID": 2,
+     "ReportNormID": 4396,
+     "Name": "2. Chi phí lãi và các chi phí tương tự",
+     "NameEn": "2. Interest expense and similar expenses",
+     "CssStyle": "Normal",
+     "ParentReportNormID": 4385,
+     "ReportComponentName": "Kết quả kinh doanh",
+     "ReportComponentNameEn": "Income Statement",
+     "Unit": null,
+     "UnitEn": null,
+     "OrderType": null,
+     "OrderingComponent": null,
+     "RowNumber": null,
+     "ReportComponentTypeID": null,
+     "ChildTotal": 0,
+     "Levels": 0,
+     "Value1": 12443961000000,
+     "Value2": null,
+     "Value3": null,
+     "Value4": null
+    },
+    {
+     "ID": 3,
+     "ReportNormID": 4385,
+     "Name": "I. Thu nhập lãi thuần",
+     "NameEn": "I. Net interest income ",
+     "CssStyle": "NormalB",
+     "ParentReportNormID": 4376,
+     "ReportComponentName": "Kết quả kinh doanh",
+     "ReportComponentNameEn": "Income Statement",
+     "Unit": null,
+     "UnitEn": null,
+     "OrderType": null,
+     "OrderingComponent": null,
+     "RowNumber": null,
+     "ReportComponentTypeID": null,
+     "ChildTotal": 0,
+     "Levels": 0,
+     "Value1": 16169790000000,
+     "Value2": null,
+     "Value3": null,
+     "Value4": null
+    }
+   ]
   }
  },
  "SSI": {
-  "errors": {
-   "income_q": "RuntimeError: KBS HTTP 404 /stock/finance-info/SSI: No context-path matches the request URI.",
-   "ratio": "RuntimeError: KBS HTTP 404 /stock/finance-info/SSI: No context-path matches the request URI."
+  "errors": {},
+  "seconds": 4.9,
+  "income": {
+   "columns": [
+    "item",
+    "item_en",
+    "unit",
+    "levels",
+    "row_number",
+    "2026-Q3",
+    "2026-Q2",
+    "2026-Q1",
+    "2025-Q4"
+   ],
+   "attrs": {},
+   "rows": [
+    {
+     "item": "I. DOANH THU HOẠT ĐỘNG",
+     "item_en": "OPERATING INCOME",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5409,
+     "2026-Q3": null,
+     "2026-Q2": null,
+     "2026-Q1": null,
+     "2025-Q4": null
+    },
+    {
+     "item": "1.1. Lãi từ các tài sản tài chính ghi nhận thông qua lãi/lỗ (FVTPL)",
+     "item_en": "1.1. Gains from financial assets at fair value through profit or loss (FVTPL)",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5434,
+     "2026-Q3": 1614006555000.0,
+     "2026-Q2": 1278128619000.0,
+     "2026-Q1": 1421971810000.0,
+     "2025-Q4": 1041283272000.0
+    },
+    {
+     "item": "a. Lãi bán các tài sản tài chính",
+     "item_en": "a. Realised gains on disposals of FVTPL financial assets",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5472,
+     "2026-Q3": 913769430000.0,
+     "2026-Q2": 569679404000.0,
+     "2026-Q1": 654863438000.0,
+     "2025-Q4": 260983521000.0
+    },
+    {
+     "item": "b. Chênh lệch tăng đánh giá lại các TSTC thông qua lãi/lỗ",
+     "item_en": "b. Gains from revaluation of FVTPL financial assets",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5473,
+     "2026-Q3": 85951108000.0,
+     "2026-Q2": 78204337000.0,
+     "2026-Q1": 127260438000.0,
+     "2025-Q4": 159817042000.0
+    },
+    {
+     "item": "c. Cổ tức, tiền lãi phát sinh từ tài sản tài chính PVTPL",
+     "item_en": "c. Dividends and interest income from FVTPL financial assets",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5474,
+     "2026-Q3": 547341350000.0,
+     "2026-Q2": 492669643000.0,
+     "2026-Q1": 597251663000.0,
+     "2025-Q4": 509584129000.0
+    },
+    {
+     "item": "d. Chênh lệch giảm do đánh giá lại phải trả chứng quyền đang lưu hành",
+     "item_en": "d. Gain from revaluation of outstanding covered warrant payables",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5712,
+     "2026-Q3": 66944667000.0,
+     "2026-Q2": 137575235000.0,
+     "2026-Q1": 42596271000.0,
+     "2025-Q4": 110898580000.0
+    },
+    {
+     "item": "1.2. Lãi từ các khoản đầu tư nắm giữ đến ngày đáo hạn (HTM)",
+     "item_en": "1.2. Gains from held to maturity investments",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5435,
+     "2026-Q3": 153612194000.0,
+     "2026-Q2": 128519775000.0,
+     "2026-Q1": 129043631000.0,
+     "2025-Q4": 85401559000.0
+    },
+    {
+     "item": "1.3. Lãi từ các khoản cho vay và phải thu",
+     "item_en": "1.3. Interest income from loans and receivables",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5436,
+     "2026-Q3": 1098421621000.0,
+     "2026-Q2": 1049940005000.0,
+     "2026-Q1": 1091489466000.0,
+     "2025-Q4": 627993175000.0
+    },
+    {
+     "item": "1.4. Lãi từ các tài sản tài chính sẵn sàng để bán (AFS)",
+     "item_en": "1.4. Gains from available-for-sale financial assets (AFS)",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5437,
+     "2026-Q3": 725918000.0,
+     "2026-Q2": 741529000.0,
+     "2026-Q1": 15953153000.0,
+     "2025-Q4": 1005041000.0
+    },
+    {
+     "item": "1.5. Lãi từ các công cụ phái sinh phòng ngừa rủi ro",
+     "item_en": "1.5. Gains from hedging derivative tools ",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5438,
+     "2026-Q3": null,
+     "2026-Q2": null,
+     "2026-Q1": null,
+     "2025-Q4": null
+    },
+    {
+     "item": "1.6. Doanh thu môi giới chứng khoán",
+     "item_en": "1.6. Revenue from brokerage services",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4599,
+     "2026-Q3": 628450809000.0,
+     "2026-Q2": 606221961000.0,
+     "2026-Q1": 462230373000.0,
+     "2025-Q4": 310979655000.0
+    },
+    {
+     "item": "- Doanh thu hoạt động đầu tư chứng khoán, góp vốn",
+     "item_en": "- Revenue from securities investment and capital contribution",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4600,
+     "2026-Q3": null,
+     "2026-Q2": null,
+     "2026-Q1": null,
+     "2025-Q4": null
+    },
+    {
+     "item": "1.7. Doanh thu bảo lãnh phát hành, đại lý phát hành chứng khoán",
+     "item_en": "1.7. Revenue from share issue guarantee and agency activities",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4602,
+     "2026-Q3": 4981781000.0,
+     "2026-Q2": 15400000000.0,
+     "2026-Q1": 3570000000.0,
+     "2025-Q4": 400000000.0
+    },
+    {
+     "item": "- Doanh thu quản lý danh mục đầu tư cho  người uỷ thác đầu tư",
+     "item_en": "- Revenue from investment portfolio management services",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4601,
+     "2026-Q3": null,
+     "2026-Q2": null,
+     "2026-Q1": null,
+     "2025-Q4": null
+    },
+    {
+     "item": "1.8. Doanh thu hoạt động tư vấn",
+     "item_en": "1.8. Revenue from investment advisory services",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4603,
+     "2026-Q3": 17461119000.0,
+     "2026-Q2": 8135278000.0,
+     "2026-Q1": 46147443000.0,
+     "2025-Q4": 21692683000.0
+    },
+    {
+     "item": "1.9. Doanh thu hoạt động ủy thác đấu giá",
+     "item_en": "1.9. Revenue from entrusted auction services ",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4608,
+     "2026-Q3": null,
+     "2026-Q2": null,
+     "2026-Q1": null,
+     "2025-Q4": null
+    },
+    {
+     "item": "1.10. Doanh thu lưu ký chứng khoán",
+     "item_en": "1.10. Revenue from securities custody services",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4604,
+     "2026-Q3": 16333281000.0,
+     "2026-Q2": 15900950000.0,
+     "2026-Q1": 16057358000.0,
+     "2025-Q4": 9079004000.0
+    },
+    {
+     "item": "- Doanh thu cho thuê sử dụng tài sản",
+     "item_en": "- Revenue from property lease",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4606,
+     "2026-Q3": null,
+     "2026-Q2": null,
+     "2026-Q1": null,
+     "2025-Q4": null
+    },
+    {
+     "item": "1.11. Thu nhập hoạt động khác",
+     "item_en": "1.11. Other revenue",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4605,
+     "2026-Q3": 67766324000.0,
+     "2026-Q2": 75147042000.0,
+     "2026-Q1": 132154532000.0,
+     "2025-Q4": 61438324000.0
+    },
+    {
+     "item": "Các khoản giảm trừ doanh thu",
+     "item_en": "Deductions",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4593,
+     "2026-Q3": null,
+     "2026-Q2": null,
+     "2026-Q1": null,
+     "2025-Q4": null
+    },
+    {
+     "item": "Cộng doanh thu hoạt động (01->11)",
+     "item_en": "Revenue from securities business (01->11)",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4589,
+     "2026-Q3": 3601759602000.0,
+     "2026-Q2": 3178135157000.0,
+     "2026-Q1": 3318617765000.0,
+     "2025-Q4": 2159272712000.0
+    },
+    {
+     "item": "Doanh thu thuần",
+     "item_en": "Net sales",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4590,
+     "2026-Q3": 3601759602000.0,
+     "2026-Q2": 3178135157000.0,
+     "2026-Q1": 3318617765000.0,
+     "2025-Q4": 2159272712000.0
+    },
+    {
+     "item": "II. CHI PHÍ HOẠT ĐỘNG",
+     "item_en": "OPERATING EXPENSES",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5410,
+     "2026-Q3": null,
+     "2026-Q2": null,
+     "2026-Q1": null,
+     "2025-Q4": null
+    },
+    {
+     "item": "2.1. Lỗ các tài sản tài chính ghi nhận thông qua lỗ (FVTPL)",
+     "item_en": "2.1. Loss from financial assets at fair value through profit or loss (FVTPL)",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5439,
+     "2026-Q3": 1094048623000.0,
+     "2026-Q2": 504269572000.0,
+     "2026-Q1": 448481031000.0,
+     "2025-Q4": 298842936000.0
+    },
+    {
+     "item": "a. Lỗ bán các tài sản tài chính",
+     "item_en": "a. Loss from disposals of financial assets at FVTPL",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5475,
+     "2026-Q3": 916146551000.0,
+     "2026-Q2": 414267900000.0,
+     "2026-Q1": 281880575000.0,
+     "2025-Q4": 160180819000.0
+    },
+    {
+     "item": "b. Chênh lệch giảm đánh giá lại các TSTC thông qua lãi/lỗ",
+     "item_en": "b. Loss from revaluation of financial assets at FVTPL ",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5476,
+     "2026-Q3": 100601181000.0,
+     "2026-Q2": 67571605000.0,
+     "2026-Q1": 18931855000.0,
+     "2025-Q4": 96231594000.0
+    },
+    {
+     "item": "c. Chi phí giao dịch mua các tài sản tài chính (FVTPL)",
+     "item_en": "c. Transaction cost of acquisition of financial assets at FVTPL",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5477,
+     "2026-Q3": 3335860000.0,
+     "2026-Q2": 3544923000.0,
+     "2026-Q1": 3379978000.0,
+     "2025-Q4": 2390584000.0
+    },
+    {
+     "item": "d. Chênh lệch tăng do đánh giá lại phải trả chứng quyền đang lưu hành",
+     "item_en": "d. Loss from revaluation of outstanding covered warrant payables",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5713,
+     "2026-Q3": 73965031000.0,
+     "2026-Q2": 18885145000.0,
+     "2026-Q1": 144288624000.0,
+     "2025-Q4": 40039940000.0
+    },
+    {
+     "item": "2.2. Lỗ các khoản đầu tư năm giữ đến ngày đáo hạn (HTM)",
+     "item_en": "2.2. Loss from held to maturity investments",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5440,
+     "2026-Q3": null,
+     "2026-Q2": null,
+     "2026-Q1": null,
+     "2025-Q4": null
+    },
+    {
+     "item": "2.3. Chi phí lãi vay, lỗ từ các khoản cho vay và phải thu",
+     "item_en": "2.3. Interest expenses, losses from loans and receivables",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5441,
+     "2026-Q3": null,
+     "2026-Q2": null,
+     "2026-Q1": null,
+     "2025-Q4": null
+    },
+    {
+     "item": "2.4 Lỗ bán các tài sản tài chính sẵn sàng để bán (AFS)",
+     "item_en": "2.4. Selling loss available-for-sale financial assets (AFS)",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5442,
+     "2026-Q3": null,
+     "2026-Q2": null,
+     "2026-Q1": null,
+     "2025-Q4": null
+    },
+    {
+     "item": "Chi phí dự phòng TSTC, xử lý tổn thất các khoản phải thu khó đòi và lỗ suy giảm TSTC và chi phí đi vay của các khoản cho vay",
+     "item_en": "(Reversal)/provision expenses for diminution in value and impairment of financial assets and doubtful debts and borrowing costs of loans",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5714,
+     "2026-Q3": -493570000.0,
+     "2026-Q2": -41430209000.0,
+     "2026-Q1": null,
+     "2025-Q4": 4741291000.0
+    },
+    {
+     "item": "2.5. Lỗ từ các tài sản tài chính phái sinh phòng ngừa rủi ro",
+     "item_en": "2.5. Loss from hedging derivative tools ",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5443,
+     "2026-Q3": null,
+     "2026-Q2": null,
+     "2026-Q1": null,
+     "2025-Q4": null
+    },
+    {
+     "item": "2.6. Chi phí hoạt động tự doanh",
+     "item_en": "2.6. Expenses for proprietary trading activities",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5444,
+     "2026-Q3": 28537980000.0,
+     "2026-Q2": 11166518000.0,
+     "2026-Q1": 24065435000.0,
+     "2025-Q4": 17153263000.0
+    },
+    {
+     "item": "2.7. Chi phí môi giới chứng khoán",
+     "item_en": "2.7. Expenses for brokerage services",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5445,
+     "2026-Q3": 453859018000.0,
+     "2026-Q2": 365172635000.0,
+     "2026-Q1": 341047535000.0,
+     "2025-Q4": 248107220000.0
+    },
+    {
+     "item": "2.8. Chi phí hoạt động bảo lãnh, đại lý phát hành chứng  khoán",
+     "item_en": "2.8. Expenses for underwriting and issurance agency services",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5446,
+     "2026-Q3": 8336389000.0,
+     "2026-Q2": 1247082000.0,
+     "2026-Q1": 563138000.0,
+     "2025-Q4": 202983000.0
+    },
+    {
+     "item": "2.9. Chi phí tư vấn",
+     "item_en": "2.9. Expenses for financial advisory services",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5447,
+     "2026-Q3": 18946186000.0,
+     "2026-Q2": 3946316000.0,
+     "2026-Q1": 9037791000.0,
+     "2025-Q4": 8329332000.0
+    },
+    {
+     "item": "2.10. Chi phí hoạt động đấu giá, ủy thác",
+     "item_en": "2.10. Expenses of auction and trust activities",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5448,
+     "2026-Q3": null,
+     "2026-Q2": null,
+     "2026-Q1": null,
+     "2025-Q4": null
+    },
+    {
+     "item": "2.11. Chi phí lưu ký chứng khoán",
+     "item_en": "2.11. Expenses for secutiries custodian services",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5449,
+     "2026-Q3": 17379927000.0,
+     "2026-Q2": 17272979000.0,
+     "2026-Q1": 17102074000.0,
+     "2025-Q4": 10933336000.0
+    },
+    {
+     "item": "2.12. Chi phí khác",
+     "item_en": "2.12. Other expenses",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5450,
+     "2026-Q3": 129638722000.0,
+     "2026-Q2": 36238148000.0,
+     "2026-Q1": 51910578000.0,
+     "2025-Q4": 36976737000.0
+    },
+    {
+     "item": "Trong đó: Chi phí sửa lỗi giao dịch chứng khoán, lỗi khác",
+     "item_en": "In which: Expenses fixing trading error, other error",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5451,
+     "2026-Q3": null,
+     "2026-Q2": null,
+     "2026-Q1": null,
+     "2025-Q4": null
+    },
+    {
+     "item": "- Chi phí trực tiếp hoạt động kinh doanh chứng khoán",
+     "item_en": "- Direct operating expenses",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4607,
+     "2026-Q3": null,
+     "2026-Q2": null,
+     "2026-Q1": null,
+     "2025-Q4": null
+    },
+    {
+     "item": "- Chi phí dự phòng chứng khoán",
+     "item_en": "- Securities provision expenses/(income from reversal of provision)",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4609,
+     "2026-Q3": null,
+     "2026-Q2": null,
+     "2026-Q1": null,
+     "2025-Q4": null
+    },
+    {
+     "item": "Cộng chi phí hoạt động (21->33)",
+     "item_en": "Operating expenses (21->33)",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4591,
+     "2026-Q3": 1750253274000.0,
+     "2026-Q2": 897883040000.0,
+     "2026-Q1": 892207583000.0,
+     "2025-Q4": 625287099000.0
+    },
+    {
+     "item": "Lợi nhuận gộp của hoạt động kinh doanh",
+     "item_en": "Gross profit",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4592,
+     "2026-Q3": 1851506328000.0,
+     "2026-Q2": 2280252117000.0,
+     "2026-Q1": 2426410183000.0,
+     "2025-Q4": 1533985613000.0
+    },
+    {
+     "item": "III. DOANH THU HOẠT ĐỘNG TÀI CHÍNH",
+     "item_en": "Financial income",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5411,
+     "2026-Q3": null,
+     "2026-Q2": null,
+     "2026-Q1": null,
+     "2025-Q4": null
+    },
+    {
+     "item": "3.1. Chênh lệch lãi tỷ giá hối đoái đã và chưa thực hiện",
+     "item_en": "3.1. Realized and unrealized gain from changes in foreign exchange rates",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5452,
+     "2026-Q3": 15319125000.0,
+     "2026-Q2": 13964101000.0,
+     "2026-Q1": -11470063000.0,
+     "2025-Q4": 6677185000.0
+    },
+    {
+     "item": "3.2. Doanh thu, dự thu cổ tức, lãi tiền gửi không cố định phát sinh trong kỳ",
+     "item_en": "3.2. Dividends, interest income from demand deposits",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5453,
+     "2026-Q3": 13878807000.0,
+     "2026-Q2": 11778350000.0,
+     "2026-Q1": 22795614000.0,
+     "2025-Q4": 4652501000.0
+    },
+    {
+     "item": "3.3. Lãi bán, thanh lý các khoản đầu tư vào công ty con, liên kết, liên doanh",
+     "item_en": "3.3. Gains from disposal investments in subsidiaries, associates, joint-ventures",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5454,
+     "2026-Q3": 9639720000.0,
+     "2026-Q2": 8144101000.0,
+     "2026-Q1": null,
+     "2025-Q4": null
+    },
+    {
+     "item": "3.4. Doanh thu khác về đầu tư",
+     "item_en": "3.4. Other income about investment",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5455,
+     "2026-Q3": 38743088000.0,
+     "2026-Q2": 83084033000.0,
+     "2026-Q1": 26326887000.0,
+     "2025-Q4": 22024490000.0
+    },
+    {
+     "item": "Cộng doanh thu hoạt động tài chính (41->44)",
+     "item_en": "Total financial income  (41->44)",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5431,
+     "2026-Q3": 77580739000.0,
+     "2026-Q2": 116970585000.0,
+     "2026-Q1": 37652437000.0,
+     "2025-Q4": 33354176000.0
+    },
+    {
+     "item": "IV. CHÍ PHÍ TÀI CHÍNH",
+     "item_en": "FINANCIAL EXPENSES",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5412,
+     "2026-Q3": null,
+     "2026-Q2": null,
+     "2026-Q1": null,
+     "2025-Q4": null
+    },
+    {
+     "item": "4.1. Chênh lệch lỗ tỷ giá hối đoái đã và chưa thưc hiện",
+     "item_en": "4.1. Realized and unrealized loss from changes in foreign exchange rates",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5456,
+     "2026-Q3": 65574052000.0,
+     "2026-Q2": 6017127000.0,
+     "2026-Q1": 10306621000.0,
+     "2025-Q4": 1136465000.0
+    },
+    {
+     "item": "4.2. Chi phí lãi vay",
+     "item_en": "4.2. Borrowing costs",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5433,
+     "2026-Q3": 790254214000.0,
+     "2026-Q2": 707403814000.0,
+     "2026-Q1": 812246660000.0,
+     "2025-Q4": 465588292000.0
+    },
+    {
+     "item": "4.3. Lỗ bán, thanh lý các khoản đầu tư vào công ty con, liên kết, liên doanh",
+     "item_en": "4.3. Loss from disposal investments in subsidiaries, associates, joint-ventures",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5457,
+     "2026-Q3": 750000.0,
+     "2026-Q2": null,
+     "2026-Q1": null,
+     "2025-Q4": null
+    },
+    {
+     "item": "4.4. Chi phí đầu tư khác",
+     "item_en": "4.4. Other investment expenses",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5458,
+     "2026-Q3": 2729352000.0,
+     "2026-Q2": 40441860000.0,
+     "2026-Q1": 45769674000.0,
+     "2025-Q4": 2009714000.0
+    },
+    {
+     "item": "Cộng chi phí tài chính (51->54)",
+     "item_en": "Total financial expenses (51->54)",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5432,
+     "2026-Q3": 858558368000.0,
+     "2026-Q2": 753862801000.0,
+     "2026-Q1": 868322955000.0,
+     "2025-Q4": 468734471000.0
+    },
+    {
+     "item": "V. CHI PHÍ BÁN HÀNG",
+     "item_en": "SELLING EXPENSES",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5478,
+     "2026-Q3": null,
+     "2026-Q2": null,
+     "2026-Q1": null,
+     "2025-Q4": null
+    },
+    {
+     "item": "VI. CHI PHÍ QUẢN LÝ CÔNG TY CHỨNG KHOÁN",
+     "item_en": "VI. General and Administrative expenses",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4596,
+     "2026-Q3": 71830856000.0,
+     "2026-Q2": 47637188000.0,
+     "2026-Q1": 67057816000.0,
+     "2025-Q4": 53254795000.0
+    },
+    {
+     "item": "VII. KẾT QUẢ HOẠT ĐỘNG",
+     "item_en": "VII. Net profit from securities business (20+50-40-60-61-62)",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4581,
+     "2026-Q3": 998697844000.0,
+     "2026-Q2": 1595722713000.0,
+     "2026-Q1": 1528681850000.0,
+     "2025-Q4": 1045350522000.0
+    },
+    {
+     "item": "VIII. THU NHẬP KHÁC VÀ CHI PHÍ KHÁC",
+     "item_en": "Other income and expenses",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5413,
+     "2026-Q3": null,
+     "2026-Q2": null,
+     "2026-Q1": null,
+     "2025-Q4": null
+    },
+    {
+     "item": "8.1. Thu nhập khác",
+     "item_en": "8.1. Other incomes",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4597,
+     "2026-Q3": 4651515000.0,
+     "2026-Q2": 412090000.0,
+     "2026-Q1": 511672000.0,
+     "2025-Q4": 1947471000.0
+    },
+    {
+     "item": "8.2. Chi phí khác",
+     "item_en": "8.2. Other expenses",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4598,
+     "2026-Q3": 153598000.0,
+     "2026-Q2": 2702888000.0,
+     "2026-Q1": 227480000.0,
+     "2025-Q4": 234367000.0
+    },
+    {
+     "item": "Cộng kết quả hoạt động khác",
+     "item_en": "Other profit",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4582,
+     "2026-Q3": 4497917000.0,
+     "2026-Q2": -2290799000.0,
+     "2026-Q1": 284191000.0,
+     "2025-Q4": 1713103000.0
+    },
+    {
+     "item": "Lãi/lỗ từ công ty liên doanh, liên kết",
+     "item_en": "Share of associates and joint ventures' result",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4583,
+     "2026-Q3": null,
+     "2026-Q2": null,
+     "2026-Q1": null,
+     "2025-Q4": null
+    },
+    {
+     "item": "IX. TỔNG LỢI NHUẬN KẾ TOÁN TRƯỚC THUẾ",
+     "item_en": "IX. Profit before tax",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4584,
+     "2026-Q3": 1003195761000.0,
+     "2026-Q2": 1593431915000.0,
+     "2026-Q1": 1528966041000.0,
+     "2025-Q4": 1047063626000.0
+    },
+    {
+     "item": "9.1. Lợi nhuận đã thực hiện",
+     "item_en": "9.1. Realised profit",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5459,
+     "2026-Q3": 1015753488000.0,
+     "2026-Q2": 1459444000000.0,
+     "2026-Q1": 1525797015000.0,
+     "2025-Q4": 915247001000.0
+    },
+    {
+     "item": "9.2. Lợi nhuận chưa thực hiện",
+     "item_en": "9.2. Unrealised profit",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5460,
+     "2026-Q3": -12557727000.0,
+     "2026-Q2": 133987915000.0,
+     "2026-Q1": 3169026000.0,
+     "2025-Q4": 131816625000.0
+    },
+    {
+     "item": "X. CHI PHÍ THUẾ THU NHẬP DOANH NGHIỆP",
+     "item_en": "CORPORATE INCOME TAX",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5479,
+     "2026-Q3": 183506571000.0,
+     "2026-Q2": 315837117000.0,
+     "2026-Q1": 297081167000.0,
+     "2025-Q4": 203070361000.0
+    },
+    {
+     "item": "10.1. Chi phí thuế TNDN hiện hành",
+     "item_en": "10.1. Current corporate income tax expenses",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4594,
+     "2026-Q3": 186886839000.0,
+     "2026-Q2": 300862943000.0,
+     "2026-Q1": 301667112000.0,
+     "2025-Q4": 198113403000.0
+    },
+    {
+     "item": "10.2. Chi phí thuế TNDN hoãn lại",
+     "item_en": "10.2. Deferred income tax expenses",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4595,
+     "2026-Q3": -3380268000.0,
+     "2026-Q2": 14974174000.0,
+     "2026-Q1": -4585945000.0,
+     "2025-Q4": 4956958000.0
+    },
+    {
+     "item": "XI.  LỢI NHUẬN KẾ TOÁN SAU THUẾ TNDN",
+     "item_en": "XI.  Net profit after tax",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4585,
+     "2026-Q3": 819689190000.0,
+     "2026-Q2": 1277594798000.0,
+     "2026-Q1": 1231884874000.0,
+     "2025-Q4": 843993264000.0
+    },
+    {
+     "item": "11.1. Lợi nhuận sau thuế phân bổ cho chủ sở hữu",
+     "item_en": "11.1. Profit after tax for shareholders of the parents company",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4587,
+     "2026-Q3": 817461310000.0,
+     "2026-Q2": 1277909841000.0,
+     "2026-Q1": 1231126088000.0,
+     "2025-Q4": 843994525000.0
+    },
+    {
+     "item": "11.2. Lợi nhuận sau thuế trích các Quỹ (Quỹ dự trữ điều lệ, Quỹ Dự phòng tài chính và rủi ro nghề nghiệp theo quy định của Điều lệ Công ty là %)",
+     "item_en": "11.2. Profit after tax taken from funds",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5461,
+     "2026-Q3": null,
+     "2026-Q2": null,
+     "2026-Q1": null,
+     "2025-Q4": null
+    },
+    {
+     "item": "11.3.  Lợi nhuận thuần phân bổ cho  lợi ích cổ đông không kiểm soát",
+     "item_en": "11.3. Profit after tax attribute to non-controling interest",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4586,
+     "2026-Q3": 2227880000.0,
+     "2026-Q2": -315043000.0,
+     "2026-Q1": 758787000.0,
+     "2025-Q4": -1261000.0
+    },
+    {
+     "item": "XII. THU NHẬP (LỖ) TOÀN DIỆN KHÁC SAU THUẾ TNDN",
+     "item_en": "OTHER COMPREHENSIVE INCOME AFTER TAX",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5429,
+     "2026-Q3": null,
+     "2026-Q2": null,
+     "2026-Q1": null,
+     "2025-Q4": null
+    },
+    {
+     "item": "12.1. Lãi/(Lỗ) từ đánh giá lại các khoản đầu tư giữ đến ngày đáo hạn",
+     "item_en": "12.1. Gains/Loss from revaluation of held to maturity investments",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5462,
+     "2026-Q3": null,
+     "2026-Q2": null,
+     "2026-Q1": null,
+     "2025-Q4": null
+    },
+    {
+     "item": "12.2.Lãi/(Lỗ) từ đánh giá lại các tài sản tài chính sẵn sàng để bán",
+     "item_en": "12.2. Gains/Loss from revaluation of availables-for-sale financial assets",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5463,
+     "2026-Q3": -10693866000.0,
+     "2026-Q2": 90307959000.0,
+     "2026-Q1": -30196348000.0,
+     "2025-Q4": 30386032000.0
+    },
+    {
+     "item": "12.3. Lãi (lỗ) toàn diện khác được chia từ hoạt động đầu tư vào công ty con, đầu tư liên kết, liên doanh",
+     "item_en": "12.3. Other total gains/loss are dividend from investments in subsidiaries, associates, joint-ventures",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5464,
+     "2026-Q3": null,
+     "2026-Q2": null,
+     "2026-Q1": null,
+     "2025-Q4": null
+    },
+    {
+     "item": "12.4. Lãi/(Lỗ) từ đánh giá lại các công cụ tài chính phái sinh",
+     "item_en": "12.4. Gains/Loss from revaluation of derivative financial tools",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5465,
+     "2026-Q3": null,
+     "2026-Q2": null,
+     "2026-Q1": null,
+     "2025-Q4": null
+    },
+    {
+     "item": "12.5. Lãi/(lỗ) chênh lệch tỷ giá của hoạt động tại nước ngoài",
+     "item_en": "12.5. Gains/Loss from realized and unrealized loss from changes in foreign exchange rates",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5466,
+     "2026-Q3": null,
+     "2026-Q2": null,
+     "2026-Q1": null,
+     "2025-Q4": null
+    },
+    {
+     "item": "12.6. Lãi, lỗ từ các khoản đầu tư vào công ty con. Công ty liên kết, liên doanh chưa chia",
+     "item_en": "12.6. Gains/Loss from investments in subsidiaries, associates, joint-ventures are not yet divided",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5467,
+     "2026-Q3": null,
+     "2026-Q2": null,
+     "2026-Q1": null,
+     "2025-Q4": null
+    },
+    {
+     "item": "12.7. Lãi, lỗ đánh giá công cụ phái sinh",
+     "item_en": "12.7. Gains/Loss from revaluation of derivative tools",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5468,
+     "2026-Q3": null,
+     "2026-Q2": null,
+     "2026-Q1": null,
+     "2025-Q4": null
+    },
+    {
+     "item": "12.8. Lãi, lỗ đánh giá lại tài sản cố định theo mô hình giá trị hợp lý",
+     "item_en": "12.8. Gains/Loss from revaluation fixed assets by reasonable value model",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5469,
+     "2026-Q3": null,
+     "2026-Q2": null,
+     "2026-Q1": null,
+     "2025-Q4": null
+    },
+    {
+     "item": "Tổng thu nhập toàn diện",
+     "item_en": "Total other comprehensive income",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5430,
+     "2026-Q3": -10693866000.0,
+     "2026-Q2": 90307959000.0,
+     "2026-Q1": -30196348000.0,
+     "2025-Q4": 30386032000.0
+    },
+    {
+     "item": "Thu nhập toàn diện phân bổ cho chủ sở hữu",
+     "item_en": "Other comprehensive income attribute to the Parent Company's owners",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5470,
+     "2026-Q3": null,
+     "2026-Q2": null,
+     "2026-Q1": null,
+     "2025-Q4": null
+    },
+    {
+     "item": "Thu nhập toàn diện phân bổ cho cổ đông không nắm quyền kiểm soát",
+     "item_en": "Other comprehensive income attribute to non-controling interest",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5471,
+     "2026-Q3": null,
+     "2026-Q2": null,
+     "2026-Q1": null,
+     "2025-Q4": null
+    },
+    {
+     "item": "XIII. THU NHẬP THUẦN TRÊN CỔ PHIẾU PHỔ THÔNG",
+     "item_en": "XIII. NET INCOME APPROPRIATED TO ORDINARY SHAREHOLDERS",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5428,
+     "2026-Q3": null,
+     "2026-Q2": null,
+     "2026-Q1": null,
+     "2025-Q4": null
+    },
+    {
+     "item": "13.1.Lãi cơ bản trên cổ phiếu (Đồng/1 cổ phiếu) (VNÐ)",
+     "item_en": "13.1. Earning per share (VND)",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4588,
+     "2026-Q3": null,
+     "2026-Q2": null,
+     "2026-Q1": null,
+     "2025-Q4": null
+    },
+    {
+     "item": "13.2.Thu nhập pha loãng trên cổ phiếu (Đồng/1 cổ phiếu)",
+     "item_en": "13.2. Diluted earning per share",
+     "unit": null,
+     "levels": 0,
+     "row_number": 5480,
+     "2026-Q3": null,
+     "2026-Q2": null,
+     "2026-Q1": null,
+     "2025-Q4": null
+    }
+   ]
   },
-  "seconds": 60.8,
-  "income": null,
-  "ratio": null,
-  "parsed": null,
+  "ratio": {
+   "columns": [
+    "item",
+    "item_en",
+    "unit",
+    "levels",
+    "row_number",
+    "2026-Q3"
+   ],
+   "attrs": {
+    "periods": "['2026-Q3']"
+   },
+   "rows": [
+    {
+     "item": "Thu nhập trên mỗi cổ phần của 4 quý gần nhất (EPS)",
+     "item_en": "Trailing EPS",
+     "unit": "VNĐ",
+     "levels": 0,
+     "row_number": 53,
+     "2026-Q3": 2052.63
+    },
+    {
+     "item": "Giá trị sổ sách của cổ phiếu (BVPS)",
+     "item_en": "Book value per share (BVPS)",
+     "unit": "VNĐ",
+     "levels": 0,
+     "row_number": 54,
+     "2026-Q3": 15446.84
+    },
+    {
+     "item": "Chỉ số giá thị trường trên thu nhập (P/E)",
+     "item_en": "P/E",
+     "unit": "Lần",
+     "levels": 0,
+     "row_number": 55,
+     "2026-Q3": 14.74
+    },
+    {
+     "item": "Chỉ số giá thị trường trên giá trị sổ sách (P/B)",
+     "item_en": "P/B",
+     "unit": "Lần",
+     "levels": 0,
+     "row_number": 57,
+     "2026-Q3": 1.96
+    },
+    {
+     "item": "Chỉ số giá thị trường trên doanh thu thuần (P/S)",
+     "item_en": "P/S",
+     "unit": "Lần",
+     "levels": 0,
+     "row_number": 58,
+     "2026-Q3": 17.43
+    },
+    {
+     "item": "Tỷ suất cổ tức",
+     "item_en": "Dividend yield",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 60,
+     "2026-Q3": 3.31
+    },
+    {
+     "item": "Beta",
+     "item_en": "Beta",
+     "unit": "Lần",
+     "levels": 0,
+     "row_number": 61,
+     "2026-Q3": 1.54
+    },
+    {
+     "item": "Giá trị doanh nghiệp trên lợi nhuận trước thuế và lãi vay (EV/EBIT)",
+     "item_en": "EV/EBIT",
+     "unit": "Lần",
+     "levels": 0,
+     "row_number": 102,
+     "2026-Q3": 0.0
+    },
+    {
+     "item": "Giá trị doanh nghiệp trên lợi nhuận trước thuế, khấu hao và lãi vay (EV/EBITDA)",
+     "item_en": "EV/EBITDA",
+     "unit": "Lần",
+     "levels": 0,
+     "row_number": 103,
+     "2026-Q3": 0.0
+    },
+    {
+     "item": "Tỷ suất lợi nhuận gộp biên",
+     "item_en": "Gross profit margin",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 41,
+     "2026-Q3": 51.41
+    },
+    {
+     "item": "Tỷ suất sinh lợi trên doanh thu thuần",
+     "item_en": "Net profit margin",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 44,
+     "2026-Q3": 22.76
+    },
+    {
+     "item": "Tỷ suất lợi nhuận trên vốn chủ sở hữu bình quân (ROEA)",
+     "item_en": "ROE",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 45,
+     "2026-Q3": 2.59
+    },
+    {
+     "item": "Tỷ suất sinh lợi trên tổng tài sản bình quân (ROAA)",
+     "item_en": "ROA",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 47,
+     "2026-Q3": 0.84
+    },
+    {
+     "item": "ROE bình quân 4 quý gần nhất",
+     "item_en": "ROE Trailling",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 122,
+     "2026-Q3": 13.79
+    },
+    {
+     "item": "ROA bình quân 4 quý gần nhất",
+     "item_en": "ROA Trailling",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 123,
+     "2026-Q3": 4.43
+    },
+    {
+     "item": "Tăng trưởng  doanh thu thuần",
+     "item_en": "Net revenue",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 30,
+     "2026-Q3": 62.15
+    },
+    {
+     "item": "Tăng trưởng  lợi nhuận gộp",
+     "item_en": "Gross profit",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 31,
+     "2026-Q3": 82.27
+    },
+    {
+     "item": "Tăng trưởng lợi nhuận trước thuế ",
+     "item_en": "Profit before tax",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 32,
+     "2026-Q3": 80.83
+    },
+    {
+     "item": "Tăng trưởng lợi nhuận sau thuế của CĐ công ty mẹ",
+     "item_en": "Profit after tax for shareholders of the parent company",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 33,
+     "2026-Q3": 91.11
+    },
+    {
+     "item": "Tăng trưởng tổng tài sản",
+     "item_en": "Total assets",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 34,
+     "2026-Q3": 27.95
+    },
+    {
+     "item": "Tăng trưởng nợ dài hạn",
+     "item_en": "Long-term liabilities",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 35,
+     "2026-Q3": 0.97
+    },
+    {
+     "item": "Tăng trưởng nợ phải trả",
+     "item_en": "Liabilities",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 36,
+     "2026-Q3": 32.78
+    },
+    {
+     "item": "Tăng trưởng vốn chủ sở hữu",
+     "item_en": "Owner's equity",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 37,
+     "2026-Q3": 19.53
+    },
+    {
+     "item": "Tăng trưởng vốn điều lệ",
+     "item_en": "Charter capital",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 38,
+     "2026-Q3": 5.81
+    },
+    {
+     "item": "Tỷ số thanh toán bằng tiền mặt",
+     "item_en": "Cash ratio",
+     "unit": "Lần",
+     "levels": 0,
+     "row_number": 1,
+     "2026-Q3": 0.06
+    },
+    {
+     "item": "Tỷ số thanh toán nhanh  (Đã loại trừ HTK, Phải thu ngắn hạn - Tham khảo)",
+     "item_en": "Quick ratio (except: Inventories,  Short-term receivables - reference)",
+     "unit": "Lần",
+     "levels": 0,
+     "row_number": 3,
+     "2026-Q3": 0.06
+    },
+    {
+     "item": "Tỷ số thanh toán hiện hành (ngắn hạn)",
+     "item_en": "Short-term ratio",
+     "unit": "Lần",
+     "levels": 0,
+     "row_number": 4,
+     "2026-Q3": 1.44
+    },
+    {
+     "item": "Vòng quay phải thu khách hàng",
+     "item_en": "Receivables turnover",
+     "unit": "Vòng",
+     "levels": 0,
+     "row_number": 62,
+     "2026-Q3": 0.0
+    },
+    {
+     "item": "Thời gian thu tiền khách hàng bình quân",
+     "item_en": "Days of sales outstanding",
+     "unit": "Ngày",
+     "levels": 0,
+     "row_number": 63,
+     "2026-Q3": 0.0
+    },
+    {
+     "item": "Vòng quay tài sản cố định (Hiệu suất sử dụng tài sản cố định)",
+     "item_en": "Fixed asset turnover",
+     "unit": "Vòng",
+     "levels": 0,
+     "row_number": 68,
+     "2026-Q3": 18.46
+    },
+    {
+     "item": "Vòng quay tổng tài sản (Hiệu suất sử dụng toàn bộ tài sản)",
+     "item_en": "Total asset turnover",
+     "unit": "Vòng",
+     "levels": 0,
+     "row_number": 69,
+     "2026-Q3": 0.04
+    },
+    {
+     "item": "Vòng quay vốn chủ sở hữu",
+     "item_en": "Equity turnover",
+     "unit": "Vòng",
+     "levels": 0,
+     "row_number": 70,
+     "2026-Q3": 0.11
+    },
+    {
+     "item": "Tỷ số Nợ ngắn hạn trên Tổng nợ phải trả",
+     "item_en": "Short-term liabilities to total liabilities",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 6,
+     "2026-Q3": 99.87
+    },
+    {
+     "item": "Tỷ số Nợ vay trên Tổng tài sản",
+     "item_en": "Debt to assets",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 7,
+     "2026-Q3": 63.97
+    },
+    {
+     "item": "Tỷ số Nợ trên Tổng tài sản",
+     "item_en": "Liabilities to assets",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 8,
+     "2026-Q3": 65.91
+    },
+    {
+     "item": "Tỷ số Vốn chủ sở hữu trên Tổng tài sản",
+     "item_en": "Equity to assets",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 9,
+     "2026-Q3": 34.09
+    },
+    {
+     "item": "Tỷ số Nợ ngắn hạn trên Vốn chủ sở hữu",
+     "item_en": "Short-term liabilities to equity",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 10,
+     "2026-Q3": 193.04
+    },
+    {
+     "item": "Tỷ số Nợ vay trên Vốn chủ sở hữu",
+     "item_en": "Debt to equity",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 11,
+     "2026-Q3": 187.61
+    },
+    {
+     "item": "Tỷ số Nợ trên Vốn chủ sở hữu",
+     "item_en": "Liabilities to equity",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 12,
+     "2026-Q3": 193.3
+    },
+    {
+     "item": "Tỷ số dòng tiền HĐKD trên doanh thu thuần",
+     "item_en": "Accrual ratio CF",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 48,
+     "2026-Q3": 0.0
+    },
+    {
+     "item": "Khả năng chi trả nợ ngắn hạn từ dòng tiền HĐKD",
+     "item_en": "Cash to income ",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 49,
+     "2026-Q3": 0.0
+    },
+    {
+     "item": "Khả năng chi trả nợ ngắn hạn từ lưu chuyển tiền thuần trong kỳ",
+     "item_en": "Net cash flows/Short -term liabilities ",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 50,
+     "2026-Q3": 0.0
+    },
+    {
+     "item": "Tỷ lệ dồn tích (Phương pháp Cân đối kế toán)",
+     "item_en": "Accrual ratio (Balance sheet method)",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 95,
+     "2026-Q3": -8.48
+    },
+    {
+     "item": "Tỷ lệ dồn tích (Phương pháp Dòng tiền)",
+     "item_en": "Accrual ratio (Cash flow method)",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 96,
+     "2026-Q3": 0.88
+    },
+    {
+     "item": "Dòng tiền từ HĐKD trên Tổng tài sản",
+     "item_en": "Cash return to assets",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 97,
+     "2026-Q3": 0.0
+    },
+    {
+     "item": "Dòng tiền từ HĐKD trên Vốn chủ sở hữu",
+     "item_en": "Cash return on equity ",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 98,
+     "2026-Q3": 0.0
+    },
+    {
+     "item": "Dòng tiền từ HĐKD trên Lợi nhuận thuần từ HĐKD",
+     "item_en": "Cash to income",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 99,
+     "2026-Q3": 0.0
+    },
+    {
+     "item": "Khả năng thanh toán nợ từ dòng tiền HĐKD",
+     "item_en": "Debt coverage",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 100,
+     "2026-Q3": 0.0
+    },
+    {
+     "item": "Dòng tiền từ HĐKD trên mỗi cổ phần (CPS)",
+     "item_en": "Cash flow per share (CPS)",
+     "unit": "VNĐ",
+     "levels": 0,
+     "row_number": 101,
+     "2026-Q3": 0.0
+    },
+    {
+     "item": "Tài sản ngắn hạn/Tổng tài sản",
+     "item_en": "Short-term assets/Total assets",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 13,
+     "2026-Q3": 94.97
+    },
+    {
+     "item": "Tiền/Tài sản ngắn hạn",
+     "item_en": "Cash/Short-term assets",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 14,
+     "2026-Q3": 4.08
+    },
+    {
+     "item": "Đầu tư tài chính ngắn hạn/Tài sản ngắn hạn",
+     "item_en": "Short-term investments/Short-term assets",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 15,
+     "2026-Q3": 0.0
+    },
+    {
+     "item": "Phải thu ngắn hạn/Tài sản ngắn hạn",
+     "item_en": "Short-term receivables/Short-term assets",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 16,
+     "2026-Q3": 0.64
+    },
+    {
+     "item": "Hàng tồn kho/Tài sản ngắn hạn",
+     "item_en": "Inventory/Short-term assets",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 17,
+     "2026-Q3": 0.0
+    },
+    {
+     "item": "Tài sản ngắn hạn khác/Tài sản ngắn hạn",
+     "item_en": "Other Short-term assets/Short-term assets",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 18,
+     "2026-Q3": 0.15
+    },
+    {
+     "item": "Tài sản dài hạn/Tổng tài sản",
+     "item_en": "Long-term assets/Total assets",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 19,
+     "2026-Q3": 5.03
+    },
+    {
+     "item": "Tài sản cố định/Tổng tài sản",
+     "item_en": "Fixed assets/Total assets",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 20,
+     "2026-Q3": 0.2
+    },
+    {
+     "item": "Tài sản cố định hữu hình/Tài sản cố định",
+     "item_en": "Tangible fixed assets/Fixed assets",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 21,
+     "2026-Q3": 42.82
+    },
+    {
+     "item": "Tài sản thuê tài chính/Tài sản cố định",
+     "item_en": "Finance lease/Fixed assets",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 22,
+     "2026-Q3": 0.0
+    },
+    {
+     "item": "Tài sản vô hình/Tài sản cố định",
+     "item_en": "Intangible fixed assets/Fixed assets",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 23,
+     "2026-Q3": 57.18
+    }
+   ]
+  },
+  "parsed": {
+   "income": {
+    "revenue": {
+     "2025-Q4": 2159272712000.0,
+     "2026-Q1": 3318617765000.0,
+     "2026-Q2": 3178135157000.0,
+     "2026-Q3": 3601759602000.0
+    },
+    "gross_profit": {
+     "2025-Q4": 1533985613000.0,
+     "2026-Q1": 2426410183000.0,
+     "2026-Q2": 2280252117000.0,
+     "2026-Q3": 1851506328000.0
+    },
+    "pbt": {
+     "2025-Q4": 1047063626000.0,
+     "2026-Q1": 1528966041000.0,
+     "2026-Q2": 1593431915000.0,
+     "2026-Q3": 1003195761000.0
+    },
+    "net_profit_total": {
+     "2025-Q4": 843994525000.0,
+     "2026-Q1": 1231126088000.0,
+     "2026-Q2": 1277909841000.0,
+     "2026-Q3": 817461310000.0
+    }
+   },
+   "ratio": {
+    "eps_ttm": {
+     "2026-Q3": 2052.63
+    },
+    "bvps": {
+     "2026-Q3": 15446.84
+    },
+    "pe": {
+     "2026-Q3": 14.74
+    },
+    "pb": {
+     "2026-Q3": 1.96
+    },
+    "ps": {
+     "2026-Q3": 17.43
+    },
+    "div_yield": {
+     "2026-Q3": 3.31
+    },
+    "beta": {
+     "2026-Q3": 1.54
+    },
+    "roe": {
+     "2026-Q3": 13.79
+    },
+    "roa": {
+     "2026-Q3": 4.43
+    },
+    "gross_margin": {
+     "2026-Q3": 51.41
+    },
+    "net_margin": {
+     "2026-Q3": 22.76
+    },
+    "rev_growth": {
+     "2026-Q3": 62.15
+    },
+    "np_growth": {
+     "2026-Q3": 91.11
+    },
+    "pbt_growth": {
+     "2026-Q3": 80.83
+    },
+    "equity_growth": {
+     "2026-Q3": 19.53
+    },
+    "current_ratio": {
+     "2026-Q3": 1.44
+    },
+    "quick_ratio": {
+     "2026-Q3": 0.06
+    },
+    "debt_assets": {
+     "2026-Q3": 63.97
+    },
+    "liab_assets": {
+     "2026-Q3": 65.91
+    },
+    "equity_assets": {
+     "2026-Q3": 34.09
+    },
+    "dso": {
+     "2026-Q3": 0.0
+    }
+   },
+   "updated": "2026-12-18",
+   "units": {
+    "income": null,
+    "ratio": null
+   }
+  },
   "raw_kqkd": {
-   "error": "KBS HTTP 404 /stock/finance-info/SSI: No context-path matches the request URI."
+   "keys": [
+    "Audit",
+    "Unit",
+    "Head",
+    "Content"
+   ],
+   "head": [
+    {
+     "ID": 1,
+     "CompanyID": 993,
+     "YearPeriod": 2026,
+     "TermCode": "Q3",
+     "TermName": "Quý 3",
+     "TermNameEN": "Quarter 3",
+     "ReportTermID": 4,
+     "DisplayOrdering": 18,
+     "United": "HN",
+     "AuditedStatus": "CKT",
+     "PeriodBegin": "202607",
+     "PeriodEnd": "202609",
+     "ReportDate": "2026-10-30T00:00:00",
+     "CreatedDate": "2026-10-30T14:48:27.99",
+     "AuditStatusID": 4,
+     "LastUpdate": "2026-11-02T23:00:12.667",
+     "DatePubDepartment": "2026-10-30T00:00:00",
+     "TotalRow": 58,
+     "BusinessType": 2
+    }
+   ],
+   "content_keys": [
+    "Kết quả kinh doanh"
+   ],
+   "first_rows": [
+    {
+     "ID": 1,
+     "ReportNormID": 5409,
+     "Name": "I. DOANH THU HOẠT ĐỘNG",
+     "NameEn": "OPERATING INCOME",
+     "CssStyle": "NormalB",
+     "ParentReportNormID": 5409,
+     "ReportComponentName": "Kết quả kinh doanh",
+     "ReportComponentNameEn": "Income Statement",
+     "Unit": null,
+     "UnitEn": null,
+     "OrderType": null,
+     "OrderingComponent": null,
+     "RowNumber": null,
+     "ReportComponentTypeID": null,
+     "ChildTotal": 0,
+     "Levels": 0,
+     "Value1": null,
+     "Value2": null,
+     "Value3": null,
+     "Value4": null
+    },
+    {
+     "ID": 2,
+     "ReportNormID": 5434,
+     "Name": "1.1. Lãi từ các tài sản tài chính ghi nhận thông qua lãi/lỗ (FVTPL)",
+     "NameEn": "1.1. Gains from financial assets at fair value through profit or loss (FVTPL)",
+     "CssStyle": "Normal",
+     "ParentReportNormID": 4589,
+     "ReportComponentName": "Kết quả kinh doanh",
+     "ReportComponentNameEn": "Income Statement",
+     "Unit": null,
+     "UnitEn": null,
+     "OrderType": null,
+     "OrderingComponent": null,
+     "RowNumber": null,
+     "ReportComponentTypeID": null,
+     "ChildTotal": 0,
+     "Levels": 0,
+     "Value1": 1614006555000,
+     "Value2": null,
+     "Value3": null,
+     "Value4": null
+    },
+    {
+     "ID": 3,
+     "ReportNormID": 5472,
+     "Name": "a. Lãi bán các tài sản tài chính",
+     "NameEn": "a. Realised gains on disposals of FVTPL financial assets",
+     "CssStyle": "NormalI",
+     "ParentReportNormID": 5434,
+     "ReportComponentName": "Kết quả kinh doanh",
+     "ReportComponentNameEn": "Income Statement",
+     "Unit": null,
+     "UnitEn": null,
+     "OrderType": null,
+     "OrderingComponent": null,
+     "RowNumber": null,
+     "ReportComponentTypeID": null,
+     "ChildTotal": 0,
+     "Levels": 0,
+     "Value1": 913769430000,
+     "Value2": null,
+     "Value3": null,
+     "Value4": null
+    }
+   ]
   }
  },
  "ACB": {
-  "errors": {
-   "income_q": "RuntimeError: KBS HTTP 404 /stock/finance-info/ACB: No context-path matches the request URI.",
-   "ratio": "RuntimeError: KBS HTTP 404 /stock/finance-info/ACB: No context-path matches the request URI."
+  "errors": {},
+  "seconds": 4.7,
+  "income": {
+   "columns": [
+    "item",
+    "item_en",
+    "unit",
+    "levels",
+    "row_number",
+    "2026-Q3",
+    "2026-Q2",
+    "2026-Q1",
+    "2025-Q4"
+   ],
+   "attrs": {},
+   "rows": [
+    {
+     "item": "1. Thu nhập lãi và các khoản thu nhập tương tự",
+     "item_en": "1. Interest income and similar income",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4399,
+     "2026-Q3": 16080424000000.0,
+     "2026-Q2": 17220377000000.0,
+     "2026-Q1": 20080123000000.0,
+     "2025-Q4": 13327306000000.0
+    },
+    {
+     "item": "2. Chi phí lãi và các chi phí tương tự",
+     "item_en": "2. Interest expense and similar expenses",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4396,
+     "2026-Q3": 8987152000000.0,
+     "2026-Q2": 10231215000000.0,
+     "2026-Q1": 12295432000000.0,
+     "2025-Q4": 6968441000000.0
+    },
+    {
+     "item": "I. Thu nhập lãi thuần",
+     "item_en": "I. Net interest income ",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4385,
+     "2026-Q3": 7093272000000.0,
+     "2026-Q2": 6989162000000.0,
+     "2026-Q1": 7784691000000.0,
+     "2025-Q4": 6358865000000.0
+    },
+    {
+     "item": "3. Thu nhập từ hoạt động dịch vụ",
+     "item_en": "3. Fee and commission income",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4397,
+     "2026-Q3": 1381930000000.0,
+     "2026-Q2": 1451747000000.0,
+     "2026-Q1": 1273026000000.0,
+     "2025-Q4": 1394280000000.0
+    },
+    {
+     "item": "4. Chi phí hoạt động dịch vụ",
+     "item_en": "4. Fee and commission expenses",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4398,
+     "2026-Q3": 487659000000.0,
+     "2026-Q2": 458837000000.0,
+     "2026-Q1": 447593000000.0,
+     "2025-Q4": 521967000000.0
+    },
+    {
+     "item": "II. Lãi/lỗ thuần từ hoạt động dịch vụ",
+     "item_en": "II. Net fee and commission income ",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4386,
+     "2026-Q3": 894271000000.0,
+     "2026-Q2": 992910000000.0,
+     "2026-Q1": 825433000000.0,
+     "2025-Q4": 872313000000.0
+    },
+    {
+     "item": "III. Lãi/lỗ thuần từ hoạt động kinh doanh ngoại hối và vàng",
+     "item_en": "III. Net gain/(loss) from foreign currencies and gold trading",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4387,
+     "2026-Q3": 137141000000.0,
+     "2026-Q2": 482922000000.0,
+     "2026-Q1": 293011000000.0,
+     "2025-Q4": 475590000000.0
+    },
+    {
+     "item": "IV. Lãi/lỗ thuần từ mua bán chứng khoán kinh doanh",
+     "item_en": "IV. Net gain/(loss) from trading securities",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4388,
+     "2026-Q3": 46561000000.0,
+     "2026-Q2": 185563000000.0,
+     "2026-Q1": 41335000000.0,
+     "2025-Q4": 23799000000.0
+    },
+    {
+     "item": "V. Lãi/lỗ thuần từ mua bán chứng khoán đầu tư",
+     "item_en": "V. Net gain/(loss) from investment securities",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4389,
+     "2026-Q3": -47782000000.0,
+     "2026-Q2": -593000000.0,
+     "2026-Q1": -21303000000.0,
+     "2025-Q4": -1495000000.0
+    },
+    {
+     "item": "5. Thu nhập từ hoạt động khác",
+     "item_en": "5. Other income",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4394,
+     "2026-Q3": 410156000000.0,
+     "2026-Q2": 329164000000.0,
+     "2026-Q1": 380748000000.0,
+     "2025-Q4": 284468000000.0
+    },
+    {
+     "item": "6. Chi phí hoạt động khác",
+     "item_en": "6. Other expenses",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4395,
+     "2026-Q3": 366714000000.0,
+     "2026-Q2": 99480000000.0,
+     "2026-Q1": 204057000000.0,
+     "2025-Q4": 102083000000.0
+    },
+    {
+     "item": "VI. Lãi/lỗ thuần từ hoạt động khác",
+     "item_en": "VI. Net other income ",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4390,
+     "2026-Q3": 43442000000.0,
+     "2026-Q2": 229684000000.0,
+     "2026-Q1": 176691000000.0,
+     "2025-Q4": 182385000000.0
+    },
+    {
+     "item": "VII. Thu nhập từ góp vốn, mua cổ phần",
+     "item_en": "VII. Income from capital contribution and long-term investments",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4393,
+     "2026-Q3": 39141000000.0,
+     "2026-Q2": 25017000000.0,
+     "2026-Q1": 43042000000.0,
+     "2025-Q4": 3171000000.0
+    },
+    {
+     "item": "VIII. Chi phí hoạt động",
+     "item_en": "VIII. Operating expenses",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4391,
+     "2026-Q3": 2782374000000.0,
+     "2026-Q2": 2850503000000.0,
+     "2026-Q1": 2715827000000.0,
+     "2025-Q4": 2691892000000.0
+    },
+    {
+     "item": "IX. Lợi nhuận thuần từ hoạt động kinh doanh trước chi phí dự phòng rủi ro tín dụng (I+II+III+IV+V+VI+VII-VIII)",
+     "item_en": "IX. Operating profit before provision for credit losses",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4376,
+     "2026-Q3": 5423672000000.0,
+     "2026-Q2": 6054162000000.0,
+     "2026-Q1": 6427073000000.0,
+     "2025-Q4": 5222736000000.0
+    },
+    {
+     "item": "X. Chi phí dự phòng rủi ro tín dụng",
+     "item_en": "X. Provision for credit losses",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4392,
+     "2026-Q3": 1956645000000.0,
+     "2026-Q2": 686024000000.0,
+     "2026-Q1": 1060172000000.0,
+     "2025-Q4": 626128000000.0
+    },
+    {
+     "item": "XI. Tổng lợi nhuận trước thuế (IX-X)",
+     "item_en": "XI. Profit before tax ",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4377,
+     "2026-Q3": 3467027000000.0,
+     "2026-Q2": 5368138000000.0,
+     "2026-Q1": 5366901000000.0,
+     "2025-Q4": 4596608000000.0
+    },
+    {
+     "item": "7. Chi phí thuế TNDN hiện hành",
+     "item_en": "7. Current corporate income tax expenses",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4383,
+     "2026-Q3": 663269000000.0,
+     "2026-Q2": 1073956000000.0,
+     "2026-Q1": 1076615000000.0,
+     "2025-Q4": 958551000000.0
+    },
+    {
+     "item": "8. Chi phí thuế TNDN hoãn lại",
+     "item_en": "8. Deferred income tax expenses (*)",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4384,
+     "2026-Q3": 19073000000.0,
+     "2026-Q2": -26206000000.0,
+     "2026-Q1": -2192000000.0,
+     "2025-Q4": -40209000000.0
+    },
+    {
+     "item": "XII. Chi phí thuế TNDN",
+     "item_en": "XII. Corporate income tax ",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4382,
+     "2026-Q3": 682342000000.0,
+     "2026-Q2": 1047750000000.0,
+     "2026-Q1": 1074423000000.0,
+     "2025-Q4": 918342000000.0
+    },
+    {
+     "item": "XIII. Lợi nhuận sau thuế (XI-XII)",
+     "item_en": "XIII. Net profit after tax",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4378,
+     "2026-Q3": 2784685000000.0,
+     "2026-Q2": 4320388000000.0,
+     "2026-Q1": 4292478000000.0,
+     "2025-Q4": 3678266000000.0
+    },
+    {
+     "item": "XIV. Lợi ích của cổ đông thiểu số",
+     "item_en": "XIV. Minority interest",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4379,
+     "2026-Q3": null,
+     "2026-Q2": null,
+     "2026-Q1": null,
+     "2025-Q4": null
+    },
+    {
+     "item": "XV. Lợi nhuận sau thuế của cổ đông của Ngân hàng mẹ (XIII-XIV)",
+     "item_en": "XV. Net profit atttributable to the equity holders of the Bank ",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4380,
+     "2026-Q3": 2784685000000.0,
+     "2026-Q2": 4320388000000.0,
+     "2026-Q1": 4292478000000.0,
+     "2025-Q4": 3678266000000.0
+    },
+    {
+     "item": "Lãi cơ bản trên cổ phiếu (BCTC) (VNÐ)",
+     "item_en": "Earning per share (VND)",
+     "unit": null,
+     "levels": 0,
+     "row_number": 4381,
+     "2026-Q3": null,
+     "2026-Q2": 841.0,
+     "2026-Q1": null,
+     "2025-Q4": 823.0
+    }
+   ]
   },
-  "seconds": 60.8,
-  "income": null,
-  "ratio": null,
-  "parsed": null,
+  "ratio": {
+   "columns": [
+    "item",
+    "item_en",
+    "unit",
+    "levels",
+    "row_number",
+    "2026-Q3"
+   ],
+   "attrs": {
+    "periods": "['2026-Q3']"
+   },
+   "rows": [
+    {
+     "item": "Thu nhập trên mỗi cổ phần của 4 quý gần nhất (EPS)",
+     "item_en": "Trailing EPS",
+     "unit": "VNĐ",
+     "levels": 0,
+     "row_number": 53,
+     "2026-Q3": 3229.59
+    },
+    {
+     "item": "Giá trị sổ sách của cổ phiếu (BVPS)",
+     "item_en": "Book value per share (BVPS)",
+     "unit": "VNĐ",
+     "levels": 0,
+     "row_number": 54,
+     "2026-Q3": 18401.02
+    },
+    {
+     "item": "Chỉ số giá thị trường trên thu nhập (P/E)",
+     "item_en": "P/E",
+     "unit": "Lần",
+     "levels": 0,
+     "row_number": 55,
+     "2026-Q3": 7.43
+    },
+    {
+     "item": "Chỉ số giá thị trường trên giá trị sổ sách (P/B)",
+     "item_en": "P/B",
+     "unit": "Lần",
+     "levels": 0,
+     "row_number": 57,
+     "2026-Q3": 1.3
+    },
+    {
+     "item": "Tỷ suất cổ tức",
+     "item_en": "Dividend yield",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 60,
+     "2026-Q3": 4.17
+    },
+    {
+     "item": "Beta",
+     "item_en": "Beta",
+     "unit": "Lần",
+     "levels": 0,
+     "row_number": 61,
+     "2026-Q3": 0.84
+    },
+    {
+     "item": "Tỷ suất lợi nhuận trên vốn chủ sở hữu bình quân (ROEA)",
+     "item_en": "ROE",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 45,
+     "2026-Q3": 3.0
+    },
+    {
+     "item": "Tỷ suất sinh lợi trên tổng tài sản bình quân (ROAA)",
+     "item_en": "ROA",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 47,
+     "2026-Q3": 0.28
+    },
+    {
+     "item": "Tỷ suất sinh lợi của Tài sản Có sinh lãi (YOEA)",
+     "item_en": "Yield on earning assets (YOEA)",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 106,
+     "2026-Q3": 1.67
+    },
+    {
+     "item": "Tỷ lệ chi phí hình thành Tài sản Có sinh lãi (COF)",
+     "item_en": "Cost of funding earning assets (COF)",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 107,
+     "2026-Q3": 1.03
+    },
+    {
+     "item": "Tỷ lệ thu nhập lãi thuần (NIM)",
+     "item_en": "Net interest margin (NIM)",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 108,
+     "2026-Q3": 0.74
+    },
+    {
+     "item": "Tỷ lệ chi phí hoạt động/Tổng thu nhập HĐKD trước dự phòng (CIR)",
+     "item_en": "Cost Income Ratio (CIR)",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 109,
+     "2026-Q3": 33.91
+    },
+    {
+     "item": "ROE bình quân 4 quý gần nhất",
+     "item_en": "ROE Trailling",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 122,
+     "2026-Q3": 17.35
+    },
+    {
+     "item": "ROA bình quân 4 quý gần nhất",
+     "item_en": "ROA Trailling",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 123,
+     "2026-Q3": 1.64
+    },
+    {
+     "item": "Tăng trưởng lợi nhuận trước thuế ",
+     "item_en": "Profit before tax",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 32,
+     "2026-Q3": -38.87
+    },
+    {
+     "item": "Tăng trưởng lợi nhuận sau thuế của CĐ ngân hàng mẹ",
+     "item_en": "Profit after tax for shareholders of the parent company",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 33,
+     "2026-Q3": -38.74
+    },
+    {
+     "item": "Tăng trưởng tổng tài sản",
+     "item_en": "Total assets",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 34,
+     "2026-Q3": 18.73
+    },
+    {
+     "item": "Tăng trưởng vốn chủ sở hữu",
+     "item_en": "Owner's equity",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 37,
+     "2026-Q3": 13.25
+    },
+    {
+     "item": "Tăng trưởng vốn điều lệ",
+     "item_en": "Charter capital",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 38,
+     "2026-Q3": 15.0
+    },
+    {
+     "item": "Tăng trưởng dư nợ cho vay",
+     "item_en": "Deposits from customers",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 72,
+     "2026-Q3": 18.27
+    },
+    {
+     "item": "Tăng trưởng huy động vốn khách hàng",
+     "item_en": "Deposits from customers",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 111,
+     "2026-Q3": 8.91
+    },
+    {
+     "item": "Tăng trưởng thu nhập lãi thuần",
+     "item_en": "Net interest income",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 112,
+     "2026-Q3": 0.18
+    },
+    {
+     "item": "Tăng trưởng dự phòng rủi ro tín dụng",
+     "item_en": "Provisions for loan losses",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 113,
+     "2026-Q3": 1224.97
+    },
+    {
+     "item": "Tăng trưởng thu phí dịch vụ thuần",
+     "item_en": "Net fee and commission income",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 114,
+     "2026-Q3": 2.93
+    },
+    {
+     "item": "Tăng trưởng tổng thu nhập HĐKD trước dự phòng",
+     "item_en": "Operating profit before provision for credit losses",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 115,
+     "2026-Q3": -6.79
+    },
+    {
+     "item": "Tăng trưởng tổng chi phí HĐKD",
+     "item_en": "Operating expenses",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 116,
+     "2026-Q3": 1.57
+    },
+    {
+     "item": "Dư nợ cho vay khách hàng/Tổng vốn huy động (LDR)",
+     "item_en": "Outstanding loans/Customer deposits",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 80,
+     "2026-Q3": 75.77
+    },
+    {
+     "item": "Dư nợ cho vay/Tổng tài sản Có",
+     "item_en": "Outstanding loans/Total assets",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 81,
+     "2026-Q3": 66.95
+    },
+    {
+     "item": "Vốn chủ sở hữu/Tổng vốn huy động ",
+     "item_en": "Equity/Deposits from customers",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 119,
+     "2026-Q3": 10.43
+    },
+    {
+     "item": "Vốn chủ sở hữu/Tổng tài sản Có",
+     "item_en": "Equity/Total assets",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 120,
+     "2026-Q3": 9.21
+    },
+    {
+     "item": "Dự phòng rủi ro tín dụng/Tổng dư nợ",
+     "item_en": "Loan loss provision ratio",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 117,
+     "2026-Q3": -1.12
+    },
+    {
+     "item": "Tài sản Có sinh lãi/Tổng tài sản Có",
+     "item_en": "Earning assets/Total assets",
+     "unit": "%",
+     "levels": 0,
+     "row_number": 118,
+     "2026-Q3": 97.24
+    }
+   ]
+  },
+  "parsed": {
+   "income": {
+    "revenue": {
+     "2025-Q4": 6358865000000.0,
+     "2026-Q1": 7784691000000.0,
+     "2026-Q2": 6989162000000.0,
+     "2026-Q3": 7093272000000.0
+    },
+    "operating_profit": {
+     "2025-Q4": 5222736000000.0,
+     "2026-Q1": 6427073000000.0,
+     "2026-Q2": 6054162000000.0,
+     "2026-Q3": 5423672000000.0
+    },
+    "pbt": {
+     "2025-Q4": 4596608000000.0,
+     "2026-Q1": 5366901000000.0,
+     "2026-Q2": 5368138000000.0,
+     "2026-Q3": 3467027000000.0
+    },
+    "net_profit": {
+     "2025-Q4": 3678266000000.0,
+     "2026-Q1": 4292478000000.0,
+     "2026-Q2": 4320388000000.0,
+     "2026-Q3": 2784685000000.0
+    },
+    "net_profit_total": {
+     "2025-Q4": 3678266000000.0,
+     "2026-Q1": 4292478000000.0,
+     "2026-Q2": 4320388000000.0,
+     "2026-Q3": 2784685000000.0
+    }
+   },
+   "ratio": {
+    "eps_ttm": {
+     "2026-Q3": 3229.59
+    },
+    "bvps": {
+     "2026-Q3": 18401.02
+    },
+    "pe": {
+     "2026-Q3": 7.43
+    },
+    "pb": {
+     "2026-Q3": 1.3
+    },
+    "div_yield": {
+     "2026-Q3": 4.17
+    },
+    "beta": {
+     "2026-Q3": 0.84
+    },
+    "roe": {
+     "2026-Q3": 17.35
+    },
+    "roa": {
+     "2026-Q3": 1.64
+    },
+    "np_growth": {
+     "2026-Q3": -38.74
+    },
+    "pbt_growth": {
+     "2026-Q3": -38.87
+    },
+    "equity_growth": {
+     "2026-Q3": 13.25
+    },
+    "equity_assets": {
+     "2026-Q3": 9.21
+    },
+    "nim": {
+     "2026-Q3": 0.74
+    },
+    "cir": {
+     "2026-Q3": 33.91
+    },
+    "ldr": {
+     "2026-Q3": 75.77
+    },
+    "loan_growth": {
+     "2026-Q3": 18.27
+    },
+    "deposit_growth": {
+     "2026-Q3": 8.91
+    },
+    "nii_growth": {
+     "2026-Q3": 0.18
+    },
+    "llr": {
+     "2026-Q3": -1.12
+    }
+   },
+   "updated": "2026-12-18",
+   "units": {
+    "income": null,
+    "ratio": null
+   }
+  },
   "raw_kqkd": {
-   "error": "KBS HTTP 404 /stock/finance-info/ACB: No context-path matches the request URI."
+   "keys": [
+    "Audit",
+    "Unit",
+    "Head",
+    "Content"
+   ],
+   "head": [
+    {
+     "ID": 1,
+     "CompanyID": 885,
+     "YearPeriod": 2026,
+     "TermCode": "Q3",
+     "TermName": "Quý 3",
+     "TermNameEN": "Quarter 3",
+     "ReportTermID": 4,
+     "DisplayOrdering": 18,
+     "United": "HN",
+     "AuditedStatus": "CKT",
+     "PeriodBegin": "202607",
+     "PeriodEnd": "202609",
+     "ReportDate": "2026-10-26T00:00:00",
+     "CreatedDate": "2026-10-28T07:58:39.793",
+     "AuditStatusID": 4,
+     "LastUpdate": "2026-10-31T23:00:05.757",
+     "DatePubDepartment": "2026-10-27T00:00:00",
+     "TotalRow": 58,
+     "BusinessType": 3
+    }
+   ],
+   "content_keys": [
+    "Kết quả kinh doanh"
+   ],
+   "first_rows": [
+    {
+     "ID": 1,
+     "ReportNormID": 4399,
+     "Name": "1. Thu nhập lãi và các khoản thu nhập tương tự",
+     "NameEn": "1. Interest income and similar income",
+     "CssStyle": "Normal",
+     "ParentReportNormID": 4385,
+     "ReportComponentName": "Kết quả kinh doanh",
+     "ReportComponentNameEn": "Income Statement",
+     "Unit": null,
+     "UnitEn": null,
+     "OrderType": null,
+     "OrderingComponent": null,
+     "RowNumber": null,
+     "ReportComponentTypeID": null,
+     "ChildTotal": 0,
+     "Levels": 0,
+     "Value1": 16080424000000,
+     "Value2": null,
+     "Value3": null,
+     "Value4": null
+    },
+    {
+     "ID": 2,
+     "ReportNormID": 4396,
+     "Name": "2. Chi phí lãi và các chi phí tương tự",
+     "NameEn": "2. Interest expense and similar expenses",
+     "CssStyle": "Normal",
+     "ParentReportNormID": 4385,
+     "ReportComponentName": "Kết quả kinh doanh",
+     "ReportComponentNameEn": "Income Statement",
+     "Unit": null,
+     "UnitEn": null,
+     "OrderType": null,
+     "OrderingComponent": null,
+     "RowNumber": null,
+     "ReportComponentTypeID": null,
+     "ChildTotal": 0,
+     "Levels": 0,
+     "Value1": 8987152000000,
+     "Value2": null,
+     "Value3": null,
+     "Value4": null
+    },
+    {
+     "ID": 3,
+     "ReportNormID": 4385,
+     "Name": "I. Thu nhập lãi thuần",
+     "NameEn": "I. Net interest income ",
+     "CssStyle": "NormalB",
+     "ParentReportNormID": 4376,
+     "ReportComponentName": "Kết quả kinh doanh",
+     "ReportComponentNameEn": "Income Statement",
+     "Unit": null,
+     "UnitEn": null,
+     "OrderType": null,
+     "OrderingComponent": null,
+     "RowNumber": null,
+     "ReportComponentTypeID": null,
+     "ChildTotal": 0,
+     "Levels": 0,
+     "Value1": 7093272000000,
+     "Value2": null,
+     "Value3": null,
+     "Value4": null
+    }
+   ]
   }
  }
 }
