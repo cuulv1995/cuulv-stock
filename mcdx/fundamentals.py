@@ -41,7 +41,8 @@ FIELDS = {
          ["loi nhuan thuan tu hoat dong kinh doanh"]),
         ("pbt", ["profit_before_tax"], ["tong loi nhuan ke toan truoc thue", "tong loi nhuan truoc thue"]),
         ("net_profit", ["profit_after_tax_for_shareholders", "net_profit_atttributable", "net_profit_attributable"],
-         ["loi nhuan sau thue cua co dong cua cong ty me", "loi nhuan sau thue cua co dong cua ngan hang me"]),
+         ["loi nhuan sau thue cua co dong cua cong ty me", "loi nhuan sau thue cua co dong cua ngan hang me",
+          "loi nhuan sau thue phan bo cho chu so huu"]),
         ("net_profit_total", ["net_profit"], ["loi nhuan sau thue"]),
     ],
     "cash": [
