@@ -299,7 +299,19 @@ footer{font-size:12px;color:var(--ink-3);line-height:1.6;max-width:80ch}
   <section class="panel" aria-labelledby="hSus">
     <div class="panel-head"><h2 id="hSus">Top 10 dòng tiền lớn duy trì</h2><span class="faint small" id="cSus"></span></div>
     <div class="tbl-wrap"><table><thead><tr><th class="l">#</th><th class="l">Mã</th><th class="l">Rổ</th><th>Chuỗi duy trì</th><th>Banker TB</th><th>Banker</th><th>Giá · %</th><th>Giá trong chuỗi</th><th>Trên MA20</th><th>RS</th><th>Ngoại 5p</th><th class="l">Banker 20 phiên</th></tr></thead><tbody id="tSus"></tbody></table></div>
-    <p class="note">Banker &gt; 0 và Banker ≥ MA10 liên tục từ <span id="susMin">3</span> phiên, giá trên MA20; loại mã đã tăng quá 25% trong chuỗi. Xếp theo số phiên × Banker trung bình. Nhãn "Tăng nóng" khi giá cao hơn MA20 trên 10%.</p>
+    <p class="note">Banker &gt; 0 và Banker ≥ MA10 liên tục từ <span id="susMin">3</span> phiên, giá trên MA20; loại mã đã tăng quá 25% trong chuỗi (các mã này vẫn có trong bảng "Toàn bộ mã có Banker &gt; 0" bên dưới). Xếp theo số phiên × Banker trung bình. Nhãn "Tăng nóng" khi giá cao hơn MA20 trên 10%.</p>
+  </section>
+
+  <section class="panel" aria-labelledby="hAllB" id="pAllB">
+    <div class="panel-head"><h2 id="hAllB">Toàn bộ mã có Banker &gt; 0</h2><span class="faint small" id="cAllB"></span></div>
+    <div style="display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin-bottom:10px">
+      <div class="seg" role="group" aria-label="Lọc theo sàn"><button type="button" data-abx="ALL" aria-pressed="true">Cả 3 sàn</button><button type="button" data-abx="HOSE" aria-pressed="false">HOSE</button><button type="button" data-abx="HNX" aria-pressed="false">HNX</button><button type="button" data-abx="UPCOM" aria-pressed="false">UPCoM</button></div>
+      <div class="seg" role="group" aria-label="Lọc theo thanh khoản"><button type="button" data-abl="5" aria-pressed="true">GTGD ≥ 5 tỷ</button><button type="button" data-abl="1" aria-pressed="false">≥ 1 tỷ</button><button type="button" data-abl="0" aria-pressed="false">Tất cả</button></div>
+      <div class="seg" role="group" aria-label="Sắp xếp"><button type="button" data-abs="b" aria-pressed="true">Banker</button><button type="button" data-abs="streak" aria-pressed="false">Số phiên</button><button type="button" data-abs="value20" aria-pressed="false">GTGD</button></div>
+    </div>
+    <div class="tbl-wrap"><table><thead><tr><th class="l">#</th><th class="l">Mã</th><th class="l">Nhóm</th><th>Banker</th><th>MA10</th><th>Chuỗi</th><th>Giá · %</th><th>Giá trong chuỗi</th><th>GTGD TB20 (tỷ)</th><th class="l">Trạng thái</th><th class="l">Banker 20 phiên</th></tr></thead><tbody id="tAllB"></tbody></table></div>
+    <div style="margin-top:8px"><button class="btn" type="button" id="abMore" hidden>Xem thêm</button></div>
+    <p class="note">Mọi mã đang có Banker &gt; 0, kể cả mã đã tăng mạnh hoặc thanh khoản thấp (các bảng Top ở trên chỉ lấy mã GTGD TB20 ≥ 5 tỷ và loại mã đã tăng quá 25% trong chuỗi). "Chuỗi" = số phiên liên tiếp Banker &gt; 0 và ≥ MA10. Mã thanh khoản thấp dễ bị nhiễu: Banker tính từ giá đóng cửa nên vài lệnh nhỏ cũng có thể đẩy chỉ báo lên.</p>
   </section>
 
   <section class="panel" aria-labelledby="hBig" id="pBig">
@@ -473,6 +485,30 @@ $("tSus").innerHTML=D.lists.sustain.slice(0,10).map((s,i)=>{const x=R[s];return 
   <td><b>${x.streak}</b> phiên</td><td>${f1(x.streak_avg)}</td><td>${f1(x.b)}</td>${priceCell(x)}
   <td class="${cls(x.streak_gain)}">${sgn(x.streak_gain,f1)}%</td><td>${sgn(x.ext,f1)}%</td><td>${f0(x.rs)}</td>
   <td class="${cls(x.f5)}">${sgn(x.f5,f1)}</td><td class="l">${spark(s,120)}</td></tr>`}).join("")||`<tr><td colspan="12" class="empty">Chưa có mã duy trì đủ ${SUS} phiên.</td></tr>`;
+
+/* toàn bộ mã có Banker > 0 */
+(()=>{const HOSEB=new Set(["VN30","MID","SMALL","HOSE"]);let ex="ALL",liq=5,sort="b",lim=30;
+  const exOf=x=>HOSEB.has(x.basket)?"HOSE":x.basket;
+  function state(x){if(x.new_in)return '<span class="tag">Banker mới vào</span>';if(x.cross)return '<span class="tag cross">Cắt lên MA10</span>';
+    if(x.b<x.ma)return '<span class="small" style="color:var(--warn)">Dưới MA10 (đang yếu)</span>';
+    if(x.streak>=SUS)return `<span class="tag good">Duy trì ${x.streak} phiên</span>`;return '<span class="small muted">Banker trên MA10</span>'}
+  function render(){const all=Object.values(R).filter(x=>x.b>0.5),list=all.filter(x=>(ex==="ALL"||exOf(x)===ex)&&(x.value20||0)>=liq)
+      .sort((a,b)=>(b[sort]||0)-(a[sort]||0)||(b.b-a.b)||(b.value20-a.value20));
+    $("cAllB").textContent=`${list.length} mã theo bộ lọc · ${all.length} mã có Banker > 0 trên cả 3 sàn`;
+    $("tAllB").innerHTML=list.slice(0,lim).map((x,i)=>`<tr class="click" tabindex="0" data-sym="${x.sym}">
+      <td class="l rank">${i+1}</td><td class="l sym">${heart(x.sym)}${x.sym}${hotTag(x)}<small>${x.sector}</small></td>
+      <td class="l"><span class="chip" style="padding:1px 8px">${NAME[x.basket]}</span></td>
+      <td><b>${f1(x.b)}</b></td><td>${f1(x.ma)}</td><td>${x.streak?x.streak+" phiên":"–"}</td>${priceCell(x)}
+      <td class="${cls(x.streak_gain)}">${x.streak?sgn(x.streak_gain,f1)+"%":"–"}${x.streak_gain>25?' <span class="tag hotx">Tăng mạnh</span>':""}</td>
+      <td>${f1(x.value20)}${x.liquid?"":' <small class="faint">dưới 5 tỷ</small>'}</td>
+      <td class="l" style="font-family:var(--f-body)">${state(x)}</td><td class="l">${spark(x.sym,120)}</td></tr>`).join("")
+      ||`<tr><td colspan="11" class="empty">Không có mã nào theo bộ lọc này.</td></tr>`;
+    $("abMore").hidden=list.length<=lim;$("abMore").textContent=`Xem thêm (còn ${Math.max(0,list.length-lim)} mã)`;refreshHearts()}
+  function seg(attr,set){document.querySelectorAll(`[${attr}]`).forEach(b=>b.addEventListener("click",()=>{
+    document.querySelectorAll(`[${attr}]`).forEach(o=>o.setAttribute("aria-pressed",o===b?"true":"false"));set(b.getAttribute(attr));lim=30;render()}))}
+  seg("data-abx",v=>ex=v);seg("data-abl",v=>liq=+v);seg("data-abs",v=>sort=v);
+  $("abMore").addEventListener("click",()=>{lim+=50;render()});
+  render()})();
 
 /* lệnh lớn */
 (()=>{const B=D.big;if(!B){$("pBig").hidden=true;return}
