@@ -316,7 +316,7 @@
   "YBM",
   "YEG"
  ],
- "updated": "2026-12-18",
+ "updated": "2026-12-25",
  "source": "KBS",
  "HOSE": [
   "AAN",
@@ -943,7 +943,6 @@
   "E12",
   "E29",
   "EFI",
-  "EGL",
   "EIC",
   "EIN",
   "EME",
@@ -1529,5 +1528,5 @@
   "YBC",
   "YTC"
  ],
- "ext_tried": "2026-12-18"
+ "ext_tried": "2026-12-25"
 }
