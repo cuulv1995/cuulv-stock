@@ -3,889 +3,905 @@
  "threshold": 80000,
  "scanned": 1516,
  "total": 1516,
- "updated": "05:21",
+ "updated": "10:23",
  "scanned_syms": [
   "VIX",
   "VRE",
-  "SAB",
-  "ABB",
   "NAF",
-  "DMX",
-  "QNS",
+  "ABB",
+  "SAB",
   "MSB",
-  "CSV",
   "VJC",
-  "BSI",
-  "VAB",
-  "PET",
-  "VCP",
-  "FPT",
   "HPG",
+  "FPT",
+  "SSI",
   "VIC",
   "VHM",
-  "VCB",
   "HDB",
-  "SSI",
+  "VCB",
   "SHB",
   "TCB",
   "MBB",
   "BSR",
   "VPB",
-  "MSN",
   "MWG",
+  "MSN",
   "GEX",
-  "PNJ",
-  "VPI",
-  "ACB",
-  "SHS",
   "VCI",
+  "ACB",
+  "PNJ",
   "CTG",
+  "VPI",
+  "SHS",
   "VNM",
-  "BID",
-  "DXG",
   "VND",
+  "BID",
   "CII",
+  "DXG",
   "PVT",
-  "TPB",
-  "NVL",
-  "VSC",
-  "STB",
-  "PDR",
-  "PVS",
-  "VIB",
   "TCX",
-  "KDH",
+  "TPB",
+  "PDR",
+  "VSC",
+  "NVL",
+  "STB",
+  "VIB",
+  "PVS",
   "GEE",
-  "LPB",
+  "KDH",
   "EIB",
   "PLX",
-  "NVB",
-  "FRT",
-  "PVD",
-  "DCL",
   "HCM",
-  "HAG",
+  "LPB",
+  "PVD",
   "TCH",
   "DIG",
-  "GAS",
-  "CEO",
-  "GMD",
+  "HAG",
+  "FRT",
+  "NVB",
   "POW",
+  "GAS",
+  "GMD",
+  "DCL",
   "VCK",
   "MCH",
   "CTS",
+  "CEO",
   "MSR",
+  "DPM",
+  "VPL",
+  "DCM",
   "HSG",
   "SSB",
-  "VPL",
-  "DPM",
-  "NLG",
-  "DCM",
   "FTS",
-  "CMG",
+  "NLG",
   "HDG",
   "VCG",
   "BVH",
+  "CMG",
   "KLB",
   "GVR",
-  "MBS",
-  "BVB",
-  "IDC",
   "DBC",
+  "BSI",
+  "BVB",
   "ORS",
+  "MBS",
+  "IDC",
   "SBT",
+  "VBB",
   "DGW",
-  "ANV",
   "KBC",
+  "ANV",
   "NKG",
-  "AAS",
-  "CTD",
-  "DGC",
-  "VC3",
   "VTP",
-  "HDC",
-  "PAN",
-  "BAF",
+  "AAS",
+  "CSV",
   "GEL",
-  "HUT",
-  "LPS",
+  "PET",
+  "CTD",
+  "PAN",
+  "DGC",
+  "HDC",
+  "VC3",
+  "BAF",
   "HHV",
-  "KOS",
-  "TDP",
   "PC1",
-  "KHG",
+  "LPS",
   "DHC",
-  "NAB",
+  "DMX",
+  "KHG",
+  "KOS",
+  "HUT",
   "HAH",
+  "CTR",
+  "NAB",
   "BCM",
+  "TDP",
+  "REE",
   "PVP",
   "HHP",
-  "OIL",
-  "REE",
-  "HHS",
-  "HVN",
   "EVF",
   "VGI",
-  "CTR",
+  "OCB",
+  "NT2",
+  "HVN",
+  "OIL",
+  "HHS",
+  "ACV",
+  "VPX",
   "BMP",
+  "TLG",
+  "PCB",
   "VGR",
   "VTZ",
-  "VPX",
-  "PCB",
-  "TLG",
-  "OCB",
-  "ACV",
-  "TNG",
   "F88",
-  "NT2",
-  "MST",
-  "ELC",
   "DPG",
+  "ELC",
   "TCM",
+  "TNG",
   "PHP",
-  "VVS",
-  "SZC",
   "PHR",
-  "VGS",
-  "DPR",
-  "DRI",
+  "VCP",
+  "SZC",
+  "MST",
+  "VVS",
+  "VAB",
   "VHC",
-  "TMB",
-  "FCN",
-  "MZG",
-  "DDV",
-  "TVS",
+  "DPR",
   "VGC",
-  "HDA",
-  "THD",
+  "DRI",
+  "FCN",
   "KSB",
+  "TVS",
+  "VGS",
+  "DDV",
+  "MZG",
+  "TMB",
   "HNG",
+  "HDA",
+  "VEA",
+  "THD",
   "DXS",
+  "QNS",
   "TIG",
+  "VOS",
   "BVS",
   "NTP",
   "KSF",
   "L14",
-  "VOS",
-  "VEA",
-  "VFS",
-  "DSE",
-  "TCO",
-  "AAA",
   "LCG",
-  "PVC",
+  "VFS",
+  "AAA",
   "CTI",
-  "CDC",
-  "PAC",
-  "CTF",
+  "DSE",
   "SIP",
+  "TCO",
+  "AMS",
+  "AGG",
+  "CTF",
+  "PAC",
+  "TVN",
+  "HT1",
+  "CDC",
+  "BFC",
+  "PVC",
+  "TAL",
   "SHI",
   "KSV",
-  "BFC",
-  "HT1",
-  "AMS",
-  "TVN",
-  "BAB",
-  "AGG",
-  "HQC",
-  "NTL",
-  "SCR",
   "TRC",
-  "TAL",
-  "FIT",
-  "VGT",
+  "SCR",
   "IJC",
-  "VDS",
-  "HSL",
-  "KDC",
-  "PLC",
-  "SCS",
-  "NRC",
-  "NNC",
-  "HTN",
-  "VMS",
-  "LAS",
-  "TV2",
-  "DST",
-  "YEG",
-  "SGB",
-  "DXP",
+  "HQC",
   "KAI",
-  "PVI",
-  "ABW",
-  "DAH",
+  "VDS",
+  "BAB",
+  "NTL",
+  "VGT",
+  "SCS",
+  "FIT",
+  "NNC",
+  "KDC",
+  "TV2",
+  "HSL",
+  "YEG",
+  "HTN",
+  "PLC",
+  "NRC",
+  "LSG",
+  "SGB",
+  "VMS",
   "MSH",
   "BWE",
+  "LAS",
+  "DST",
+  "DXP",
+  "ABW",
+  "HAX",
+  "PVI",
+  "DAH",
+  "FOX",
+  "BCA",
+  "AGR",
+  "HNM",
+  "G36",
   "CST",
   "V68",
-  "BCA",
-  "HAX",
-  "G36",
-  "HNM",
-  "CRC",
-  "MAC",
-  "NAG",
-  "DHA",
-  "FOX",
-  "IPA",
-  "DVP",
-  "AGR",
-  "BIG",
-  "SCL",
-  "DBD",
   "SMC",
-  "CQN",
-  "DLG",
   "VSH",
-  "C69",
-  "SCG",
-  "HGI",
+  "CRC",
+  "DVP",
+  "DHA",
+  "CQN",
+  "BIG",
+  "MAC",
   "CLI",
-  "PVB",
+  "NAG",
+  "SCL",
+  "VLB",
+  "IPA",
+  "DLG",
+  "DBD",
   "AMY",
-  "VIW",
-  "PCH",
+  "C69",
+  "FMC",
+  "HGI",
+  "EVG",
   "IDI",
-  "GLT",
-  "DL1",
-  "LSG",
+  "SCG",
+  "VIW",
+  "DHG",
   "HPX",
   "HPA",
-  "FMC",
-  "EVG",
-  "EVS",
+  "PVB",
   "GEG",
-  "SBS",
-  "DHG",
-  "DVV",
-  "VLB",
-  "OGC",
+  "PCH",
+  "QTP",
+  "GLT",
+  "DL1",
   "VTO",
   "PPC",
-  "QTP",
-  "ODE",
-  "TNH",
-  "VSF",
   "LDG",
-  "NBC",
+  "EVS",
+  "VSF",
+  "SBS",
+  "DVV",
+  "MML",
+  "ODE",
   "HID",
-  "VTV",
-  "AAN",
-  "APS",
+  "OGC",
+  "PTB",
+  "SAM",
+  "TNH",
   "ASM",
   "MIG",
-  "MML",
-  "TTF",
-  "TIS",
+  "AAN",
+  "NBC",
+  "VTV",
+  "APS",
   "TV1",
+  "HBC",
+  "TTF",
+  "MCP",
+  "NTC",
+  "DRC",
+  "AIG",
+  "TIS",
+  "SJS",
+  "GIL",
+  "HII",
+  "SBG",
+  "SJD",
   "VIT",
   "TVD",
-  "HBC",
-  "NDN",
-  "SAM",
-  "MCP",
-  "SBG",
-  "SJS",
-  "PSI",
-  "PTB",
-  "IDJ",
   "PDN",
-  "DRC",
-  "TSC",
-  "LBM",
   "APG",
-  "AIG",
-  "GIL",
+  "NDN",
+  "PSI",
+  "NCT",
+  "LBM",
+  "IDJ",
   "ASP",
-  "RYG",
-  "SJD",
-  "HVH",
+  "TSC",
+  "TCL",
   "IMP",
-  "LSS",
-  "CLX",
-  "PGV",
-  "HII",
+  "NBB",
   "DSC",
+  "HVH",
+  "C4G",
   "PAT",
+  "LSS",
+  "PGV",
+  "RYG",
+  "CLX",
+  "LHG",
+  "TNI",
+  "QCG",
+  "BWS",
   "VGP",
   "THT",
   "POM",
-  "C4G",
   "KDM",
-  "TNI",
-  "OCH",
-  "L40",
-  "TCL",
-  "AMV",
-  "QCG",
-  "PSD",
-  "NCT",
-  "MVC",
-  "BWS",
-  "DPH",
-  "NBB",
-  "AAV",
-  "DTD",
-  "NTC",
-  "AFX",
-  "SVC",
-  "ITC",
   "APH",
+  "MVC",
+  "OCH",
+  "SVC",
+  "L40",
   "BMI",
-  "BGE",
   "BIC",
-  "PVX",
-  "BKG",
-  "SAS",
-  "TLH",
-  "NHA",
-  "VNZ",
-  "SGR",
-  "CTP",
-  "DVN",
-  "LIX",
-  "SEA",
-  "CRE",
-  "SZL",
-  "VC7",
-  "TOS",
-  "VBB",
-  "MVN",
-  "PGB",
-  "GSP",
-  "SGN",
-  "LHG",
-  "POS",
-  "VCS",
-  "LBE",
-  "LGL",
-  "TCI",
-  "CAT",
-  "TLD",
-  "ACG",
-  "D2D",
-  "PPH",
-  "AAH",
-  "STK",
-  "CVN",
-  "TYA",
-  "GDH",
-  "TDT",
-  "CSM",
-  "HDP",
+  "AFX",
+  "AMV",
   "DC4",
-  "PXL",
+  "AAV",
+  "ITC",
+  "SAS",
+  "PSD",
+  "SGR",
+  "BKG",
+  "VNZ",
+  "DPH",
+  "DTD",
+  "NHA",
+  "DVN",
+  "SZL",
+  "CAT",
+  "BGE",
+  "TLH",
+  "PGB",
+  "PVX",
+  "TOS",
+  "CRE",
+  "LIX",
+  "STK",
+  "MVN",
+  "CLC",
+  "SEA",
+  "CTP",
+  "SGN",
+  "TTA",
+  "GSP",
+  "VC7",
+  "POS",
+  "CSM",
   "ABT",
   "CHP",
-  "CAP",
-  "TDM",
-  "CLC",
-  "SRC",
-  "VPG",
-  "VTD",
-  "TTA",
-  "ABI",
-  "VRC",
   "TEG",
-  "SKG",
-  "CKG",
-  "SGP",
-  "DSH",
+  "LGL",
+  "PPH",
+  "VCS",
+  "D2D",
+  "LBE",
+  "TCI",
   "UIC",
+  "TYA",
+  "TLD",
+  "ACG",
+  "PXL",
+  "VTD",
+  "AAH",
+  "SKG",
+  "CVN",
+  "GDH",
+  "TDT",
+  "HDP",
+  "HTI",
+  "SGP",
+  "TDM",
+  "TID",
+  "CAP",
+  "SRC",
+  "VRC",
+  "GCF",
   "FIR",
+  "FOC",
+  "ABI",
+  "VPG",
+  "CKG",
+  "VNE",
+  "DSH",
+  "TIN",
+  "TTN",
+  "GDA",
+  "VLC",
+  "VIP",
+  "MCM",
   "SHN",
+  "CMX",
   "INN",
   "TTH",
+  "ADS",
   "VIG",
-  "GSM",
-  "GDA",
-  "VNE",
   "ILB",
-  "GCF",
+  "GSM",
+  "VEF",
+  "JVC",
+  "HC3",
+  "ICT",
   "CAR",
-  "HTI",
+  "AVG",
+  "HSV",
+  "VNB",
   "SBB",
   "VEC",
-  "HSV",
-  "ADS",
   "TDG",
-  "CMX",
-  "AVG",
-  "VLC",
-  "PDB",
-  "FOC",
-  "TID",
-  "TIN",
-  "ICT",
+  "ANT",
   "VRG",
-  "JVC",
-  "CLM",
   "CIG",
-  "APF",
+  "PDB",
   "PLP",
-  "VEF",
-  "VIP",
+  "APF",
+  "DHB",
   "HCD",
+  "TNT",
+  "MH3",
+  "CLM",
+  "ILA",
   "LLM",
+  "SJM",
   "RCL",
-  "MCM",
+  "RAL",
+  "DGT",
   "SPV",
   "LHC",
-  "RAL",
+  "BMJ",
   "TAR",
+  "SBA",
+  "MKP",
   "MBG",
   "VHE",
   "API",
   "BKC",
-  "BMJ",
-  "TNT",
-  "VNB",
-  "MKP",
-  "S99",
-  "DGT",
-  "BCC",
-  "LIG",
-  "TDH",
-  "DHB",
   "HTG",
+  "TDH",
+  "S99",
+  "BCC",
+  "VFG",
+  "LIG",
+  "TCW",
   "SJE",
   "PGC",
-  "SBA",
   "VIF",
+  "ABS",
   "PPT",
-  "MH3",
+  "ITD",
+  "CKA",
   "SVN",
   "UNI",
+  "ALC",
   "GDT",
+  "BSL",
   "TD6",
   "VNR",
-  "L18",
   "STH",
+  "L18",
   "THG",
   "SLS",
-  "ABS",
-  "ALC",
-  "TCW",
-  "ITD",
+  "TTG",
+  "ACC",
   "KSD",
   "HAM",
-  "BSL",
-  "TTG",
   "TIX",
   "VNF",
-  "CKA",
+  "SMB",
   "HKT",
-  "ACC",
   "PIV",
+  "MPC",
   "SAF",
   "SZB",
-  "SMB",
   "DVM",
+  "HNA",
   "HCC",
-  "TTN",
-  "MPC",
-  "IVS",
-  "EVE",
-  "SVD",
-  "VC2",
-  "NET",
-  "SRF",
-  "ADP",
-  "QNP",
-  "PTD",
-  "VC9",
-  "CBS",
-  "PVG",
-  "KSQ",
-  "ANT",
-  "HLC",
-  "CCL",
-  "THN",
-  "SCI",
-  "TCD",
-  "HC3",
-  "BCE",
-  "VTR",
+  "VTK",
   "CC1",
   "GPC",
-  "ALV",
-  "VUG",
-  "VTK",
-  "CSC",
-  "DTR",
-  "TBC",
-  "DDG",
-  "VMT",
-  "SBH",
-  "IDV",
-  "CNG",
+  "EVE",
+  "IVS",
+  "VTR",
+  "SVD",
   "TIP",
+  "VC2",
+  "ADP",
+  "MFS",
+  "SRF",
+  "NET",
+  "QNP",
+  "CCL",
+  "PTD",
+  "POB",
+  "VLG",
+  "CBS",
+  "TBC",
+  "VC9",
+  "PVG",
+  "CCI",
+  "THN",
+  "ALV",
+  "KSQ",
+  "HLC",
+  "DTR",
+  "SBH",
+  "SCI",
+  "TCD",
+  "PAI",
+  "BCE",
+  "VUG",
+  "SAV",
+  "CSC",
+  "DDG",
+  "HAR",
+  "CNG",
+  "VMT",
   "AAT",
-  "HNA",
-  "LAF",
+  "IDV",
+  "KCB",
   "CRV",
   "ST8",
-  "AST",
+  "LAF",
   "DRL",
-  "CCI",
-  "GTX",
+  "SHP",
+  "CNN",
   "CMD",
+  "DHM",
+  "VHG",
+  "AST",
+  "AAM",
+  "GTX",
   "M10",
-  "MFS",
-  "HAR",
-  "SAV",
-  "AGP",
   "ABR",
+  "AGP",
   "C47",
   "TMP",
-  "DHM",
+  "SDA",
+  "BTP",
   "CDN",
+  "CLL",
   "SD5",
+  "TMT",
   "HVT",
-  "KCB",
-  "TTD",
-  "HLD",
   "GHC",
+  "TTD",
+  "SWC",
+  "TSA",
   "L10",
-  "VLG",
+  "HLD",
+  "DNN",
+  "TRA",
   "PV2",
   "VNA",
-  "VFG",
-  "DNN",
-  "CNN",
-  "CMS",
-  "TMT",
-  "ILA",
+  "DSN",
   "PTL",
-  "SHP",
-  "VHG",
+  "CMS",
+  "TDC",
+  "SDT",
   "TVC",
   "SEB",
-  "ITQ",
   "TVB",
+  "ITQ",
   "SED",
-  "BTP",
-  "TSA",
-  "DSN",
-  "TDB",
   "NHH",
+  "UDJ",
+  "TDB",
   "PTI",
-  "CLL",
-  "SDA",
   "BMF",
+  "VPD",
   "HGM",
   "NAS",
-  "TRA",
+  "HIO",
   "SFI",
+  "SFG",
   "POT",
   "BSQ",
   "PDV",
   "LAI",
-  "HIO",
-  "SFG",
-  "VPD",
-  "GIC",
   "NHD",
+  "VNP",
+  "FT1",
+  "GIC",
   "SD3",
   "HMC",
+  "TRV",
+  "ACL",
   "LDP",
   "PSW",
+  "PCC",
   "PMS",
   "DHT",
-  "VNP",
+  "TS3",
   "BOT",
   "PXS",
-  "FT1",
+  "VE9",
   "DNP",
   "QPH",
-  "TDC",
-  "SDT",
-  "PCC",
-  "ACL",
-  "TMS",
-  "TS3",
-  "UDJ",
-  "WSS",
   "BMC",
-  "TTC",
-  "D11",
-  "PTC",
-  "VE9",
+  "TMS",
   "DMC",
   "SGT",
+  "WSS",
+  "VPH",
+  "PTC",
+  "QHW",
+  "TTC",
+  "D11",
   "IFS",
-  "SWC",
+  "OPC",
+  "HSP",
+  "HRC",
   "PRE",
   "PMC",
   "VKC",
-  "HSP",
-  "HRC",
   "MCF",
   "ICG",
+  "DQC",
   "DP1",
+  "HHG",
+  "KVC",
   "BT1",
-  "AAM",
-  "VPH",
-  "NSH",
-  "HTL",
   "CTX",
+  "NSH",
+  "HUB",
+  "HTL",
   "VSE",
   "VHL",
-  "OPC",
   "SP2",
   "SD9",
-  "TRV",
+  "VMD",
+  "TT6",
   "KTS",
   "PJC",
   "VNS",
   "PFL",
   "ACE",
-  "KVC",
-  "TT6",
+  "NHT",
   "HU4",
   "BDW",
   "BCF",
-  "AMP",
+  "HDM",
   "PSB",
+  "AMP",
+  "MTA",
+  "ILS",
+  "ABC",
   "PRC",
+  "COM",
   "PAP",
   "LCM",
   "MCG",
   "CIA",
+  "KHP",
+  "FCM",
   "CMM",
-  "DP3",
   "HD6",
+  "DP3",
+  "HNP",
   "PGD",
   "VSM",
-  "FCM",
-  "NHT",
-  "KHP",
-  "RTB",
-  "MTA",
   "PHC",
+  "RTB",
+  "HWS",
+  "CMN",
   "LIC",
   "CDO",
-  "WCS",
-  "CMN",
   "HAS",
-  "HWS",
-  "QHW",
-  "HUB",
+  "WCS",
+  "VGG",
+  "PBC",
+  "TMG",
   "HLB",
   "VCC",
+  "NED",
   "VST",
   "ND2",
-  "ABC",
-  "ILS",
-  "HHG",
-  "PWA",
-  "VGV",
+  "HND",
   "MHC",
+  "PWA",
+  "BHN",
+  "VGV",
   "DAS",
+  "CKD",
   "KHS",
-  "DQC",
-  "NED",
-  "PTS",
   "DHD",
-  "HNP",
+  "DTA",
+  "PTS",
   "SRA",
+  "PAS",
   "SGC",
   "JOS",
+  "RCC",
   "DNH",
-  "DTA",
-  "PBC",
   "TNS",
-  "TMG",
-  "BDG",
   "PSL",
-  "PAS",
+  "BDG",
+  "DTL",
   "DNC",
+  "THP",
   "TFC",
   "VNY",
   "DVG",
   "ASG",
-  "CKD",
-  "THP",
+  "AG1",
   "VC6",
-  "TNW",
+  "MBT",
   "VPS",
+  "TNW",
   "BSA",
   "SBD",
   "BTD",
   "NVT",
   "CCC",
-  "AG1",
+  "VNL",
   "EID",
-  "VGG",
   "FTM",
   "SZE",
   "BMS",
   "HMS",
   "TA9",
   "NTH",
-  "HND",
+  "NO1",
   "CLH",
   "HOM",
+  "VWS",
+  "FIC",
   "HVA",
   "ACM",
   "ISH",
   "CMI",
   "DDB",
   "PGN",
-  "MBT",
   "MCO",
   "LMH",
   "DCV",
-  "DTL",
-  "ICN",
   "PVO",
+  "ICN",
   "DTP",
   "GMX",
-  "VNL",
-  "BTH",
-  "NCG",
   "BQP",
+  "BTH",
+  "TNC",
+  "NCG",
   "FRM",
   "AGM",
+  "SKV",
   "PVL",
   "PCF",
+  "BRS",
   "NSC",
   "MAS",
-  "PMW",
-  "VMC",
-  "FIC",
-  "ADG",
-  "NO1",
-  "TNC",
-  "COM",
-  "PJT",
   "PRT",
+  "PMW",
+  "ADG",
+  "VMC",
+  "BVG",
+  "PJT",
+  "ITS",
+  "HTM",
+  "MGC",
+  "CGV",
+  "SJG",
   "EIC",
   "KTL",
-  "VMD",
   "TOT",
   "TSB",
   "WSB",
   "DSP",
-  "HTM",
-  "MGC",
   "AVC",
+  "HVX",
   "MPY",
-  "BHN",
   "DTK",
   "HU3",
-  "BVG",
   "DAD",
   "HAT",
   "NST",
-  "CGV",
   "BTB",
-  "HVX",
+  "HTE",
   "CHS",
   "TLP",
   "TED",
+  "KTC",
   "LKW",
   "TVT",
   "PRO",
   "SC5",
+  "DMN",
   "TJC",
   "S4A",
-  "DMN",
   "STG",
-  "BRS",
-  "YBM",
-  "HTE",
-  "VCF",
   "BRR",
-  "NXT",
-  "SVT",
+  "HAP",
+  "YBM",
+  "VCF",
   "SMA",
+  "NXT",
+  "BCP",
+  "SVT",
+  "PIT",
   "VCA",
   "AME",
   "MTS",
-  "SKV",
   "BSP",
+  "KMR",
   "CNC",
   "NBE",
   "IDP",
-  "KMR",
   "CNT",
   "HAF",
   "SCJ",
-  "VWS",
+  "NQN",
+  "TN1",
   "PSE",
   "TKU",
   "MDG",
+  "VQC",
   "TTL",
-  "NQN",
+  "PMG",
   "LMC",
   "ULG",
-  "HHC",
-  "CMW",
-  "PMG",
-  "DPC",
   "VTB",
+  "HHC",
+  "A32",
+  "CMW",
+  "DPC",
+  "HPW",
   "VSG",
+  "SBV",
+  "BMK",
+  "GND",
   "VSA",
   "MEC",
-  "SBV",
+  "SNZ",
   "CPI",
   "NDC",
-  "POB",
+  "BLT",
   "CSI",
   "DFF",
   "ICC",
   "SHA",
-  "A32",
-  "SJG",
+  "PTV",
   "BTS",
   "DCS",
-  "GND",
   "MIE",
-  "SJM",
+  "NDT",
   "TCR",
+  "GMH",
   "HAC",
   "SID",
+  "USD",
   "CTT",
-  "BCP",
+  "VNI",
+  "VID",
   "CTB",
-  "PTV",
-  "GMH",
+  "SSG",
   "SBM",
+  "TH1",
+  "QNC",
   "TGP",
   "BHH",
   "VTC",
-  "SSG",
+  "GCB",
   "PSP",
-  "VID",
-  "QNC",
   "BLI",
-  "BLT",
-  "TH1",
   "HPD",
+  "NNT",
+  "SB1",
+  "DTI",
   "VNG",
   "VLS",
   "BBT",
   "BBS",
-  "SNZ",
   "MLS",
-  "DTI",
+  "LPT",
   "SMN",
-  "NNT",
+  "PND",
+  "TCT",
   "PMB",
-  "USD",
-  "VNI",
+  "MTP",
+  "KGM",
   "PVY",
+  "BDT",
   "HFB",
   "CID",
   "PBP",
-  "KGM",
   "SMT",
   "BNW",
-  "TN1",
-  "MTP",
   "HJS",
-  "ITS",
   "VSI",
   "BBH",
   "HMH",
@@ -896,61 +912,55 @@
   "CVT",
   "DNL",
   "UDC",
-  "NDT",
-  "HAP",
   "HPT",
   "NAV",
+  "RIC",
   "PPS",
   "BHI",
-  "VQC",
   "QSP",
-  "RIC",
   "TDS",
   "X20",
   "HEJ",
   "SD6",
   "APC",
   "HPH",
+  "L63",
+  "BRC",
   "DIH",
   "BIO",
   "MEL",
   "MGG",
   "HEC",
   "CCR",
-  "HPW",
+  "XMC",
   "VIN",
+  "VW3",
   "TDW",
   "DNW",
   "DFC",
-  "BRC",
   "QBS",
-  "PIT",
   "TTT",
   "APP",
   "HPB",
   "DNM",
   "DDM",
-  "PND",
-  "GCB",
   "BHP",
   "FHS",
-  "SB1",
   "GGG",
+  "TBR",
   "G20",
-  "BMK",
   "DBM",
-  "PAI",
   "HTV",
-  "TCT",
   "RGG",
   "SGI",
   "VDP",
-  "TBR",
+  "HD2",
+  "CCT",
+  "HAN",
   "KHX",
   "S72",
   "MPT",
   "L45",
-  "RCC",
   "GMC",
   "MRF",
   "DIC",
@@ -958,6 +968,7 @@
   "MA1",
   "PXI",
   "PEG",
+  "BTN",
   "ACS",
   "SSC",
   "SRB",
@@ -980,20 +991,21 @@
   "MDC",
   "MIC",
   "GTS",
+  "VET",
   "BLN",
   "CLW",
   "TMX",
   "SD7",
   "ONE",
-  "BTN",
   "DCT",
   "CTW",
   "CT3",
   "VLA",
   "BAL",
-  "CCT",
+  "EIN",
   "HKB",
   "LM8",
+  "CFV",
   "THB",
   "DM7",
   "SHE",
@@ -1002,43 +1014,38 @@
   "DC2",
   "ECO",
   "HNF",
-  "VET",
   "HU6",
   "H11",
   "NBP",
   "CT6",
   "SDN",
-  "EIN",
   "HMR",
   "GTA",
   "TOW",
   "IRC",
   "BSG",
   "HEP",
-  "BDT",
   "PTM",
   "PCT",
   "TV3",
   "QCC",
   "TRS",
   "VAV",
+  "TTS",
   "VDL",
   "CAD",
   "BVL",
   "VNH",
-  "CFV",
   "PVE",
   "VIM",
   "KST",
   "CMT",
   "DBT",
-  "LPT",
   "TIE",
   "PNT",
-  "XMC",
   "TPP",
+  "POV",
   "DLD",
-  "TTS",
   "PTX",
   "E12",
   "VDT",
@@ -1049,16 +1056,18 @@
   "BPC",
   "PCE",
   "YBC",
+  "DCR",
   "AIC",
   "C22",
   "ICF",
   "STD",
+  "CMV",
   "SDD",
-  "DCR",
   "NBT",
   "VSN",
   "XPH",
   "TXM",
+  "SPM",
   "NOS",
   "TPC",
   "PVV",
@@ -1077,6 +1086,7 @@
   "NTF",
   "NDX",
   "MTL",
+  "DXV",
   "V21",
   "VTH",
   "PXM",
@@ -1088,11 +1098,8 @@
   "SBR",
   "SD4",
   "UPH",
-  "DXV",
-  "POV",
   "BLF",
   "PXA",
-  "HAN",
   "L35",
   "DID",
   "DC1",
@@ -1112,7 +1119,6 @@
   "SDY",
   "C32",
   "BTT",
-  "CMV",
   "DAT",
   "DRH",
   "DTT",
@@ -1121,7 +1127,6 @@
   "PGI",
   "PNC",
   "SFC",
-  "SPM",
   "TTE",
   "ADC",
   "ALT",
@@ -1290,8 +1295,6 @@
   "HBD",
   "HC1",
   "HCI",
-  "HD2",
-  "HDM",
   "HDW",
   "HES",
   "HFC",
@@ -1325,13 +1328,11 @@
   "KHD",
   "KIP",
   "KPF",
-  "KTC",
   "KTT",
   "L12",
   "L43",
   "L61",
   "L62",
-  "L63",
   "LAW",
   "LDW",
   "LEC",
@@ -1508,7 +1509,6 @@
   "VTX",
   "VUA",
   "VVN",
-  "VW3",
   "VXB",
   "VXP",
   "VXT",
@@ -1525,16 +1525,16 @@
  "by_sym": {
   "VIX": {
    "sym": "VIX",
-   "total_vol": 8644700.0,
-   "buy_n": 5,
-   "sell_n": 15,
-   "buy_vol": 499400,
-   "sell_vol": 2170300,
-   "buy_val": 5.7,
-   "sell_val": 24.73,
-   "net_vol": -1670900,
-   "net_val": -19.03,
-   "share": 30.9,
+   "total_vol": 42072700.0,
+   "buy_n": 26,
+   "sell_n": 74,
+   "buy_vol": 4089900,
+   "sell_vol": 13776100,
+   "buy_val": 45.49,
+   "sell_val": 154.2,
+   "net_vol": -9686200,
+   "net_val": -108.71,
+   "share": 42.5,
    "trades": [
     {
      "t": "09:26:10",
@@ -1549,82 +1549,10 @@
      "side": "sell"
     },
     {
-     "t": "09:38:45",
-     "p": 11450.0,
-     "v": 84200,
-     "side": "buy"
-    },
-    {
-     "t": "09:55:50",
-     "p": 11450.0,
-     "v": 100000,
-     "side": "sell"
-    },
-    {
-     "t": "09:56:03",
-     "p": 11450.0,
-     "v": 100000,
-     "side": "sell"
-    },
-    {
-     "t": "09:56:28",
-     "p": 11450.0,
-     "v": 100000,
-     "side": "sell"
-    },
-    {
-     "t": "10:06:24",
-     "p": 11450.0,
-     "v": 100000,
-     "side": "buy"
-    },
-    {
      "t": "10:08:44",
      "p": 11450.0,
      "v": 150500,
      "side": "buy"
-    },
-    {
-     "t": "10:24:14",
-     "p": 11450.0,
-     "v": 83100,
-     "side": "sell"
-    },
-    {
-     "t": "10:43:50",
-     "p": 11400.0,
-     "v": 100000,
-     "side": "sell"
-    },
-    {
-     "t": "10:46:42",
-     "p": 11400.0,
-     "v": 105500,
-     "side": "sell"
-    },
-    {
-     "t": "10:46:43",
-     "p": 11400.0,
-     "v": 91700,
-     "side": "sell"
-    },
-    {
-     "t": "10:46:51",
-     "p": 11400.0,
-     "v": 120000,
-     "side": "sell"
-    },
-    {
-     "t": "11:05:30",
-     "p": 11350.0,
-     "v": 119000,
-     "side": "sell"
-    },
-    {
-     "t": "11:09:59",
-     "p": 11350.0,
-     "v": 114500,
-     "side": "sell"
     },
     {
      "t": "11:11:02",
@@ -1645,22 +1573,214 @@
      "side": "sell"
     },
     {
-     "t": "11:18:29",
+     "t": "13:12:16",
      "p": 11350.0,
-     "v": 83700,
+     "v": 235100,
+     "side": "sell"
+    },
+    {
+     "t": "13:23:49",
+     "p": 11350.0,
+     "v": 150000,
      "side": "buy"
     },
     {
-     "t": "11:23:49",
-     "p": 11350.0,
-     "v": 81000,
+     "t": "13:27:35",
+     "p": 11300.0,
+     "v": 160000,
+     "side": "sell"
+    },
+    {
+     "t": "13:28:26",
+     "p": 11300.0,
+     "v": 301500,
+     "side": "sell"
+    },
+    {
+     "t": "13:28:27",
+     "p": 11300.0,
+     "v": 218300,
+     "side": "sell"
+    },
+    {
+     "t": "13:42:01",
+     "p": 11300.0,
+     "v": 226400,
+     "side": "sell"
+    },
+    {
+     "t": "13:42:02",
+     "p": 11300.0,
+     "v": 449800,
+     "side": "sell"
+    },
+    {
+     "t": "13:46:48",
+     "p": 11250.0,
+     "v": 1384300,
+     "side": "sell"
+    },
+    {
+     "t": "13:57:56",
+     "p": 11300.0,
+     "v": 515000,
+     "side": "sell"
+    },
+    {
+     "t": "14:06:59",
+     "p": 11250.0,
+     "v": 274000,
+     "side": "sell"
+    },
+    {
+     "t": "14:09:46",
+     "p": 11200.0,
+     "v": 505000,
+     "side": "sell"
+    },
+    {
+     "t": "14:09:48",
+     "p": 11200.0,
+     "v": 244500,
+     "side": "sell"
+    },
+    {
+     "t": "14:09:49",
+     "p": 11200.0,
+     "v": 261200,
+     "side": "sell"
+    },
+    {
+     "t": "14:09:54",
+     "p": 11150.0,
+     "v": 303000,
+     "side": "sell"
+    },
+    {
+     "t": "14:10:04",
+     "p": 11150.0,
+     "v": 151100,
+     "side": "sell"
+    },
+    {
+     "t": "14:10:39",
+     "p": 11100.0,
+     "v": 198300,
+     "side": "sell"
+    },
+    {
+     "t": "14:11:09",
+     "p": 11050.0,
+     "v": 135000,
+     "side": "sell"
+    },
+    {
+     "t": "14:11:21",
+     "p": 11000.0,
+     "v": 174400,
+     "side": "sell"
+    },
+    {
+     "t": "14:11:28",
+     "p": 11000.0,
+     "v": 700000,
+     "side": "sell"
+    },
+    {
+     "t": "14:11:48",
+     "p": 11000.0,
+     "v": 250000,
+     "side": "sell"
+    },
+    {
+     "t": "14:12:22",
+     "p": 11000.0,
+     "v": 202000,
+     "side": "sell"
+    },
+    {
+     "t": "14:12:22",
+     "p": 11000.0,
+     "v": 162600,
+     "side": "sell"
+    },
+    {
+     "t": "14:12:43",
+     "p": 11000.0,
+     "v": 243700,
+     "side": "buy"
+    },
+    {
+     "t": "14:13:02",
+     "p": 11050.0,
+     "v": 352200,
+     "side": "buy"
+    },
+    {
+     "t": "14:13:13",
+     "p": 11000.0,
+     "v": 297200,
+     "side": "sell"
+    },
+    {
+     "t": "14:22:09",
+     "p": 11100.0,
+     "v": 170900,
+     "side": "sell"
+    },
+    {
+     "t": "14:23:14",
+     "p": 11050.0,
+     "v": 359300,
+     "side": "sell"
+    },
+    {
+     "t": "14:23:23",
+     "p": 11000.0,
+     "v": 200000,
+     "side": "sell"
+    },
+    {
+     "t": "14:23:45",
+     "p": 11000.0,
+     "v": 228500,
+     "side": "sell"
+    },
+    {
+     "t": "14:24:27",
+     "p": 11000.0,
+     "v": 246700,
+     "side": "buy"
+    },
+    {
+     "t": "14:25:37",
+     "p": 11000.0,
+     "v": 184800,
+     "side": "buy"
+    },
+    {
+     "t": "14:25:38",
+     "p": 11000.0,
+     "v": 327400,
+     "side": "buy"
+    },
+    {
+     "t": "14:25:38",
+     "p": 11000.0,
+     "v": 500100,
+     "side": "buy"
+    },
+    {
+     "t": "14:27:03",
+     "p": 11200.0,
+     "v": 272700,
      "side": "buy"
     }
    ]
   },
   "VRE": {
    "sym": "VRE",
-   "total_vol": 1801600.0,
+   "total_vol": 3365600.0,
    "buy_n": 0,
    "sell_n": 2,
    "buy_vol": 0,
@@ -1669,7 +1789,7 @@
    "sell_val": 4.5,
    "net_vol": -204000,
    "net_val": -4.5,
-   "share": 11.3,
+   "share": 6.1,
    "trades": [
     {
      "t": "10:58:02",
@@ -1687,16 +1807,16 @@
   },
   "ABB": {
    "sym": "ABB",
-   "total_vol": 1503200.0,
-   "buy_n": 2,
-   "sell_n": 1,
-   "buy_vol": 257800,
-   "sell_vol": 100000,
-   "buy_val": 4.01,
-   "sell_val": 1.56,
-   "net_vol": 157800,
-   "net_val": 2.45,
-   "share": 23.8,
+   "total_vol": 3419500.0,
+   "buy_n": 4,
+   "sell_n": 3,
+   "buy_vol": 437800,
+   "sell_vol": 446300,
+   "buy_val": 6.81,
+   "sell_val": 6.92,
+   "net_vol": -8500,
+   "net_val": -0.11,
+   "share": 25.9,
    "trades": [
     {
      "t": "09:07:41",
@@ -1715,67 +1835,85 @@
      "p": 15600.0,
      "v": 100000,
      "side": "sell"
-    }
-   ]
-  },
-  "FPT": {
-   "sym": "FPT",
-   "total_vol": 2611500.0,
-   "buy_n": 2,
-   "sell_n": 0,
-   "buy_vol": 166500,
-   "sell_vol": 0,
-   "buy_val": 7.84,
-   "sell_val": 0.0,
-   "net_vol": 166500,
-   "net_val": 7.84,
-   "share": 6.4,
-   "trades": [
+    },
     {
-     "t": "10:31:04",
-     "p": 47050.0,
-     "v": 82600,
+     "t": "14:07:42",
+     "p": 15500.0,
+     "v": 246300,
+     "side": "sell"
+    },
+    {
+     "t": "14:08:03",
+     "p": 15400.0,
+     "v": 100000,
+     "side": "sell"
+    },
+    {
+     "t": "14:13:21",
+     "p": 15500.0,
+     "v": 80000,
      "side": "buy"
     },
     {
-     "t": "10:37:05",
-     "p": 47150.0,
-     "v": 83900,
+     "t": "14:47:47",
+     "p": 15600.0,
+     "v": 100000,
      "side": "buy"
+    }
+   ]
+  },
+  "MSB": {
+   "sym": "MSB",
+   "total_vol": 3122800.0,
+   "buy_n": 0,
+   "sell_n": 4,
+   "buy_vol": 0,
+   "sell_vol": 1000000,
+   "buy_val": 0.0,
+   "sell_val": 15.82,
+   "net_vol": -1000000,
+   "net_val": -15.82,
+   "share": 32.0,
+   "trades": [
+    {
+     "t": "14:10:58",
+     "p": 15850.0,
+     "v": 400000,
+     "side": "sell"
+    },
+    {
+     "t": "14:23:47",
+     "p": 15800.0,
+     "v": 200000,
+     "side": "sell"
+    },
+    {
+     "t": "14:25:53",
+     "p": 15800.0,
+     "v": 200000,
+     "side": "sell"
+    },
+    {
+     "t": "14:29:11",
+     "p": 15800.0,
+     "v": 200000,
+     "side": "sell"
     }
    ]
   },
   "HPG": {
    "sym": "HPG",
-   "total_vol": 7807300.0,
-   "buy_n": 3,
-   "sell_n": 13,
-   "buy_vol": 278300,
-   "sell_vol": 1992400,
-   "buy_val": 5.23,
-   "sell_val": 37.3,
-   "net_vol": -1714100,
-   "net_val": -32.07,
-   "share": 29.1,
+   "total_vol": 23307000.0,
+   "buy_n": 15,
+   "sell_n": 35,
+   "buy_vol": 2125000,
+   "sell_vol": 5625100,
+   "buy_val": 39.34,
+   "sell_val": 104.46,
+   "net_vol": -3500100,
+   "net_val": -65.12,
+   "share": 33.3,
    "trades": [
-    {
-     "t": "09:17:17",
-     "p": 18850.0,
-     "v": 85400,
-     "side": "sell"
-    },
-    {
-     "t": "09:19:32",
-     "p": 18850.0,
-     "v": 84400,
-     "side": "buy"
-    },
-    {
-     "t": "09:22:55",
-     "p": 18900.0,
-     "v": 89500,
-     "side": "buy"
-    },
     {
      "t": "09:35:33",
      "p": 18900.0,
@@ -1813,12 +1951,6 @@
      "side": "sell"
     },
     {
-     "t": "11:03:45",
-     "p": 18700.0,
-     "v": 91500,
-     "side": "sell"
-    },
-    {
      "t": "11:04:48",
      "p": 18700.0,
      "v": 318800,
@@ -1853,39 +1985,516 @@
      "p": 18650.0,
      "v": 104400,
      "side": "buy"
+    },
+    {
+     "t": "13:14:56",
+     "p": 18650.0,
+     "v": 100000,
+     "side": "sell"
+    },
+    {
+     "t": "13:14:58",
+     "p": 18650.0,
+     "v": 100000,
+     "side": "sell"
+    },
+    {
+     "t": "13:14:59",
+     "p": 18650.0,
+     "v": 100000,
+     "side": "sell"
+    },
+    {
+     "t": "13:15:00",
+     "p": 18650.0,
+     "v": 100000,
+     "side": "sell"
+    },
+    {
+     "t": "13:15:02",
+     "p": 18650.0,
+     "v": 100000,
+     "side": "sell"
+    },
+    {
+     "t": "13:30:55",
+     "p": 18550.0,
+     "v": 140000,
+     "side": "sell"
+    },
+    {
+     "t": "13:40:01",
+     "p": 18500.0,
+     "v": 500000,
+     "side": "sell"
+    },
+    {
+     "t": "13:40:05",
+     "p": 18500.0,
+     "v": 126300,
+     "side": "sell"
+    },
+    {
+     "t": "13:40:06",
+     "p": 18500.0,
+     "v": 373700,
+     "side": "sell"
+    },
+    {
+     "t": "13:40:16",
+     "p": 18500.0,
+     "v": 190900,
+     "side": "sell"
+    },
+    {
+     "t": "13:43:46",
+     "p": 18450.0,
+     "v": 120000,
+     "side": "sell"
+    },
+    {
+     "t": "13:50:32",
+     "p": 18500.0,
+     "v": 135200,
+     "side": "buy"
+    },
+    {
+     "t": "13:50:37",
+     "p": 18500.0,
+     "v": 377300,
+     "side": "buy"
+    },
+    {
+     "t": "13:51:30",
+     "p": 18550.0,
+     "v": 186000,
+     "side": "buy"
+    },
+    {
+     "t": "13:52:28",
+     "p": 18600.0,
+     "v": 100000,
+     "side": "buy"
+    },
+    {
+     "t": "14:03:55",
+     "p": 18500.0,
+     "v": 100000,
+     "side": "sell"
+    },
+    {
+     "t": "14:10:30",
+     "p": 18450.0,
+     "v": 150000,
+     "side": "sell"
+    },
+    {
+     "t": "14:11:16",
+     "p": 18400.0,
+     "v": 219400,
+     "side": "sell"
+    },
+    {
+     "t": "14:11:16",
+     "p": 18400.0,
+     "v": 260400,
+     "side": "sell"
+    },
+    {
+     "t": "14:13:10",
+     "p": 18450.0,
+     "v": 159700,
+     "side": "buy"
+    },
+    {
+     "t": "14:13:51",
+     "p": 18450.0,
+     "v": 121400,
+     "side": "sell"
+    },
+    {
+     "t": "14:17:46",
+     "p": 18400.0,
+     "v": 200000,
+     "side": "sell"
+    },
+    {
+     "t": "14:18:08",
+     "p": 18450.0,
+     "v": 100000,
+     "side": "buy"
+    },
+    {
+     "t": "14:20:01",
+     "p": 18450.0,
+     "v": 161500,
+     "side": "buy"
+    },
+    {
+     "t": "14:21:09",
+     "p": 18450.0,
+     "v": 111500,
+     "side": "buy"
+    },
+    {
+     "t": "14:21:50",
+     "p": 18450.0,
+     "v": 280000,
+     "side": "sell"
+    },
+    {
+     "t": "14:25:39",
+     "p": 18400.0,
+     "v": 192100,
+     "side": "buy"
+    },
+    {
+     "t": "14:26:19",
+     "p": 18400.0,
+     "v": 128200,
+     "side": "buy"
+    }
+   ]
+  },
+  "FPT": {
+   "sym": "FPT",
+   "total_vol": 7456900.0,
+   "buy_n": 2,
+   "sell_n": 2,
+   "buy_vol": 166500,
+   "sell_vol": 168100,
+   "buy_val": 7.84,
+   "sell_val": 7.95,
+   "net_vol": -1600,
+   "net_val": -0.11,
+   "share": 4.5,
+   "trades": [
+    {
+     "t": "10:31:04",
+     "p": 47050.0,
+     "v": 82600,
+     "side": "buy"
+    },
+    {
+     "t": "10:37:05",
+     "p": 47150.0,
+     "v": 83900,
+     "side": "buy"
+    },
+    {
+     "t": "13:22:42",
+     "p": 47400.0,
+     "v": 87200,
+     "side": "sell"
+    },
+    {
+     "t": "14:10:44",
+     "p": 47150.0,
+     "v": 80900,
+     "side": "sell"
+    }
+   ]
+  },
+  "SSI": {
+   "sym": "SSI",
+   "total_vol": 32992200.0,
+   "buy_n": 13,
+   "sell_n": 47,
+   "buy_vol": 1879100,
+   "sell_vol": 8120300,
+   "buy_val": 32.6,
+   "sell_val": 140.79,
+   "net_vol": -6241200,
+   "net_val": -108.19,
+   "share": 30.3,
+   "trades": [
+    {
+     "t": "09:15:41",
+     "p": 17650.0,
+     "v": 110200,
+     "side": "sell"
+    },
+    {
+     "t": "09:15:54",
+     "p": 17600.0,
+     "v": 120000,
+     "side": "sell"
+    },
+    {
+     "t": "09:16:17",
+     "p": 17600.0,
+     "v": 141100,
+     "side": "buy"
+    },
+    {
+     "t": "09:30:02",
+     "p": 17600.0,
+     "v": 171400,
+     "side": "sell"
+    },
+    {
+     "t": "09:36:15",
+     "p": 17500.0,
+     "v": 422500,
+     "side": "sell"
+    },
+    {
+     "t": "09:52:39",
+     "p": 17650.0,
+     "v": 146400,
+     "side": "buy"
+    },
+    {
+     "t": "09:56:58",
+     "p": 17650.0,
+     "v": 264800,
+     "side": "sell"
+    },
+    {
+     "t": "10:06:15",
+     "p": 17550.0,
+     "v": 100000,
+     "side": "sell"
+    },
+    {
+     "t": "10:27:12",
+     "p": 17600.0,
+     "v": 131900,
+     "side": "sell"
+    },
+    {
+     "t": "10:36:41",
+     "p": 17500.0,
+     "v": 351400,
+     "side": "sell"
+    },
+    {
+     "t": "10:39:21",
+     "p": 17450.0,
+     "v": 300000,
+     "side": "sell"
+    },
+    {
+     "t": "10:50:07",
+     "p": 17450.0,
+     "v": 300400,
+     "side": "sell"
+    },
+    {
+     "t": "10:51:06",
+     "p": 17450.0,
+     "v": 165000,
+     "side": "buy"
+    },
+    {
+     "t": "10:52:14",
+     "p": 17450.0,
+     "v": 100000,
+     "side": "sell"
+    },
+    {
+     "t": "11:04:55",
+     "p": 17450.0,
+     "v": 400000,
+     "side": "sell"
+    },
+    {
+     "t": "11:05:05",
+     "p": 17400.0,
+     "v": 188100,
+     "side": "sell"
+    },
+    {
+     "t": "11:05:05",
+     "p": 17450.0,
+     "v": 165300,
+     "side": "sell"
+    },
+    {
+     "t": "11:06:39",
+     "p": 17400.0,
+     "v": 107000,
+     "side": "sell"
+    },
+    {
+     "t": "11:07:50",
+     "p": 17400.0,
+     "v": 200000,
+     "side": "sell"
+    },
+    {
+     "t": "11:16:05",
+     "p": 17400.0,
+     "v": 151100,
+     "side": "buy"
+    },
+    {
+     "t": "11:26:43",
+     "p": 17400.0,
+     "v": 100000,
+     "side": "buy"
+    },
+    {
+     "t": "11:26:50",
+     "p": 17400.0,
+     "v": 100000,
+     "side": "buy"
+    },
+    {
+     "t": "13:14:50",
+     "p": 17350.0,
+     "v": 100000,
+     "side": "sell"
+    },
+    {
+     "t": "13:53:25",
+     "p": 17400.0,
+     "v": 225600,
+     "side": "buy"
+    },
+    {
+     "t": "14:02:21",
+     "p": 17350.0,
+     "v": 232200,
+     "side": "sell"
+    },
+    {
+     "t": "14:07:52",
+     "p": 17300.0,
+     "v": 200000,
+     "side": "sell"
+    },
+    {
+     "t": "14:08:20",
+     "p": 17300.0,
+     "v": 428000,
+     "side": "sell"
+    },
+    {
+     "t": "14:08:26",
+     "p": 17300.0,
+     "v": 400000,
+     "side": "sell"
+    },
+    {
+     "t": "14:10:16",
+     "p": 17200.0,
+     "v": 106200,
+     "side": "sell"
+    },
+    {
+     "t": "14:11:15",
+     "p": 17200.0,
+     "v": 120200,
+     "side": "sell"
+    },
+    {
+     "t": "14:19:39",
+     "p": 17150.0,
+     "v": 250000,
+     "side": "sell"
+    },
+    {
+     "t": "14:21:27",
+     "p": 17100.0,
+     "v": 106000,
+     "side": "sell"
+    },
+    {
+     "t": "14:21:36",
+     "p": 17100.0,
+     "v": 501300,
+     "side": "sell"
+    },
+    {
+     "t": "14:21:43",
+     "p": 17100.0,
+     "v": 138200,
+     "side": "sell"
+    },
+    {
+     "t": "14:22:15",
+     "p": 17050.0,
+     "v": 257500,
+     "side": "sell"
+    },
+    {
+     "t": "14:23:06",
+     "p": 17050.0,
+     "v": 111000,
+     "side": "sell"
+    },
+    {
+     "t": "14:23:32",
+     "p": 17000.0,
+     "v": 144800,
+     "side": "sell"
+    },
+    {
+     "t": "14:25:40",
+     "p": 17000.0,
+     "v": 128300,
+     "side": "sell"
+    },
+    {
+     "t": "14:25:43",
+     "p": 17000.0,
+     "v": 143400,
+     "side": "buy"
+    },
+    {
+     "t": "14:26:04",
+     "p": 17050.0,
+     "v": 360800,
+     "side": "buy"
+    }
+   ]
+  },
+  "VHM": {
+   "sym": "VHM",
+   "total_vol": 7506200.0,
+   "buy_n": 0,
+   "sell_n": 2,
+   "buy_vol": 0,
+   "sell_vol": 162000,
+   "buy_val": 0.0,
+   "sell_val": 8.14,
+   "net_vol": -162000,
+   "net_val": -8.14,
+   "share": 2.2,
+   "trades": [
+    {
+     "t": "14:12:02",
+     "p": 50200.0,
+     "v": 82000,
+     "side": "sell"
+    },
+    {
+     "t": "14:21:05",
+     "p": 50300.0,
+     "v": 80000,
+     "side": "sell"
     }
    ]
   },
   "HDB": {
    "sym": "HDB",
-   "total_vol": 7343600.0,
-   "buy_n": 16,
-   "sell_n": 2,
-   "buy_vol": 2122600,
-   "sell_vol": 251300,
-   "buy_val": 42.7,
-   "sell_val": 4.99,
-   "net_vol": 1871300,
-   "net_val": 37.71,
-   "share": 32.3,
+   "total_vol": 18225600.0,
+   "buy_n": 36,
+   "sell_n": 11,
+   "buy_vol": 4711900,
+   "sell_vol": 1879300,
+   "buy_val": 94.87,
+   "sell_val": 37.64,
+   "net_vol": 2832600,
+   "net_val": 57.23,
+   "share": 36.2,
    "trades": [
     {
      "t": "09:32:06",
      "p": 19900.0,
      "v": 99700,
      "side": "sell"
-    },
-    {
-     "t": "09:47:41",
-     "p": 20000.0,
-     "v": 90100,
-     "side": "buy"
-    },
-    {
-     "t": "09:47:52",
-     "p": 20050.0,
-     "v": 98600,
-     "side": "buy"
     },
     {
      "t": "10:22:03",
@@ -1976,210 +2585,198 @@
      "p": 20150.0,
      "v": 140800,
      "side": "buy"
-    }
-   ]
-  },
-  "SSI": {
-   "sym": "SSI",
-   "total_vol": 13416800.0,
-   "buy_n": 9,
-   "sell_n": 20,
-   "buy_vol": 1049300,
-   "sell_vol": 3769400,
-   "buy_val": 18.37,
-   "sell_val": 65.96,
-   "net_vol": -2720100,
-   "net_val": -47.59,
-   "share": 35.9,
-   "trades": [
+    },
     {
-     "t": "09:15:41",
-     "p": 17650.0,
-     "v": 110200,
+     "t": "13:06:44",
+     "p": 20050.0,
+     "v": 116400,
      "side": "sell"
     },
     {
-     "t": "09:15:54",
-     "p": 17600.0,
-     "v": 120000,
-     "side": "sell"
-    },
-    {
-     "t": "09:16:17",
-     "p": 17600.0,
-     "v": 141100,
+     "t": "13:07:01",
+     "p": 20050.0,
+     "v": 200000,
      "side": "buy"
     },
     {
-     "t": "09:26:07",
-     "p": 17650.0,
-     "v": 88900,
-     "side": "sell"
-    },
-    {
-     "t": "09:30:02",
-     "p": 17600.0,
-     "v": 171400,
-     "side": "sell"
-    },
-    {
-     "t": "09:36:15",
-     "p": 17500.0,
-     "v": 422500,
-     "side": "sell"
-    },
-    {
-     "t": "09:41:11",
-     "p": 17600.0,
-     "v": 81100,
-     "side": "sell"
-    },
-    {
-     "t": "09:41:27",
-     "p": 17650.0,
-     "v": 83000,
+     "t": "13:07:44",
+     "p": 20150.0,
+     "v": 147600,
      "side": "buy"
     },
     {
-     "t": "09:43:12",
-     "p": 17650.0,
-     "v": 82000,
-     "side": "buy"
-    },
-    {
-     "t": "09:52:39",
-     "p": 17650.0,
-     "v": 146400,
-     "side": "buy"
-    },
-    {
-     "t": "09:56:58",
-     "p": 17650.0,
-     "v": 264800,
-     "side": "sell"
-    },
-    {
-     "t": "10:06:15",
-     "p": 17550.0,
+     "t": "13:11:31",
+     "p": 20050.0,
      "v": 100000,
      "side": "sell"
     },
     {
-     "t": "10:27:12",
-     "p": 17600.0,
-     "v": 131900,
-     "side": "sell"
-    },
-    {
-     "t": "10:36:41",
-     "p": 17500.0,
-     "v": 351400,
-     "side": "sell"
-    },
-    {
-     "t": "10:36:43",
-     "p": 17500.0,
-     "v": 81800,
-     "side": "sell"
-    },
-    {
-     "t": "10:39:21",
-     "p": 17450.0,
-     "v": 300000,
-     "side": "sell"
-    },
-    {
-     "t": "10:50:07",
-     "p": 17450.0,
-     "v": 300400,
-     "side": "sell"
-    },
-    {
-     "t": "10:51:06",
-     "p": 17450.0,
-     "v": 165000,
+     "t": "13:19:43",
+     "p": 20150.0,
+     "v": 100000,
      "side": "buy"
     },
     {
-     "t": "10:52:14",
-     "p": 17450.0,
+     "t": "13:20:34",
+     "p": 20150.0,
+     "v": 164700,
+     "side": "buy"
+    },
+    {
+     "t": "13:20:57",
+     "p": 20150.0,
      "v": 100000,
+     "side": "buy"
+    },
+    {
+     "t": "13:27:27",
+     "p": 20200.0,
+     "v": 165800,
+     "side": "buy"
+    },
+    {
+     "t": "13:30:50",
+     "p": 20150.0,
+     "v": 100000,
+     "side": "buy"
+    },
+    {
+     "t": "13:42:11",
+     "p": 20150.0,
+     "v": 100000,
+     "side": "buy"
+    },
+    {
+     "t": "13:47:13",
+     "p": 20150.0,
+     "v": 151700,
+     "side": "buy"
+    },
+    {
+     "t": "13:48:52",
+     "p": 20200.0,
+     "v": 207500,
+     "side": "buy"
+    },
+    {
+     "t": "14:08:53",
+     "p": 20150.0,
+     "v": 150800,
      "side": "sell"
     },
     {
-     "t": "11:04:55",
-     "p": 17450.0,
-     "v": 400000,
-     "side": "sell"
-    },
-    {
-     "t": "11:05:05",
-     "p": 17450.0,
-     "v": 165300,
-     "side": "sell"
-    },
-    {
-     "t": "11:05:05",
-     "p": 17400.0,
-     "v": 188100,
-     "side": "sell"
-    },
-    {
-     "t": "11:06:39",
-     "p": 17400.0,
-     "v": 107000,
-     "side": "sell"
-    },
-    {
-     "t": "11:07:50",
-     "p": 17400.0,
+     "t": "14:12:09",
+     "p": 20100.0,
      "v": 200000,
      "side": "sell"
     },
     {
-     "t": "11:10:16",
-     "p": 17350.0,
-     "v": 84600,
+     "t": "14:17:28",
+     "p": 20100.0,
+     "v": 99300,
+     "side": "buy"
+    },
+    {
+     "t": "14:20:23",
+     "p": 20050.0,
+     "v": 300000,
      "side": "sell"
     },
     {
-     "t": "11:10:29",
-     "p": 17400.0,
-     "v": 80700,
+     "t": "14:24:23",
+     "p": 20000.0,
+     "v": 290400,
+     "side": "sell"
+    },
+    {
+     "t": "14:24:53",
+     "p": 20000.0,
+     "v": 208000,
+     "side": "sell"
+    },
+    {
+     "t": "14:25:09",
+     "p": 20100.0,
+     "v": 136800,
      "side": "buy"
     },
     {
-     "t": "11:16:05",
-     "p": 17400.0,
-     "v": 151100,
+     "t": "14:25:11",
+     "p": 20000.0,
+     "v": 172400,
+     "side": "sell"
+    },
+    {
+     "t": "14:25:48",
+     "p": 20100.0,
+     "v": 102100,
      "side": "buy"
     },
     {
-     "t": "11:26:43",
-     "p": 17400.0,
-     "v": 100000,
+     "t": "14:26:19",
+     "p": 20150.0,
+     "v": 125000,
      "side": "buy"
     },
     {
-     "t": "11:26:50",
-     "p": 17400.0,
-     "v": 100000,
+     "t": "14:28:29",
+     "p": 20200.0,
+     "v": 168300,
      "side": "buy"
+    },
+    {
+     "t": "14:29:35",
+     "p": 20250.0,
+     "v": 150000,
+     "side": "buy"
+    }
+   ]
+  },
+  "VCB": {
+   "sym": "VCB",
+   "total_vol": 6251700.0,
+   "buy_n": 0,
+   "sell_n": 3,
+   "buy_vol": 0,
+   "sell_vol": 343100,
+   "buy_val": 0.0,
+   "sell_val": 15.31,
+   "net_vol": -343100,
+   "net_val": -15.31,
+   "share": 5.5,
+   "trades": [
+    {
+     "t": "14:10:21",
+     "p": 44800.0,
+     "v": 127600,
+     "side": "sell"
+    },
+    {
+     "t": "14:22:27",
+     "p": 44500.0,
+     "v": 115600,
+     "side": "sell"
+    },
+    {
+     "t": "14:22:49",
+     "p": 44500.0,
+     "v": 99900,
+     "side": "sell"
     }
    ]
   },
   "SHB": {
    "sym": "SHB",
-   "total_vol": 6091800.0,
-   "buy_n": 7,
-   "sell_n": 14,
-   "buy_vol": 1440900,
-   "sell_vol": 2014100,
-   "buy_val": 14.92,
-   "sell_val": 20.84,
-   "net_vol": -573200,
-   "net_val": -5.92,
-   "share": 56.7,
+   "total_vol": 25735300.0,
+   "buy_n": 17,
+   "sell_n": 32,
+   "buy_vol": 2878000,
+   "sell_vol": 8219400,
+   "buy_val": 29.69,
+   "sell_val": 84.48,
+   "net_vol": -5341400,
+   "net_val": -54.79,
+   "share": 43.1,
    "trades": [
     {
      "t": "09:25:37",
@@ -2191,18 +2788,6 @@
      "t": "09:25:43",
      "p": 10350.0,
      "v": 100000,
-     "side": "sell"
-    },
-    {
-     "t": "09:29:50",
-     "p": 10350.0,
-     "v": 80000,
-     "side": "sell"
-    },
-    {
-     "t": "09:31:31",
-     "p": 10350.0,
-     "v": 81400,
      "side": "sell"
     },
     {
@@ -2236,46 +2821,16 @@
      "side": "sell"
     },
     {
-     "t": "10:04:02",
-     "p": 10350.0,
-     "v": 89400,
-     "side": "sell"
-    },
-    {
      "t": "10:07:20",
      "p": 10350.0,
      "v": 100000,
      "side": "buy"
     },
     {
-     "t": "10:07:54",
-     "p": 10350.0,
-     "v": 90000,
-     "side": "buy"
-    },
-    {
-     "t": "10:09:10",
-     "p": 10300.0,
-     "v": 84000,
-     "side": "sell"
-    },
-    {
      "t": "10:09:20",
      "p": 10350.0,
      "v": 300000,
      "side": "buy"
-    },
-    {
-     "t": "10:33:52",
-     "p": 10350.0,
-     "v": 90900,
-     "side": "buy"
-    },
-    {
-     "t": "10:39:01",
-     "p": 10300.0,
-     "v": 80000,
-     "side": "sell"
     },
     {
      "t": "10:42:14",
@@ -2306,21 +2861,177 @@
      "p": 10350.0,
      "v": 450000,
      "side": "sell"
+    },
+    {
+     "t": "13:00:05",
+     "p": 10300.0,
+     "v": 500000,
+     "side": "sell"
+    },
+    {
+     "t": "13:00:09",
+     "p": 10300.0,
+     "v": 360000,
+     "side": "sell"
+    },
+    {
+     "t": "13:00:12",
+     "p": 10300.0,
+     "v": 500000,
+     "side": "sell"
+    },
+    {
+     "t": "13:00:13",
+     "p": 10300.0,
+     "v": 500000,
+     "side": "sell"
+    },
+    {
+     "t": "13:00:14",
+     "p": 10300.0,
+     "v": 500000,
+     "side": "sell"
+    },
+    {
+     "t": "13:00:19",
+     "p": 10300.0,
+     "v": 100500,
+     "side": "sell"
+    },
+    {
+     "t": "13:00:30",
+     "p": 10250.0,
+     "v": 251200,
+     "side": "sell"
+    },
+    {
+     "t": "13:00:42",
+     "p": 10300.0,
+     "v": 200000,
+     "side": "buy"
+    },
+    {
+     "t": "13:02:18",
+     "p": 10300.0,
+     "v": 100000,
+     "side": "buy"
+    },
+    {
+     "t": "13:02:57",
+     "p": 10300.0,
+     "v": 100000,
+     "side": "buy"
+    },
+    {
+     "t": "13:51:54",
+     "p": 10300.0,
+     "v": 301900,
+     "side": "buy"
+    },
+    {
+     "t": "13:52:19",
+     "p": 10300.0,
+     "v": 131400,
+     "side": "buy"
+    },
+    {
+     "t": "13:52:36",
+     "p": 10300.0,
+     "v": 203800,
+     "side": "buy"
+    },
+    {
+     "t": "14:06:02",
+     "p": 10250.0,
+     "v": 100000,
+     "side": "sell"
+    },
+    {
+     "t": "14:10:14",
+     "p": 10250.0,
+     "v": 200000,
+     "side": "sell"
+    },
+    {
+     "t": "14:10:15",
+     "p": 10250.0,
+     "v": 113000,
+     "side": "sell"
+    },
+    {
+     "t": "14:10:33",
+     "p": 10250.0,
+     "v": 100000,
+     "side": "sell"
+    },
+    {
+     "t": "14:10:44",
+     "p": 10250.0,
+     "v": 997000,
+     "side": "sell"
+    },
+    {
+     "t": "14:10:48",
+     "p": 10250.0,
+     "v": 219300,
+     "side": "sell"
+    },
+    {
+     "t": "14:20:51",
+     "p": 10200.0,
+     "v": 100000,
+     "side": "sell"
+    },
+    {
+     "t": "14:21:04",
+     "p": 10250.0,
+     "v": 100000,
+     "side": "buy"
+    },
+    {
+     "t": "14:21:07",
+     "p": 10200.0,
+     "v": 101000,
+     "side": "sell"
+    },
+    {
+     "t": "14:25:03",
+     "p": 10200.0,
+     "v": 951900,
+     "side": "sell"
+    },
+    {
+     "t": "14:25:07",
+     "p": 10200.0,
+     "v": 211200,
+     "side": "sell"
+    },
+    {
+     "t": "14:25:07",
+     "p": 10200.0,
+     "v": 400200,
+     "side": "sell"
+    },
+    {
+     "t": "14:27:07",
+     "p": 10200.0,
+     "v": 100000,
+     "side": "buy"
     }
    ]
   },
   "TCB": {
    "sym": "TCB",
-   "total_vol": 4313000.0,
-   "buy_n": 0,
-   "sell_n": 3,
-   "buy_vol": 0,
-   "sell_vol": 400000,
-   "buy_val": 0.0,
-   "sell_val": 7.54,
-   "net_vol": -400000,
-   "net_val": -7.54,
-   "share": 9.3,
+   "total_vol": 13904600.0,
+   "buy_n": 2,
+   "sell_n": 19,
+   "buy_vol": 200000,
+   "sell_vol": 2903100,
+   "buy_val": 3.75,
+   "sell_val": 54.18,
+   "net_vol": -2703100,
+   "net_val": -50.43,
+   "share": 22.3,
    "trades": [
     {
      "t": "09:54:04",
@@ -2339,21 +3050,129 @@
      "p": 18850.0,
      "v": 200000,
      "side": "sell"
+    },
+    {
+     "t": "13:09:35",
+     "p": 18850.0,
+     "v": 222300,
+     "side": "sell"
+    },
+    {
+     "t": "13:44:30",
+     "p": 18750.0,
+     "v": 87400,
+     "side": "sell"
+    },
+    {
+     "t": "13:47:47",
+     "p": 18750.0,
+     "v": 136000,
+     "side": "sell"
+    },
+    {
+     "t": "13:49:05",
+     "p": 18750.0,
+     "v": 100000,
+     "side": "buy"
+    },
+    {
+     "t": "13:54:00",
+     "p": 18750.0,
+     "v": 100000,
+     "side": "buy"
+    },
+    {
+     "t": "13:56:42",
+     "p": 18700.0,
+     "v": 98000,
+     "side": "sell"
+    },
+    {
+     "t": "13:56:46",
+     "p": 18700.0,
+     "v": 101000,
+     "side": "sell"
+    },
+    {
+     "t": "13:56:55",
+     "p": 18650.0,
+     "v": 81800,
+     "side": "sell"
+    },
+    {
+     "t": "14:02:05",
+     "p": 18700.0,
+     "v": 237100,
+     "side": "sell"
+    },
+    {
+     "t": "14:03:39",
+     "p": 18650.0,
+     "v": 200700,
+     "side": "sell"
+    },
+    {
+     "t": "14:10:43",
+     "p": 18600.0,
+     "v": 426700,
+     "side": "sell"
+    },
+    {
+     "t": "14:22:50",
+     "p": 18550.0,
+     "v": 200800,
+     "side": "sell"
+    },
+    {
+     "t": "14:22:58",
+     "p": 18550.0,
+     "v": 100000,
+     "side": "sell"
+    },
+    {
+     "t": "14:23:00",
+     "p": 18550.0,
+     "v": 120000,
+     "side": "sell"
+    },
+    {
+     "t": "14:23:02",
+     "p": 18550.0,
+     "v": 100000,
+     "side": "sell"
+    },
+    {
+     "t": "14:23:18",
+     "p": 18500.0,
+     "v": 101000,
+     "side": "sell"
+    },
+    {
+     "t": "14:24:18",
+     "p": 18500.0,
+     "v": 88300,
+     "side": "sell"
+    },
+    {
+     "t": "14:24:22",
+     "p": 18500.0,
+     "v": 202000,
+     "side": "sell"
     }
    ]
   },
   "MBB": {
    "sym": "MBB",
-   "total_vol": 4470300.0,
-   "buy_n": 3,
-   "sell_n": 3,
-   "buy_vol": 301100,
-   "sell_vol": 358000,
-   "buy_val": 5.23,
-   "sell_val": 6.21,
-   "net_vol": -56900,
-   "net_val": -0.98,
-   "share": 14.7,
+   "total_vol": 13740200.0,
+   "buy_n": 12,
+   "sell_n": 17,
+   "buy_vol": 1375700,
+   "sell_vol": 2427900,
+   "buy_val": 23.75,
+   "sell_val": 41.82,
+   "net_vol": -1052200,
+   "net_val": -18.07,
+   "share": 27.7,
    "trades": [
     {
      "t": "09:27:09",
@@ -2390,21 +3209,159 @@
      "p": 17300.0,
      "v": 190000,
      "side": "sell"
+    },
+    {
+     "t": "13:00:27",
+     "p": 17300.0,
+     "v": 100000,
+     "side": "buy"
+    },
+    {
+     "t": "13:00:55",
+     "p": 17350.0,
+     "v": 85500,
+     "side": "buy"
+    },
+    {
+     "t": "13:01:13",
+     "p": 17400.0,
+     "v": 100000,
+     "side": "buy"
+    },
+    {
+     "t": "13:26:26",
+     "p": 17300.0,
+     "v": 100000,
+     "side": "sell"
+    },
+    {
+     "t": "13:49:55",
+     "p": 17250.0,
+     "v": 402500,
+     "side": "sell"
+    },
+    {
+     "t": "14:07:30",
+     "p": 17250.0,
+     "v": 245600,
+     "side": "sell"
+    },
+    {
+     "t": "14:09:34",
+     "p": 17200.0,
+     "v": 250000,
+     "side": "sell"
+    },
+    {
+     "t": "14:11:22",
+     "p": 17200.0,
+     "v": 108800,
+     "side": "sell"
+    },
+    {
+     "t": "14:15:05",
+     "p": 17200.0,
+     "v": 102400,
+     "side": "sell"
+    },
+    {
+     "t": "14:15:32",
+     "p": 17200.0,
+     "v": 100100,
+     "side": "sell"
+    },
+    {
+     "t": "14:17:18",
+     "p": 17300.0,
+     "v": 100000,
+     "side": "buy"
+    },
+    {
+     "t": "14:20:53",
+     "p": 17300.0,
+     "v": 106400,
+     "side": "buy"
+    },
+    {
+     "t": "14:21:13",
+     "p": 17200.0,
+     "v": 116000,
+     "side": "sell"
+    },
+    {
+     "t": "14:21:51",
+     "p": 17200.0,
+     "v": 105000,
+     "side": "sell"
+    },
+    {
+     "t": "14:24:10",
+     "p": 17200.0,
+     "v": 123000,
+     "side": "buy"
+    },
+    {
+     "t": "14:24:56",
+     "p": 17150.0,
+     "v": 96800,
+     "side": "sell"
+    },
+    {
+     "t": "14:24:56",
+     "p": 17150.0,
+     "v": 116000,
+     "side": "sell"
+    },
+    {
+     "t": "14:24:56",
+     "p": 17150.0,
+     "v": 127400,
+     "side": "sell"
+    },
+    {
+     "t": "14:25:48",
+     "p": 17100.0,
+     "v": 98900,
+     "side": "sell"
+    },
+    {
+     "t": "14:26:57",
+     "p": 17150.0,
+     "v": 107600,
+     "side": "buy"
+    },
+    {
+     "t": "14:27:36",
+     "p": 17150.0,
+     "v": 183000,
+     "side": "buy"
+    },
+    {
+     "t": "14:29:30",
+     "p": 17150.0,
+     "v": 100400,
+     "side": "sell"
+    },
+    {
+     "t": "14:29:40",
+     "p": 17150.0,
+     "v": 169100,
+     "side": "buy"
     }
    ]
   },
   "BSR": {
    "sym": "BSR",
-   "total_vol": 6228900.0,
-   "buy_n": 1,
+   "total_vol": 11568300.0,
+   "buy_n": 5,
    "sell_n": 8,
-   "buy_vol": 93100,
+   "buy_vol": 570700,
    "sell_vol": 911500,
-   "buy_val": 1.78,
+   "buy_val": 10.8,
    "sell_val": 17.48,
-   "net_vol": -818400,
-   "net_val": -15.7,
-   "share": 16.1,
+   "net_vol": -340800,
+   "net_val": -6.68,
+   "share": 12.8,
    "trades": [
     {
      "t": "09:29:39",
@@ -2459,21 +3416,45 @@
      "p": 18900.0,
      "v": 86400,
      "side": "sell"
+    },
+    {
+     "t": "13:04:26",
+     "p": 18800.0,
+     "v": 83100,
+     "side": "buy"
+    },
+    {
+     "t": "13:04:40",
+     "p": 18800.0,
+     "v": 125300,
+     "side": "buy"
+    },
+    {
+     "t": "13:50:20",
+     "p": 18900.0,
+     "v": 135400,
+     "side": "buy"
+    },
+    {
+     "t": "13:50:51",
+     "p": 19000.0,
+     "v": 133800,
+     "side": "buy"
     }
    ]
   },
   "VPB": {
    "sym": "VPB",
-   "total_vol": 4962100.0,
-   "buy_n": 1,
-   "sell_n": 8,
-   "buy_vol": 82100,
-   "sell_vol": 1039600,
-   "buy_val": 1.51,
-   "sell_val": 19.06,
-   "net_vol": -957500,
-   "net_val": -17.55,
-   "share": 22.6,
+   "total_vol": 12811300.0,
+   "buy_n": 2,
+   "sell_n": 18,
+   "buy_vol": 167900,
+   "sell_vol": 2218400,
+   "buy_val": 3.08,
+   "sell_val": 40.36,
+   "net_vol": -2050500,
+   "net_val": -37.28,
+   "share": 18.6,
    "trades": [
     {
      "t": "09:17:18",
@@ -2528,21 +3509,108 @@
      "p": 18200.0,
      "v": 240000,
      "side": "sell"
+    },
+    {
+     "t": "13:00:24",
+     "p": 18200.0,
+     "v": 96900,
+     "side": "sell"
+    },
+    {
+     "t": "13:50:43",
+     "p": 18250.0,
+     "v": 85800,
+     "side": "buy"
+    },
+    {
+     "t": "13:59:21",
+     "p": 18150.0,
+     "v": 151400,
+     "side": "sell"
+    },
+    {
+     "t": "14:10:43",
+     "p": 18150.0,
+     "v": 100000,
+     "side": "sell"
+    },
+    {
+     "t": "14:19:19",
+     "p": 18100.0,
+     "v": 80000,
+     "side": "sell"
+    },
+    {
+     "t": "14:23:05",
+     "p": 18100.0,
+     "v": 151500,
+     "side": "sell"
+    },
+    {
+     "t": "14:24:38",
+     "p": 18050.0,
+     "v": 120000,
+     "side": "sell"
+    },
+    {
+     "t": "14:24:50",
+     "p": 18000.0,
+     "v": 113800,
+     "side": "sell"
+    },
+    {
+     "t": "14:25:21",
+     "p": 18000.0,
+     "v": 80000,
+     "side": "sell"
+    },
+    {
+     "t": "14:26:04",
+     "p": 18000.0,
+     "v": 158900,
+     "side": "sell"
+    },
+    {
+     "t": "14:26:07",
+     "p": 18000.0,
+     "v": 126300,
+     "side": "sell"
+    }
+   ]
+  },
+  "MSN": {
+   "sym": "MSN",
+   "total_vol": 3123000.0,
+   "buy_n": 1,
+   "sell_n": 0,
+   "buy_vol": 82800,
+   "sell_vol": 0,
+   "buy_val": 5.05,
+   "sell_val": 0.0,
+   "net_vol": 82800,
+   "net_val": 5.05,
+   "share": 2.7,
+   "trades": [
+    {
+     "t": "14:26:11",
+     "p": 61000.0,
+     "v": 82800,
+     "side": "buy"
     }
    ]
   },
   "GEX": {
    "sym": "GEX",
-   "total_vol": 4025500.0,
-   "buy_n": 1,
-   "sell_n": 3,
-   "buy_vol": 82800,
-   "sell_vol": 289800,
-   "buy_val": 1.41,
-   "sell_val": 4.97,
-   "net_vol": -207000,
-   "net_val": -3.56,
-   "share": 9.3,
+   "total_vol": 15903300.0,
+   "buy_n": 7,
+   "sell_n": 21,
+   "buy_vol": 692600,
+   "sell_vol": 2489900,
+   "buy_val": 11.49,
+   "sell_val": 41.64,
+   "net_vol": -1797300,
+   "net_val": -30.15,
+   "share": 20.0,
    "trades": [
     {
      "t": "09:27:18",
@@ -2567,21 +3635,252 @@
      "p": 17000.0,
      "v": 82800,
      "side": "buy"
+    },
+    {
+     "t": "13:25:33",
+     "p": 17000.0,
+     "v": 115600,
+     "side": "sell"
+    },
+    {
+     "t": "13:25:33",
+     "p": 17000.0,
+     "v": 131200,
+     "side": "sell"
+    },
+    {
+     "t": "13:25:56",
+     "p": 16950.0,
+     "v": 125000,
+     "side": "sell"
+    },
+    {
+     "t": "13:44:00",
+     "p": 16900.0,
+     "v": 120700,
+     "side": "sell"
+    },
+    {
+     "t": "13:44:51",
+     "p": 16900.0,
+     "v": 80000,
+     "side": "sell"
+    },
+    {
+     "t": "14:01:10",
+     "p": 16850.0,
+     "v": 118600,
+     "side": "sell"
+    },
+    {
+     "t": "14:05:39",
+     "p": 16750.0,
+     "v": 89100,
+     "side": "sell"
+    },
+    {
+     "t": "14:05:39",
+     "p": 16800.0,
+     "v": 184100,
+     "side": "sell"
+    },
+    {
+     "t": "14:05:39",
+     "p": 16700.0,
+     "v": 89300,
+     "side": "sell"
+    },
+    {
+     "t": "14:09:11",
+     "p": 16550.0,
+     "v": 134200,
+     "side": "sell"
+    },
+    {
+     "t": "14:09:11",
+     "p": 16500.0,
+     "v": 158900,
+     "side": "sell"
+    },
+    {
+     "t": "14:09:11",
+     "p": 16600.0,
+     "v": 106900,
+     "side": "sell"
+    },
+    {
+     "t": "14:10:11",
+     "p": 16500.0,
+     "v": 100000,
+     "side": "sell"
+    },
+    {
+     "t": "14:10:38",
+     "p": 16400.0,
+     "v": 115400,
+     "side": "sell"
+    },
+    {
+     "t": "14:10:58",
+     "p": 16350.0,
+     "v": 85200,
+     "side": "sell"
+    },
+    {
+     "t": "14:11:58",
+     "p": 16500.0,
+     "v": 100000,
+     "side": "buy"
+    },
+    {
+     "t": "14:25:11",
+     "p": 16400.0,
+     "v": 123800,
+     "side": "sell"
+    },
+    {
+     "t": "14:25:11",
+     "p": 16450.0,
+     "v": 201300,
+     "side": "sell"
+    },
+    {
+     "t": "14:25:36",
+     "p": 16500.0,
+     "v": 115800,
+     "side": "buy"
+    },
+    {
+     "t": "14:26:18",
+     "p": 16500.0,
+     "v": 84900,
+     "side": "buy"
+    },
+    {
+     "t": "14:26:19",
+     "p": 16550.0,
+     "v": 130000,
+     "side": "buy"
+    },
+    {
+     "t": "14:26:26",
+     "p": 16550.0,
+     "v": 89400,
+     "side": "buy"
+    },
+    {
+     "t": "14:26:35",
+     "p": 16600.0,
+     "v": 89700,
+     "side": "buy"
+    },
+    {
+     "t": "14:29:18",
+     "p": 16500.0,
+     "v": 120800,
+     "side": "sell"
+    }
+   ]
+  },
+  "VCI": {
+   "sym": "VCI",
+   "total_vol": 11468300.0,
+   "buy_n": 3,
+   "sell_n": 9,
+   "buy_vol": 290500,
+   "sell_vol": 1312200,
+   "buy_val": 4.58,
+   "sell_val": 20.88,
+   "net_vol": -1021700,
+   "net_val": -16.3,
+   "share": 14.0,
+   "trades": [
+    {
+     "t": "09:42:10",
+     "p": 16350.0,
+     "v": 100100,
+     "side": "sell"
+    },
+    {
+     "t": "13:25:51",
+     "p": 16100.0,
+     "v": 122400,
+     "side": "sell"
+    },
+    {
+     "t": "13:45:42",
+     "p": 16100.0,
+     "v": 80000,
+     "side": "buy"
+    },
+    {
+     "t": "14:09:10",
+     "p": 16050.0,
+     "v": 135700,
+     "side": "sell"
+    },
+    {
+     "t": "14:09:38",
+     "p": 16000.0,
+     "v": 414000,
+     "side": "sell"
+    },
+    {
+     "t": "14:10:14",
+     "p": 15900.0,
+     "v": 81100,
+     "side": "sell"
+    },
+    {
+     "t": "14:22:13",
+     "p": 15800.0,
+     "v": 188000,
+     "side": "sell"
+    },
+    {
+     "t": "14:22:49",
+     "p": 15500.0,
+     "v": 96300,
+     "side": "sell"
+    },
+    {
+     "t": "14:22:49",
+     "p": 15700.0,
+     "v": 82600,
+     "side": "sell"
+    },
+    {
+     "t": "14:24:48",
+     "p": 15500.0,
+     "v": 123600,
+     "side": "buy"
+    },
+    {
+     "t": "14:24:48",
+     "p": 15500.0,
+     "v": 92000,
+     "side": "sell"
+    },
+    {
+     "t": "14:26:12",
+     "p": 15800.0,
+     "v": 86900,
+     "side": "buy"
     }
    ]
   },
   "ACB": {
    "sym": "ACB",
-   "total_vol": 7110500.0,
-   "buy_n": 4,
-   "sell_n": 11,
-   "buy_vol": 540600,
-   "sell_vol": 1308000,
-   "buy_val": 10.01,
-   "sell_val": 24.29,
-   "net_vol": -767400,
-   "net_val": -14.28,
-   "share": 26.0,
+   "total_vol": 12316400.0,
+   "buy_n": 8,
+   "sell_n": 14,
+   "buy_vol": 1029400,
+   "sell_vol": 1810200,
+   "buy_val": 19.07,
+   "sell_val": 33.59,
+   "net_vol": -780800,
+   "net_val": -14.52,
+   "share": 23.1,
    "trades": [
     {
      "t": "09:26:21",
@@ -2672,46 +3971,130 @@
      "p": 18700.0,
      "v": 149500,
      "side": "sell"
+    },
+    {
+     "t": "14:12:56",
+     "p": 18600.0,
+     "v": 100000,
+     "side": "buy"
+    },
+    {
+     "t": "14:15:57",
+     "p": 18550.0,
+     "v": 100000,
+     "side": "sell"
+    },
+    {
+     "t": "14:16:54",
+     "p": 18550.0,
+     "v": 90200,
+     "side": "sell"
+    },
+    {
+     "t": "14:16:54",
+     "p": 18500.0,
+     "v": 312000,
+     "side": "sell"
+    },
+    {
+     "t": "14:16:57",
+     "p": 18500.0,
+     "v": 88800,
+     "side": "buy"
+    },
+    {
+     "t": "14:19:04",
+     "p": 18500.0,
+     "v": 200000,
+     "side": "buy"
+    },
+    {
+     "t": "14:19:37",
+     "p": 18550.0,
+     "v": 100000,
+     "side": "buy"
     }
    ]
   },
-  "VCI": {
-   "sym": "VCI",
-   "total_vol": 3168400.0,
-   "buy_n": 0,
-   "sell_n": 1,
-   "buy_vol": 0,
-   "sell_vol": 100100,
-   "buy_val": 0.0,
-   "sell_val": 1.64,
-   "net_vol": -100100,
-   "net_val": -1.64,
-   "share": 3.2,
+  "PNJ": {
+   "sym": "PNJ",
+   "total_vol": 9473400.0,
+   "buy_n": 3,
+   "sell_n": 4,
+   "buy_vol": 357000,
+   "sell_vol": 401400,
+   "buy_val": 4.3,
+   "sell_val": 4.83,
+   "net_vol": -44400,
+   "net_val": -0.53,
+   "share": 8.0,
    "trades": [
     {
-     "t": "09:42:10",
-     "p": 16350.0,
-     "v": 100100,
+     "t": "13:08:15",
+     "p": 12050.0,
+     "v": 104400,
      "side": "sell"
+    },
+    {
+     "t": "13:08:39",
+     "p": 12000.0,
+     "v": 117000,
+     "side": "sell"
+    },
+    {
+     "t": "13:42:41",
+     "p": 12050.0,
+     "v": 80000,
+     "side": "sell"
+    },
+    {
+     "t": "13:46:10",
+     "p": 12100.0,
+     "v": 138700,
+     "side": "buy"
+    },
+    {
+     "t": "14:22:36",
+     "p": 12000.0,
+     "v": 100000,
+     "side": "sell"
+    },
+    {
+     "t": "14:23:14",
+     "p": 12000.0,
+     "v": 112900,
+     "side": "buy"
+    },
+    {
+     "t": "14:25:01",
+     "p": 12000.0,
+     "v": 105400,
+     "side": "buy"
     }
    ]
   },
   "CTG": {
    "sym": "CTG",
-   "total_vol": 1233500.0,
+   "total_vol": 4673500.0,
    "buy_n": 0,
-   "sell_n": 1,
+   "sell_n": 2,
    "buy_vol": 0,
-   "sell_vol": 100000,
+   "sell_vol": 200000,
    "buy_val": 0.0,
-   "sell_val": 2.81,
-   "net_vol": -100000,
-   "net_val": -2.81,
-   "share": 8.1,
+   "sell_val": 5.59,
+   "net_vol": -200000,
+   "net_val": -5.59,
+   "share": 4.3,
    "trades": [
     {
      "t": "10:22:28",
      "p": 28100.0,
+     "v": 100000,
+     "side": "sell"
+    },
+    {
+     "t": "14:18:17",
+     "p": 27850.0,
      "v": 100000,
      "side": "sell"
     }
@@ -2719,7 +4102,7 @@
   },
   "VNM": {
    "sym": "VNM",
-   "total_vol": 1155000.0,
+   "total_vol": 2142700.0,
    "buy_n": 0,
    "sell_n": 1,
    "buy_vol": 0,
@@ -2728,7 +4111,7 @@
    "sell_val": 4.7,
    "net_vol": -85700,
    "net_val": -4.7,
-   "share": 7.4,
+   "share": 4.0,
    "trades": [
     {
      "t": "10:38:48",
@@ -2738,66 +4121,18 @@
     }
    ]
   },
-  "BID": {
-   "sym": "BID",
-   "total_vol": 2045800.0,
-   "buy_n": 0,
-   "sell_n": 1,
-   "buy_vol": 0,
-   "sell_vol": 85000,
-   "buy_val": 0.0,
-   "sell_val": 1.98,
-   "net_vol": -85000,
-   "net_val": -1.98,
-   "share": 4.2,
-   "trades": [
-    {
-     "t": "10:54:47",
-     "p": 23350.0,
-     "v": 85000,
-     "side": "sell"
-    }
-   ]
-  },
-  "DXG": {
-   "sym": "DXG",
-   "total_vol": 2639500.0,
-   "buy_n": 0,
-   "sell_n": 2,
-   "buy_vol": 0,
-   "sell_vol": 196300,
-   "buy_val": 0.0,
-   "sell_val": 1.85,
-   "net_vol": -196300,
-   "net_val": -1.85,
-   "share": 7.4,
-   "trades": [
-    {
-     "t": "10:33:35",
-     "p": 9400.0,
-     "v": 100000,
-     "side": "sell"
-    },
-    {
-     "t": "10:34:28",
-     "p": 9400.0,
-     "v": 96300,
-     "side": "sell"
-    }
-   ]
-  },
   "VND": {
    "sym": "VND",
-   "total_vol": 3777200.0,
-   "buy_n": 0,
-   "sell_n": 8,
-   "buy_vol": 0,
-   "sell_vol": 850100,
-   "buy_val": 0.0,
-   "sell_val": 10.68,
-   "net_vol": -850100,
-   "net_val": -10.68,
-   "share": 22.5,
+   "total_vol": 13210700.0,
+   "buy_n": 1,
+   "sell_n": 27,
+   "buy_vol": 288000,
+   "sell_vol": 3420500,
+   "buy_val": 3.48,
+   "sell_val": 42.09,
+   "net_vol": -3132500,
+   "net_val": -38.61,
+   "share": 28.1,
    "trades": [
     {
      "t": "09:28:55",
@@ -2846,21 +4181,174 @@
      "p": 12500.0,
      "v": 90000,
      "side": "sell"
+    },
+    {
+     "t": "13:01:28",
+     "p": 12500.0,
+     "v": 100000,
+     "side": "sell"
+    },
+    {
+     "t": "13:02:12",
+     "p": 12450.0,
+     "v": 152100,
+     "side": "sell"
+    },
+    {
+     "t": "13:03:08",
+     "p": 12400.0,
+     "v": 200000,
+     "side": "sell"
+    },
+    {
+     "t": "13:10:54",
+     "p": 12500.0,
+     "v": 95200,
+     "side": "sell"
+    },
+    {
+     "t": "13:16:24",
+     "p": 12400.0,
+     "v": 100000,
+     "side": "sell"
+    },
+    {
+     "t": "13:56:28",
+     "p": 12400.0,
+     "v": 88100,
+     "side": "sell"
+    },
+    {
+     "t": "14:04:55",
+     "p": 12350.0,
+     "v": 100000,
+     "side": "sell"
+    },
+    {
+     "t": "14:06:20",
+     "p": 12350.0,
+     "v": 100000,
+     "side": "sell"
+    },
+    {
+     "t": "14:09:52",
+     "p": 12300.0,
+     "v": 100000,
+     "side": "sell"
+    },
+    {
+     "t": "14:09:54",
+     "p": 12300.0,
+     "v": 124400,
+     "side": "sell"
+    },
+    {
+     "t": "14:21:13",
+     "p": 12200.0,
+     "v": 120900,
+     "side": "sell"
+    },
+    {
+     "t": "14:22:02",
+     "p": 12150.0,
+     "v": 110000,
+     "side": "sell"
+    },
+    {
+     "t": "14:22:02",
+     "p": 12100.0,
+     "v": 395000,
+     "side": "sell"
+    },
+    {
+     "t": "14:22:39",
+     "p": 12050.0,
+     "v": 133300,
+     "side": "sell"
+    },
+    {
+     "t": "14:22:39",
+     "p": 12000.0,
+     "v": 178800,
+     "side": "sell"
+    },
+    {
+     "t": "14:22:39",
+     "p": 12000.0,
+     "v": 180100,
+     "side": "sell"
+    },
+    {
+     "t": "14:22:40",
+     "p": 12000.0,
+     "v": 112600,
+     "side": "sell"
+    },
+    {
+     "t": "14:23:04",
+     "p": 12000.0,
+     "v": 89900,
+     "side": "sell"
+    },
+    {
+     "t": "14:25:40",
+     "p": 12100.0,
+     "v": 288000,
+     "side": "buy"
+    },
+    {
+     "t": "14:29:13",
+     "p": 12200.0,
+     "v": 90000,
+     "side": "sell"
+    }
+   ]
+  },
+  "BID": {
+   "sym": "BID",
+   "total_vol": 4990300.0,
+   "buy_n": 0,
+   "sell_n": 3,
+   "buy_vol": 0,
+   "sell_vol": 420400,
+   "buy_val": 0.0,
+   "sell_val": 9.77,
+   "net_vol": -420400,
+   "net_val": -9.77,
+   "share": 8.4,
+   "trades": [
+    {
+     "t": "10:54:47",
+     "p": 23350.0,
+     "v": 85000,
+     "side": "sell"
+    },
+    {
+     "t": "14:10:09",
+     "p": 23250.0,
+     "v": 251900,
+     "side": "sell"
+    },
+    {
+     "t": "14:26:20",
+     "p": 23050.0,
+     "v": 83500,
+     "side": "sell"
     }
    ]
   },
   "CII": {
    "sym": "CII",
-   "total_vol": 4508000.0,
-   "buy_n": 0,
-   "sell_n": 6,
-   "buy_vol": 0,
-   "sell_vol": 877800,
-   "buy_val": 0.0,
-   "sell_val": 9.15,
-   "net_vol": -877800,
-   "net_val": -9.15,
-   "share": 19.5,
+   "total_vol": 15073700.0,
+   "buy_n": 7,
+   "sell_n": 24,
+   "buy_vol": 1115200,
+   "sell_vol": 3533200,
+   "buy_val": 11.28,
+   "sell_val": 36.04,
+   "net_vol": -2418000,
+   "net_val": -24.76,
+   "share": 30.8,
    "trades": [
     {
      "t": "10:15:13",
@@ -2897,42 +4385,270 @@
      "p": 10300.0,
      "v": 100000,
      "side": "sell"
+    },
+    {
+     "t": "13:05:12",
+     "p": 10300.0,
+     "v": 99500,
+     "side": "sell"
+    },
+    {
+     "t": "13:09:18",
+     "p": 10300.0,
+     "v": 210500,
+     "side": "sell"
+    },
+    {
+     "t": "13:22:59",
+     "p": 10250.0,
+     "v": 172200,
+     "side": "sell"
+    },
+    {
+     "t": "13:27:17",
+     "p": 10200.0,
+     "v": 174900,
+     "side": "sell"
+    },
+    {
+     "t": "13:29:52",
+     "p": 10250.0,
+     "v": 91100,
+     "side": "sell"
+    },
+    {
+     "t": "13:38:35",
+     "p": 10250.0,
+     "v": 100000,
+     "side": "sell"
+    },
+    {
+     "t": "13:43:52",
+     "p": 10200.0,
+     "v": 105000,
+     "side": "sell"
+    },
+    {
+     "t": "13:52:51",
+     "p": 10250.0,
+     "v": 89200,
+     "side": "buy"
+    },
+    {
+     "t": "14:03:05",
+     "p": 10200.0,
+     "v": 95000,
+     "side": "sell"
+    },
+    {
+     "t": "14:10:28",
+     "p": 10100.0,
+     "v": 200000,
+     "side": "sell"
+    },
+    {
+     "t": "14:11:03",
+     "p": 10050.0,
+     "v": 200000,
+     "side": "sell"
+    },
+    {
+     "t": "14:11:08",
+     "p": 10050.0,
+     "v": 106900,
+     "side": "sell"
+    },
+    {
+     "t": "14:11:20",
+     "p": 10050.0,
+     "v": 153000,
+     "side": "sell"
+    },
+    {
+     "t": "14:12:39",
+     "p": 10100.0,
+     "v": 209500,
+     "side": "buy"
+    },
+    {
+     "t": "14:18:26",
+     "p": 10100.0,
+     "v": 105000,
+     "side": "sell"
+    },
+    {
+     "t": "14:19:03",
+     "p": 10100.0,
+     "v": 276200,
+     "side": "buy"
+    },
+    {
+     "t": "14:23:55",
+     "p": 10050.0,
+     "v": 100000,
+     "side": "sell"
+    },
+    {
+     "t": "14:25:32",
+     "p": 10050.0,
+     "v": 175200,
+     "side": "sell"
+    },
+    {
+     "t": "14:25:42",
+     "p": 10100.0,
+     "v": 166400,
+     "side": "buy"
+    },
+    {
+     "t": "14:26:51",
+     "p": 10000.0,
+     "v": 94100,
+     "side": "sell"
+    },
+    {
+     "t": "14:26:51",
+     "p": 10000.0,
+     "v": 344200,
+     "side": "sell"
+    },
+    {
+     "t": "14:26:51",
+     "p": 10050.0,
+     "v": 128800,
+     "side": "sell"
+    },
+    {
+     "t": "14:28:49",
+     "p": 10100.0,
+     "v": 178600,
+     "side": "buy"
+    },
+    {
+     "t": "14:29:00",
+     "p": 10100.0,
+     "v": 87300,
+     "side": "buy"
+    },
+    {
+     "t": "14:29:41",
+     "p": 10100.0,
+     "v": 108000,
+     "side": "buy"
+    }
+   ]
+  },
+  "DXG": {
+   "sym": "DXG",
+   "total_vol": 7637200.0,
+   "buy_n": 1,
+   "sell_n": 4,
+   "buy_vol": 133200,
+   "sell_vol": 476000,
+   "buy_val": 1.23,
+   "sell_val": 4.42,
+   "net_vol": -342800,
+   "net_val": -3.19,
+   "share": 8.0,
+   "trades": [
+    {
+     "t": "10:33:35",
+     "p": 9400.0,
+     "v": 100000,
+     "side": "sell"
+    },
+    {
+     "t": "10:34:28",
+     "p": 9400.0,
+     "v": 96300,
+     "side": "sell"
+    },
+    {
+     "t": "14:11:40",
+     "p": 9200.0,
+     "v": 145400,
+     "side": "sell"
+    },
+    {
+     "t": "14:12:08",
+     "p": 9200.0,
+     "v": 133200,
+     "side": "buy"
+    },
+    {
+     "t": "14:18:15",
+     "p": 9200.0,
+     "v": 134300,
+     "side": "sell"
     }
    ]
   },
   "PVT": {
    "sym": "PVT",
-   "total_vol": 979100.0,
+   "total_vol": 3538500.0,
    "buy_n": 0,
-   "sell_n": 1,
+   "sell_n": 2,
    "buy_vol": 0,
-   "sell_vol": 80500,
+   "sell_vol": 180500,
    "buy_val": 0.0,
-   "sell_val": 1.44,
-   "net_vol": -80500,
-   "net_val": -1.44,
-   "share": 8.2,
+   "sell_val": 3.19,
+   "net_vol": -180500,
+   "net_val": -3.19,
+   "share": 5.1,
    "trades": [
     {
      "t": "11:28:36",
      "p": 17850.0,
      "v": 80500,
      "side": "sell"
+    },
+    {
+     "t": "14:21:25",
+     "p": 17500.0,
+     "v": 100000,
+     "side": "sell"
+    }
+   ]
+  },
+  "TCX": {
+   "sym": "TCX",
+   "total_vol": 6718700.0,
+   "buy_n": 0,
+   "sell_n": 2,
+   "buy_vol": 0,
+   "sell_vol": 546200,
+   "buy_val": 0.0,
+   "sell_val": 12.8,
+   "net_vol": -546200,
+   "net_val": -12.8,
+   "share": 8.1,
+   "trades": [
+    {
+     "t": "13:11:05",
+     "p": 24000.0,
+     "v": 100000,
+     "side": "sell"
+    },
+    {
+     "t": "14:12:28",
+     "p": 23300.0,
+     "v": 446200,
+     "side": "sell"
     }
    ]
   },
   "TPB": {
    "sym": "TPB",
-   "total_vol": 1556500.0,
-   "buy_n": 0,
-   "sell_n": 5,
-   "buy_vol": 0,
-   "sell_vol": 632700,
-   "buy_val": 0.0,
-   "sell_val": 7.47,
-   "net_vol": -632700,
-   "net_val": -7.47,
-   "share": 40.6,
+   "total_vol": 5073600.0,
+   "buy_n": 1,
+   "sell_n": 6,
+   "buy_vol": 113800,
+   "sell_vol": 879300,
+   "buy_val": 1.34,
+   "sell_val": 10.36,
+   "net_vol": -765500,
+   "net_val": -9.02,
+   "share": 19.6,
    "trades": [
     {
      "t": "09:22:22",
@@ -2963,42 +4679,54 @@
      "p": 11750.0,
      "v": 150000,
      "side": "sell"
+    },
+    {
+     "t": "14:11:59",
+     "p": 11700.0,
+     "v": 246600,
+     "side": "sell"
+    },
+    {
+     "t": "14:29:45",
+     "p": 11750.0,
+     "v": 113800,
+     "side": "buy"
     }
    ]
   },
-  "NVL": {
-   "sym": "NVL",
-   "total_vol": 2411800.0,
+  "PDR": {
+   "sym": "PDR",
+   "total_vol": 8287600.0,
    "buy_n": 0,
    "sell_n": 1,
    "buy_vol": 0,
-   "sell_vol": 151700,
+   "sell_vol": 85000,
    "buy_val": 0.0,
-   "sell_val": 1.47,
-   "net_vol": -151700,
-   "net_val": -1.47,
-   "share": 6.3,
+   "sell_val": 0.82,
+   "net_vol": -85000,
+   "net_val": -0.82,
+   "share": 1.0,
    "trades": [
     {
-     "t": "10:04:32",
-     "p": 9700.0,
-     "v": 151700,
+     "t": "14:08:30",
+     "p": 9600.0,
+     "v": 85000,
      "side": "sell"
     }
    ]
   },
   "VSC": {
    "sym": "VSC",
-   "total_vol": 2745300.0,
+   "total_vol": 7135200.0,
    "buy_n": 1,
-   "sell_n": 2,
+   "sell_n": 5,
    "buy_vol": 84500,
-   "sell_vol": 180300,
+   "sell_vol": 488500,
    "buy_val": 0.9,
-   "sell_val": 1.92,
-   "net_vol": -95800,
-   "net_val": -1.02,
-   "share": 9.6,
+   "sell_val": 5.15,
+   "net_vol": -404000,
+   "net_val": -4.25,
+   "share": 8.0,
    "trades": [
     {
      "t": "10:05:27",
@@ -3017,21 +4745,93 @@
      "p": 10650.0,
      "v": 80300,
      "side": "sell"
+    },
+    {
+     "t": "13:08:43",
+     "p": 10600.0,
+     "v": 100000,
+     "side": "sell"
+    },
+    {
+     "t": "14:01:32",
+     "p": 10550.0,
+     "v": 88200,
+     "side": "sell"
+    },
+    {
+     "t": "14:10:20",
+     "p": 10400.0,
+     "v": 120000,
+     "side": "sell"
+    }
+   ]
+  },
+  "NVL": {
+   "sym": "NVL",
+   "total_vol": 6297500.0,
+   "buy_n": 0,
+   "sell_n": 3,
+   "buy_vol": 0,
+   "sell_vol": 327600,
+   "buy_val": 0.0,
+   "sell_val": 3.15,
+   "net_vol": -327600,
+   "net_val": -3.15,
+   "share": 5.2,
+   "trades": [
+    {
+     "t": "10:04:32",
+     "p": 9700.0,
+     "v": 151700,
+     "side": "sell"
+    },
+    {
+     "t": "14:23:36",
+     "p": 9550.0,
+     "v": 93600,
+     "side": "sell"
+    },
+    {
+     "t": "14:26:23",
+     "p": 9500.0,
+     "v": 82300,
+     "side": "sell"
+    }
+   ]
+  },
+  "STB": {
+   "sym": "STB",
+   "total_vol": 908600.0,
+   "buy_n": 0,
+   "sell_n": 1,
+   "buy_vol": 0,
+   "sell_vol": 82500,
+   "buy_val": 0.0,
+   "sell_val": 5.45,
+   "net_vol": -82500,
+   "net_val": -5.45,
+   "share": 9.1,
+   "trades": [
+    {
+     "t": "14:26:11",
+     "p": 66000.0,
+     "v": 82500,
+     "side": "sell"
     }
    ]
   },
   "VIB": {
    "sym": "VIB",
-   "total_vol": 3161200.0,
-   "buy_n": 5,
-   "sell_n": 2,
-   "buy_vol": 735300,
-   "sell_vol": 546900,
-   "buy_val": 9.49,
-   "sell_val": 7.04,
-   "net_vol": 188400,
-   "net_val": 2.45,
-   "share": 40.6,
+   "total_vol": 6959400.0,
+   "buy_n": 6,
+   "sell_n": 9,
+   "buy_vol": 834400,
+   "sell_vol": 1720200,
+   "buy_val": 10.75,
+   "sell_val": 22.01,
+   "net_vol": -885800,
+   "net_val": -11.26,
+   "share": 36.7,
    "trades": [
     {
      "t": "10:32:26",
@@ -3074,42 +4874,108 @@
      "p": 12900.0,
      "v": 90300,
      "side": "buy"
+    },
+    {
+     "t": "13:00:27",
+     "p": 12800.0,
+     "v": 131300,
+     "side": "sell"
+    },
+    {
+     "t": "13:23:01",
+     "p": 12800.0,
+     "v": 115600,
+     "side": "sell"
+    },
+    {
+     "t": "13:40:39",
+     "p": 12800.0,
+     "v": 116100,
+     "side": "sell"
+    },
+    {
+     "t": "14:09:28",
+     "p": 12800.0,
+     "v": 180600,
+     "side": "sell"
+    },
+    {
+     "t": "14:10:16",
+     "p": 12750.0,
+     "v": 80000,
+     "side": "sell"
+    },
+    {
+     "t": "14:10:47",
+     "p": 12750.0,
+     "v": 272200,
+     "side": "sell"
+    },
+    {
+     "t": "14:11:20",
+     "p": 12750.0,
+     "v": 99100,
+     "side": "buy"
+    },
+    {
+     "t": "14:27:31",
+     "p": 12700.0,
+     "v": 277500,
+     "side": "sell"
     }
    ]
   },
   "KDH": {
    "sym": "KDH",
-   "total_vol": 1536500.0,
+   "total_vol": 5361200.0,
    "buy_n": 0,
-   "sell_n": 1,
+   "sell_n": 4,
    "buy_vol": 0,
-   "sell_vol": 106900,
+   "sell_vol": 425000,
    "buy_val": 0.0,
-   "sell_val": 1.31,
-   "net_vol": -106900,
-   "net_val": -1.31,
-   "share": 7.0,
+   "sell_val": 5.18,
+   "net_vol": -425000,
+   "net_val": -5.18,
+   "share": 7.9,
    "trades": [
     {
      "t": "10:06:38",
      "p": 12300.0,
      "v": 106900,
      "side": "sell"
+    },
+    {
+     "t": "13:00:12",
+     "p": 12250.0,
+     "v": 80000,
+     "side": "sell"
+    },
+    {
+     "t": "13:48:17",
+     "p": 12200.0,
+     "v": 122000,
+     "side": "sell"
+    },
+    {
+     "t": "14:22:19",
+     "p": 12050.0,
+     "v": 116100,
+     "side": "sell"
     }
    ]
   },
   "EIB": {
    "sym": "EIB",
-   "total_vol": 1480400.0,
+   "total_vol": 5862500.0,
    "buy_n": 1,
-   "sell_n": 2,
+   "sell_n": 10,
    "buy_vol": 97100,
-   "sell_vol": 391000,
+   "sell_vol": 1234900,
    "buy_val": 1.38,
-   "sell_val": 5.53,
-   "net_vol": -293900,
-   "net_val": -4.15,
-   "share": 33.0,
+   "sell_val": 17.4,
+   "net_vol": -1137800,
+   "net_val": -16.02,
+   "share": 22.7,
    "trades": [
     {
      "t": "10:11:01",
@@ -3128,63 +4994,69 @@
      "p": 14200.0,
      "v": 97100,
      "side": "buy"
-    }
-   ]
-  },
-  "PVD": {
-   "sym": "PVD",
-   "total_vol": 2109900.0,
-   "buy_n": 0,
-   "sell_n": 1,
-   "buy_vol": 0,
-   "sell_vol": 92000,
-   "buy_val": 0.0,
-   "sell_val": 1.36,
-   "net_vol": -92000,
-   "net_val": -1.36,
-   "share": 4.4,
-   "trades": [
+    },
     {
-     "t": "09:50:38",
-     "p": 14800.0,
-     "v": 92000,
+     "t": "13:00:11",
+     "p": 14200.0,
+     "v": 85600,
      "side": "sell"
-    }
-   ]
-  },
-  "DCL": {
-   "sym": "DCL",
-   "total_vol": 244200.0,
-   "buy_n": 1,
-   "sell_n": 0,
-   "buy_vol": 99000,
-   "sell_vol": 0,
-   "buy_val": 0.89,
-   "sell_val": 0.0,
-   "net_vol": 99000,
-   "net_val": 0.89,
-   "share": 40.5,
-   "trades": [
+    },
     {
-     "t": "09:45:39",
-     "p": 9040.0,
-     "v": 99000,
-     "side": "buy"
+     "t": "13:23:38",
+     "p": 14150.0,
+     "v": 100000,
+     "side": "sell"
+    },
+    {
+     "t": "14:08:59",
+     "p": 14100.0,
+     "v": 100000,
+     "side": "sell"
+    },
+    {
+     "t": "14:11:12",
+     "p": 14050.0,
+     "v": 100000,
+     "side": "sell"
+    },
+    {
+     "t": "14:11:20",
+     "p": 14000.0,
+     "v": 147600,
+     "side": "sell"
+    },
+    {
+     "t": "14:11:35",
+     "p": 14000.0,
+     "v": 94700,
+     "side": "sell"
+    },
+    {
+     "t": "14:22:27",
+     "p": 14050.0,
+     "v": 116000,
+     "side": "sell"
+    },
+    {
+     "t": "14:23:05",
+     "p": 14000.0,
+     "v": 100000,
+     "side": "sell"
     }
    ]
   },
   "HCM": {
    "sym": "HCM",
-   "total_vol": 2269700.0,
-   "buy_n": 7,
+   "total_vol": 5787500.0,
+   "buy_n": 14,
    "sell_n": 0,
-   "buy_vol": 862700,
+   "buy_vol": 1978800,
    "sell_vol": 0,
-   "buy_val": 19.32,
+   "buy_val": 44.38,
    "sell_val": 0.0,
-   "net_vol": 862700,
-   "net_val": 19.32,
-   "share": 38.0,
+   "net_vol": 1978800,
+   "net_val": 44.38,
+   "share": 34.2,
    "trades": [
     {
      "t": "10:50:32",
@@ -3227,67 +5099,244 @@
      "p": 22500.0,
      "v": 89900,
      "side": "buy"
+    },
+    {
+     "t": "13:12:49",
+     "p": 22150.0,
+     "v": 84700,
+     "side": "buy"
+    },
+    {
+     "t": "13:31:21",
+     "p": 22300.0,
+     "v": 120500,
+     "side": "buy"
+    },
+    {
+     "t": "13:34:51",
+     "p": 22400.0,
+     "v": 157100,
+     "side": "buy"
+    },
+    {
+     "t": "13:34:57",
+     "p": 22500.0,
+     "v": 425700,
+     "side": "buy"
+    },
+    {
+     "t": "13:34:57",
+     "p": 22500.0,
+     "v": 91700,
+     "side": "buy"
+    },
+    {
+     "t": "13:35:11",
+     "p": 22550.0,
+     "v": 115700,
+     "side": "buy"
+    },
+    {
+     "t": "13:35:20",
+     "p": 22600.0,
+     "v": 120700,
+     "side": "buy"
     }
    ]
   },
-  "HAG": {
-   "sym": "HAG",
-   "total_vol": 326900.0,
-   "buy_n": 0,
+  "PVD": {
+   "sym": "PVD",
+   "total_vol": 5108900.0,
+   "buy_n": 2,
    "sell_n": 1,
-   "buy_vol": 0,
-   "sell_vol": 130000,
-   "buy_val": 0.0,
-   "sell_val": 1.76,
-   "net_vol": -130000,
-   "net_val": -1.76,
-   "share": 39.8,
+   "buy_vol": 220500,
+   "sell_vol": 92000,
+   "buy_val": 3.26,
+   "sell_val": 1.36,
+   "net_vol": 128500,
+   "net_val": 1.9,
+   "share": 6.1,
    "trades": [
     {
-     "t": "10:59:47",
-     "p": 13550.0,
-     "v": 130000,
+     "t": "09:50:38",
+     "p": 14800.0,
+     "v": 92000,
      "side": "sell"
+    },
+    {
+     "t": "13:22:38",
+     "p": 15000.0,
+     "v": 90600,
+     "side": "buy"
+    },
+    {
+     "t": "14:17:58",
+     "p": 14600.0,
+     "v": 129900,
+     "side": "buy"
     }
    ]
   },
   "TCH": {
    "sym": "TCH",
-   "total_vol": 3058000.0,
-   "buy_n": 0,
-   "sell_n": 1,
-   "buy_vol": 0,
-   "sell_vol": 101000,
-   "buy_val": 0.0,
-   "sell_val": 1.09,
-   "net_vol": -101000,
-   "net_val": -1.09,
-   "share": 3.3,
+   "total_vol": 8206900.0,
+   "buy_n": 2,
+   "sell_n": 7,
+   "buy_vol": 194600,
+   "sell_vol": 813200,
+   "buy_val": 2.09,
+   "sell_val": 8.71,
+   "net_vol": -618600,
+   "net_val": -6.62,
+   "share": 12.3,
    "trades": [
     {
      "t": "11:22:58",
      "p": 10750.0,
      "v": 101000,
      "side": "sell"
+    },
+    {
+     "t": "13:28:47",
+     "p": 10750.0,
+     "v": 96900,
+     "side": "buy"
+    },
+    {
+     "t": "13:39:26",
+     "p": 10750.0,
+     "v": 123900,
+     "side": "sell"
+    },
+    {
+     "t": "13:46:29",
+     "p": 10750.0,
+     "v": 97700,
+     "side": "buy"
+    },
+    {
+     "t": "14:04:58",
+     "p": 10750.0,
+     "v": 150000,
+     "side": "sell"
+    },
+    {
+     "t": "14:10:19",
+     "p": 10700.0,
+     "v": 92000,
+     "side": "sell"
+    },
+    {
+     "t": "14:10:33",
+     "p": 10700.0,
+     "v": 130700,
+     "side": "sell"
+    },
+    {
+     "t": "14:11:27",
+     "p": 10650.0,
+     "v": 134600,
+     "side": "sell"
+    },
+    {
+     "t": "14:12:24",
+     "p": 10600.0,
+     "v": 81000,
+     "side": "sell"
     }
    ]
   },
   "DIG": {
    "sym": "DIG",
-   "total_vol": 1593600.0,
-   "buy_n": 0,
-   "sell_n": 1,
-   "buy_vol": 0,
-   "sell_vol": 90000,
-   "buy_val": 0.0,
-   "sell_val": 0.74,
-   "net_vol": -90000,
-   "net_val": -0.74,
-   "share": 5.6,
+   "total_vol": 7965300.0,
+   "buy_n": 1,
+   "sell_n": 6,
+   "buy_vol": 117200,
+   "sell_vol": 865600,
+   "buy_val": 0.93,
+   "sell_val": 6.98,
+   "net_vol": -748400,
+   "net_val": -6.05,
+   "share": 12.3,
    "trades": [
     {
      "t": "10:43:46",
      "p": 8240.0,
+     "v": 90000,
+     "side": "sell"
+    },
+    {
+     "t": "13:19:56",
+     "p": 8200.0,
+     "v": 95400,
+     "side": "sell"
+    },
+    {
+     "t": "13:36:03",
+     "p": 8180.0,
+     "v": 194500,
+     "side": "sell"
+    },
+    {
+     "t": "13:57:40",
+     "p": 8150.0,
+     "v": 80000,
+     "side": "sell"
+    },
+    {
+     "t": "14:09:21",
+     "p": 8000.0,
+     "v": 120000,
+     "side": "sell"
+    },
+    {
+     "t": "14:24:16",
+     "p": 7900.0,
+     "v": 285700,
+     "side": "sell"
+    },
+    {
+     "t": "14:28:07",
+     "p": 7900.0,
+     "v": 117200,
+     "side": "buy"
+    }
+   ]
+  },
+  "HAG": {
+   "sym": "HAG",
+   "total_vol": 2746600.0,
+   "buy_n": 0,
+   "sell_n": 4,
+   "buy_vol": 0,
+   "sell_vol": 487900,
+   "buy_val": 0.0,
+   "sell_val": 6.59,
+   "net_vol": -487900,
+   "net_val": -6.59,
+   "share": 17.8,
+   "trades": [
+    {
+     "t": "10:59:47",
+     "p": 13550.0,
+     "v": 130000,
+     "side": "sell"
+    },
+    {
+     "t": "13:00:05",
+     "p": 13500.0,
+     "v": 87700,
+     "side": "sell"
+    },
+    {
+     "t": "13:42:07",
+     "p": 13500.0,
+     "v": 180200,
+     "side": "sell"
+    },
+    {
+     "t": "14:02:25",
+     "p": 13500.0,
      "v": 90000,
      "side": "sell"
     }
@@ -3295,16 +5344,16 @@
   },
   "POW": {
    "sym": "POW",
-   "total_vol": 1603000.0,
-   "buy_n": 0,
-   "sell_n": 2,
-   "buy_vol": 0,
-   "sell_vol": 247400,
-   "buy_val": 0.0,
-   "sell_val": 3.08,
-   "net_vol": -247400,
-   "net_val": -3.08,
-   "share": 15.4,
+   "total_vol": 6331300.0,
+   "buy_n": 2,
+   "sell_n": 11,
+   "buy_vol": 410000,
+   "sell_vol": 1364900,
+   "buy_val": 5.04,
+   "sell_val": 16.9,
+   "net_vol": -954900,
+   "net_val": -11.86,
+   "share": 28.0,
    "trades": [
     {
      "t": "09:35:34",
@@ -3317,54 +5366,276 @@
      "p": 12450.0,
      "v": 92000,
      "side": "sell"
+    },
+    {
+     "t": "13:29:34",
+     "p": 12450.0,
+     "v": 113800,
+     "side": "sell"
+    },
+    {
+     "t": "13:29:34",
+     "p": 12450.0,
+     "v": 92700,
+     "side": "sell"
+    },
+    {
+     "t": "13:44:08",
+     "p": 12400.0,
+     "v": 103900,
+     "side": "sell"
+    },
+    {
+     "t": "13:57:08",
+     "p": 12400.0,
+     "v": 97900,
+     "side": "sell"
+    },
+    {
+     "t": "14:02:39",
+     "p": 12400.0,
+     "v": 188700,
+     "side": "sell"
+    },
+    {
+     "t": "14:06:50",
+     "p": 12400.0,
+     "v": 174200,
+     "side": "buy"
+    },
+    {
+     "t": "14:10:48",
+     "p": 12350.0,
+     "v": 194600,
+     "side": "sell"
+    },
+    {
+     "t": "14:11:51",
+     "p": 12300.0,
+     "v": 92200,
+     "side": "sell"
+    },
+    {
+     "t": "14:23:18",
+     "p": 12300.0,
+     "v": 132700,
+     "side": "sell"
+    },
+    {
+     "t": "14:24:01",
+     "p": 12200.0,
+     "v": 101000,
+     "side": "sell"
+    },
+    {
+     "t": "14:25:39",
+     "p": 12200.0,
+     "v": 235800,
+     "side": "buy"
+    }
+   ]
+  },
+  "DCL": {
+   "sym": "DCL",
+   "total_vol": 269400.0,
+   "buy_n": 1,
+   "sell_n": 0,
+   "buy_vol": 99000,
+   "sell_vol": 0,
+   "buy_val": 0.89,
+   "sell_val": 0.0,
+   "net_vol": 99000,
+   "net_val": 0.89,
+   "share": 36.7,
+   "trades": [
+    {
+     "t": "09:45:39",
+     "p": 9040.0,
+     "v": 99000,
+     "side": "buy"
     }
    ]
   },
   "VCK": {
    "sym": "VCK",
-   "total_vol": 468900.0,
+   "total_vol": 1960500.0,
    "buy_n": 0,
-   "sell_n": 1,
+   "sell_n": 3,
    "buy_vol": 0,
-   "sell_vol": 122400,
+   "sell_vol": 435100,
    "buy_val": 0.0,
-   "sell_val": 3.06,
-   "net_vol": -122400,
-   "net_val": -3.06,
-   "share": 26.1,
+   "sell_val": 10.88,
+   "net_vol": -435100,
+   "net_val": -10.88,
+   "share": 22.2,
    "trades": [
     {
      "t": "09:35:06",
      "p": 25000.0,
      "v": 122400,
      "side": "sell"
+    },
+    {
+     "t": "14:22:20",
+     "p": 25000.0,
+     "v": 163400,
+     "side": "sell"
+    },
+    {
+     "t": "14:24:19",
+     "p": 25000.0,
+     "v": 149300,
+     "side": "sell"
+    }
+   ]
+  },
+  "DPM": {
+   "sym": "DPM",
+   "total_vol": 3171500.0,
+   "buy_n": 0,
+   "sell_n": 2,
+   "buy_vol": 0,
+   "sell_vol": 310000,
+   "buy_val": 0.0,
+   "sell_val": 4.97,
+   "net_vol": -310000,
+   "net_val": -4.97,
+   "share": 9.8,
+   "trades": [
+    {
+     "t": "14:11:49",
+     "p": 16050.0,
+     "v": 150000,
+     "side": "sell"
+    },
+    {
+     "t": "14:11:59",
+     "p": 16000.0,
+     "v": 160000,
+     "side": "sell"
+    }
+   ]
+  },
+  "DCM": {
+   "sym": "DCM",
+   "total_vol": 2007600.0,
+   "buy_n": 0,
+   "sell_n": 1,
+   "buy_vol": 0,
+   "sell_vol": 86500,
+   "buy_val": 0.0,
+   "sell_val": 2.25,
+   "net_vol": -86500,
+   "net_val": -2.25,
+   "share": 4.3,
+   "trades": [
+    {
+     "t": "13:03:44",
+     "p": 26000.0,
+     "v": 86500,
+     "side": "sell"
     }
    ]
   },
   "HSG": {
    "sym": "HSG",
-   "total_vol": 1650000.0,
+   "total_vol": 3453500.0,
    "buy_n": 1,
-   "sell_n": 0,
+   "sell_n": 1,
    "buy_vol": 83000,
-   "sell_vol": 0,
+   "sell_vol": 149400,
    "buy_val": 0.82,
-   "sell_val": 0.0,
-   "net_vol": 83000,
-   "net_val": 0.82,
-   "share": 5.0,
+   "sell_val": 1.43,
+   "net_vol": -66400,
+   "net_val": -0.61,
+   "share": 6.7,
    "trades": [
     {
      "t": "09:30:57",
      "p": 9870.0,
      "v": 83000,
      "side": "buy"
+    },
+    {
+     "t": "13:33:11",
+     "p": 9600.0,
+     "v": 149400,
+     "side": "sell"
+    }
+   ]
+  },
+  "SSB": {
+   "sym": "SSB",
+   "total_vol": 2434900.0,
+   "buy_n": 1,
+   "sell_n": 0,
+   "buy_vol": 102500,
+   "sell_vol": 0,
+   "buy_val": 1.44,
+   "sell_val": 0.0,
+   "net_vol": 102500,
+   "net_val": 1.44,
+   "share": 4.2,
+   "trades": [
+    {
+     "t": "14:24:14",
+     "p": 14000.0,
+     "v": 102500,
+     "side": "buy"
+    }
+   ]
+  },
+  "HDG": {
+   "sym": "HDG",
+   "total_vol": 3038000.0,
+   "buy_n": 0,
+   "sell_n": 1,
+   "buy_vol": 0,
+   "sell_vol": 108900,
+   "buy_val": 0.0,
+   "sell_val": 1.61,
+   "net_vol": -108900,
+   "net_val": -1.61,
+   "share": 3.6,
+   "trades": [
+    {
+     "t": "14:11:01",
+     "p": 14800.0,
+     "v": 108900,
+     "side": "sell"
+    }
+   ]
+  },
+  "VCG": {
+   "sym": "VCG",
+   "total_vol": 4121800.0,
+   "buy_n": 1,
+   "sell_n": 1,
+   "buy_vol": 175500,
+   "sell_vol": 100700,
+   "buy_val": 2.11,
+   "sell_val": 1.2,
+   "net_vol": 74800,
+   "net_val": 0.91,
+   "share": 6.7,
+   "trades": [
+    {
+     "t": "13:50:57",
+     "p": 12050.0,
+     "v": 175500,
+     "side": "buy"
+    },
+    {
+     "t": "14:22:46",
+     "p": 11950.0,
+     "v": 100700,
+     "side": "sell"
     }
    ]
   },
   "KLB": {
    "sym": "KLB",
-   "total_vol": 351500.0,
+   "total_vol": 1328900.0,
    "buy_n": 0,
    "sell_n": 1,
    "buy_vol": 0,
@@ -3373,7 +5644,7 @@
    "sell_val": 2.67,
    "net_vol": -101700,
    "net_val": -2.67,
-   "share": 28.9,
+   "share": 7.7,
    "trades": [
     {
      "t": "10:03:13",
@@ -3385,36 +5656,69 @@
   },
   "DBC": {
    "sym": "DBC",
-   "total_vol": 1682100.0,
+   "total_vol": 3579300.0,
    "buy_n": 0,
-   "sell_n": 1,
+   "sell_n": 3,
    "buy_vol": 0,
-   "sell_vol": 102500,
+   "sell_vol": 341900,
    "buy_val": 0.0,
-   "sell_val": 1.4,
-   "net_vol": -102500,
-   "net_val": -1.4,
-   "share": 6.1,
+   "sell_val": 4.67,
+   "net_vol": -341900,
+   "net_val": -4.67,
+   "share": 9.6,
    "trades": [
     {
      "t": "10:18:40",
      "p": 13700.0,
      "v": 102500,
      "side": "sell"
+    },
+    {
+     "t": "13:00:17",
+     "p": 13750.0,
+     "v": 96600,
+     "side": "sell"
+    },
+    {
+     "t": "14:09:44",
+     "p": 13600.0,
+     "v": 142800,
+     "side": "sell"
+    }
+   ]
+  },
+  "ORS": {
+   "sym": "ORS",
+   "total_vol": 1778700.0,
+   "buy_n": 0,
+   "sell_n": 1,
+   "buy_vol": 0,
+   "sell_vol": 86500,
+   "buy_val": 0.0,
+   "sell_val": 1.11,
+   "net_vol": -86500,
+   "net_val": -1.11,
+   "share": 4.9,
+   "trades": [
+    {
+     "t": "14:22:00",
+     "p": 12800.0,
+     "v": 86500,
+     "side": "sell"
     }
    ]
   },
   "NKG": {
    "sym": "NKG",
-   "total_vol": 1375800.0,
-   "buy_n": 1,
+   "total_vol": 3511800.0,
+   "buy_n": 3,
    "sell_n": 0,
-   "buy_vol": 115100,
+   "buy_vol": 295600,
    "sell_vol": 0,
-   "buy_val": 1.15,
+   "buy_val": 2.93,
    "sell_val": 0.0,
-   "net_vol": 115100,
-   "net_val": 1.15,
+   "net_vol": 295600,
+   "net_val": 2.93,
    "share": 8.4,
    "trades": [
     {
@@ -3422,12 +5726,24 @@
      "p": 10000.0,
      "v": 115100,
      "side": "buy"
+    },
+    {
+     "t": "13:51:29",
+     "p": 9810.0,
+     "v": 85500,
+     "side": "buy"
+    },
+    {
+     "t": "13:53:44",
+     "p": 9850.0,
+     "v": 95000,
+     "side": "buy"
     }
    ]
   },
   "AAS": {
    "sym": "AAS",
-   "total_vol": 776100.0,
+   "total_vol": 1374500.0,
    "buy_n": 0,
    "sell_n": 2,
    "buy_vol": 0,
@@ -3436,7 +5752,7 @@
    "sell_val": 2.56,
    "net_vol": -238200,
    "net_val": -2.56,
-   "share": 30.7,
+   "share": 17.3,
    "trades": [
     {
      "t": "09:31:23",
@@ -3452,72 +5768,177 @@
     }
    ]
   },
+  "HDC": {
+   "sym": "HDC",
+   "total_vol": 2042700.0,
+   "buy_n": 1,
+   "sell_n": 1,
+   "buy_vol": 128800,
+   "sell_vol": 83000,
+   "buy_val": 1.21,
+   "sell_val": 0.78,
+   "net_vol": 45800,
+   "net_val": 0.43,
+   "share": 10.4,
+   "trades": [
+    {
+     "t": "13:26:02",
+     "p": 9430.0,
+     "v": 128800,
+     "side": "buy"
+    },
+    {
+     "t": "14:09:54",
+     "p": 9400.0,
+     "v": 83000,
+     "side": "sell"
+    }
+   ]
+  },
   "HHV": {
    "sym": "HHV",
-   "total_vol": 1317500.0,
+   "total_vol": 2868300.0,
    "buy_n": 0,
-   "sell_n": 1,
+   "sell_n": 2,
    "buy_vol": 0,
-   "sell_vol": 85200,
+   "sell_vol": 203200,
    "buy_val": 0.0,
-   "sell_val": 0.7,
-   "net_vol": -85200,
-   "net_val": -0.7,
-   "share": 6.5,
+   "sell_val": 1.66,
+   "net_vol": -203200,
+   "net_val": -1.66,
+   "share": 7.1,
    "trades": [
     {
      "t": "09:15:11",
      "p": 8210.0,
      "v": 85200,
      "side": "sell"
+    },
+    {
+     "t": "14:24:27",
+     "p": 8100.0,
+     "v": 118000,
+     "side": "sell"
+    }
+   ]
+  },
+  "KHG": {
+   "sym": "KHG",
+   "total_vol": 2316400.0,
+   "buy_n": 0,
+   "sell_n": 1,
+   "buy_vol": 0,
+   "sell_vol": 113000,
+   "buy_val": 0.0,
+   "sell_val": 0.47,
+   "net_vol": -113000,
+   "net_val": -0.47,
+   "share": 4.9,
+   "trades": [
+    {
+     "t": "13:00:07",
+     "p": 4180.0,
+     "v": 113000,
+     "side": "sell"
     }
    ]
   },
   "KOS": {
    "sym": "KOS",
-   "total_vol": 808400.0,
+   "total_vol": 2324700.0,
    "buy_n": 0,
-   "sell_n": 1,
+   "sell_n": 3,
    "buy_vol": 0,
-   "sell_vol": 192600,
+   "sell_vol": 595000,
    "buy_val": 0.0,
-   "sell_val": 0.47,
-   "net_vol": -192600,
-   "net_val": -0.47,
-   "share": 23.8,
+   "sell_val": 1.44,
+   "net_vol": -595000,
+   "net_val": -1.44,
+   "share": 25.6,
    "trades": [
     {
      "t": "10:17:55",
      "p": 2440.0,
      "v": 192600,
      "side": "sell"
+    },
+    {
+     "t": "14:15:04",
+     "p": 2400.0,
+     "v": 112900,
+     "side": "sell"
+    },
+    {
+     "t": "14:28:08",
+     "p": 2400.0,
+     "v": 289500,
+     "side": "sell"
     }
    ]
   },
   "OCB": {
    "sym": "OCB",
-   "total_vol": 335900.0,
+   "total_vol": 1501000.0,
    "buy_n": 0,
-   "sell_n": 1,
+   "sell_n": 4,
    "buy_vol": 0,
-   "sell_vol": 100000,
+   "sell_vol": 489300,
    "buy_val": 0.0,
-   "sell_val": 1.01,
-   "net_vol": -100000,
-   "net_val": -1.01,
-   "share": 29.8,
+   "sell_val": 4.92,
+   "net_vol": -489300,
+   "net_val": -4.92,
+   "share": 32.6,
    "trades": [
     {
      "t": "10:35:54",
      "p": 10100.0,
      "v": 100000,
      "side": "sell"
+    },
+    {
+     "t": "13:25:31",
+     "p": 10100.0,
+     "v": 90000,
+     "side": "sell"
+    },
+    {
+     "t": "14:21:30",
+     "p": 10050.0,
+     "v": 99300,
+     "side": "sell"
+    },
+    {
+     "t": "14:27:22",
+     "p": 10000.0,
+     "v": 200000,
+     "side": "sell"
+    }
+   ]
+  },
+  "HHS": {
+   "sym": "HHS",
+   "total_vol": 2269600.0,
+   "buy_n": 0,
+   "sell_n": 1,
+   "buy_vol": 0,
+   "sell_vol": 112300,
+   "buy_val": 0.0,
+   "sell_val": 0.77,
+   "net_vol": -112300,
+   "net_val": -0.77,
+   "share": 4.9,
+   "trades": [
+    {
+     "t": "14:21:53",
+     "p": 6900.0,
+     "v": 112300,
+     "side": "sell"
     }
    ]
   },
   "TVS": {
    "sym": "TVS",
-   "total_vol": 999500.0,
+   "total_vol": 1320700.0,
    "buy_n": 0,
    "sell_n": 1,
    "buy_vol": 0,
@@ -3526,7 +5947,7 @@
    "sell_val": 2.14,
    "net_vol": -174300,
    "net_val": -2.14,
-   "share": 17.4,
+   "share": 13.2,
    "trades": [
     {
      "t": "10:35:05",
@@ -3538,16 +5959,16 @@
   },
   "HNG": {
    "sym": "HNG",
-   "total_vol": 540500.0,
+   "total_vol": 1336600.0,
    "buy_n": 1,
-   "sell_n": 1,
+   "sell_n": 2,
    "buy_vol": 85200,
-   "sell_vol": 140000,
+   "sell_vol": 294200,
    "buy_val": 0.39,
-   "sell_val": 0.64,
-   "net_vol": -54800,
-   "net_val": -0.25,
-   "share": 41.7,
+   "sell_val": 1.32,
+   "net_vol": -209000,
+   "net_val": -0.93,
+   "share": 28.4,
    "trades": [
     {
      "t": "11:01:22",
@@ -3560,12 +5981,66 @@
      "p": 4600.0,
      "v": 85200,
      "side": "buy"
+    },
+    {
+     "t": "14:20:56",
+     "p": 4400.0,
+     "v": 154200,
+     "side": "sell"
+    }
+   ]
+  },
+  "AAA": {
+   "sym": "AAA",
+   "total_vol": 884200.0,
+   "buy_n": 0,
+   "sell_n": 1,
+   "buy_vol": 0,
+   "sell_vol": 90000,
+   "buy_val": 0.0,
+   "sell_val": 0.53,
+   "net_vol": -90000,
+   "net_val": -0.53,
+   "share": 10.2,
+   "trades": [
+    {
+     "t": "13:31:15",
+     "p": 5920.0,
+     "v": 90000,
+     "side": "sell"
+    }
+   ]
+  },
+  "TVN": {
+   "sym": "TVN",
+   "total_vol": 759400.0,
+   "buy_n": 1,
+   "sell_n": 1,
+   "buy_vol": 100000,
+   "sell_vol": 109000,
+   "buy_val": 0.84,
+   "sell_val": 0.92,
+   "net_vol": -9000,
+   "net_val": -0.08,
+   "share": 27.5,
+   "trades": [
+    {
+     "t": "09:25:56",
+     "p": 8400.0,
+     "v": 100000,
+     "side": "buy"
+    },
+    {
+     "t": "14:21:43",
+     "p": 8400.0,
+     "v": 109000,
+     "side": "sell"
     }
    ]
   },
   "SHI": {
    "sym": "SHI",
-   "total_vol": 202000.0,
+   "total_vol": 211200.0,
    "buy_n": 1,
    "sell_n": 0,
    "buy_vol": 85000,
@@ -3574,7 +6049,7 @@
    "sell_val": 0.0,
    "net_vol": 85000,
    "net_val": 1.24,
-   "share": 42.1,
+   "share": 40.2,
    "trades": [
     {
      "t": "09:32:22",
@@ -3584,30 +6059,9 @@
     }
    ]
   },
-  "TVN": {
-   "sym": "TVN",
-   "total_vol": 362900.0,
-   "buy_n": 1,
-   "sell_n": 0,
-   "buy_vol": 100000,
-   "sell_vol": 0,
-   "buy_val": 0.84,
-   "sell_val": 0.0,
-   "net_vol": 100000,
-   "net_val": 0.84,
-   "share": 27.6,
-   "trades": [
-    {
-     "t": "09:25:56",
-     "p": 8400.0,
-     "v": 100000,
-     "side": "buy"
-    }
-   ]
-  },
   "HQC": {
    "sym": "HQC",
-   "total_vol": 327800.0,
+   "total_vol": 925300.0,
    "buy_n": 0,
    "sell_n": 1,
    "buy_vol": 0,
@@ -3616,7 +6070,7 @@
    "sell_val": 0.15,
    "net_vol": -92800,
    "net_val": -0.15,
-   "share": 28.3,
+   "share": 10.0,
    "trades": [
     {
      "t": "09:47:16",
@@ -3628,7 +6082,7 @@
   },
   "NTL": {
    "sym": "NTL",
-   "total_vol": 372200.0,
+   "total_vol": 460900.0,
    "buy_n": 1,
    "sell_n": 0,
    "buy_vol": 296600,
@@ -3637,7 +6091,7 @@
    "sell_val": 0.0,
    "net_vol": 296600,
    "net_val": 2.91,
-   "share": 79.7,
+   "share": 64.4,
    "trades": [
     {
      "t": "09:36:13",
@@ -3647,9 +6101,51 @@
     }
    ]
   },
+  "LDG": {
+   "sym": "LDG",
+   "total_vol": 570800.0,
+   "buy_n": 0,
+   "sell_n": 1,
+   "buy_vol": 0,
+   "sell_vol": 103700,
+   "buy_val": 0.0,
+   "sell_val": 0.17,
+   "net_vol": -103700,
+   "net_val": -0.17,
+   "share": 18.2,
+   "trades": [
+    {
+     "t": "14:15:05",
+     "p": 1660.0,
+     "v": 103700,
+     "side": "sell"
+    }
+   ]
+  },
+  "HBC": {
+   "sym": "HBC",
+   "total_vol": 356000.0,
+   "buy_n": 0,
+   "sell_n": 1,
+   "buy_vol": 0,
+   "sell_vol": 166200,
+   "buy_val": 0.0,
+   "sell_val": 0.4,
+   "net_vol": -166200,
+   "net_val": -0.4,
+   "share": 46.7,
+   "trades": [
+    {
+     "t": "14:25:38",
+     "p": 2400.0,
+     "v": 166200,
+     "side": "sell"
+    }
+   ]
+  },
   "TIS": {
    "sym": "TIS",
-   "total_vol": 192500.0,
+   "total_vol": 196300.0,
    "buy_n": 1,
    "sell_n": 0,
    "buy_vol": 94100,
@@ -3658,12 +6154,54 @@
    "sell_val": 0.0,
    "net_vol": 94100,
    "net_val": 0.57,
-   "share": 48.9,
+   "share": 47.9,
    "trades": [
     {
      "t": "09:01:43",
      "p": 6100.0,
      "v": 94100,
+     "side": "buy"
+    }
+   ]
+  },
+  "ILA": {
+   "sym": "ILA",
+   "total_vol": 156900.0,
+   "buy_n": 1,
+   "sell_n": 0,
+   "buy_vol": 90500,
+   "sell_vol": 0,
+   "buy_val": 0.37,
+   "sell_val": 0.0,
+   "net_vol": 90500,
+   "net_val": 0.37,
+   "share": 57.7,
+   "trades": [
+    {
+     "t": "13:28:59",
+     "p": 4100.0,
+     "v": 90500,
+     "side": "buy"
+    }
+   ]
+  },
+  "SJM": {
+   "sym": "SJM",
+   "total_vol": 140000.0,
+   "buy_n": 1,
+   "sell_n": 0,
+   "buy_vol": 140000,
+   "sell_vol": 0,
+   "buy_val": 0.87,
+   "sell_val": 0.0,
+   "net_vol": 140000,
+   "net_val": 0.87,
+   "share": 100.0,
+   "trades": [
+    {
+     "t": "14:15:42",
+     "p": 6200.0,
+     "v": 140000,
      "side": "buy"
     }
    ]
